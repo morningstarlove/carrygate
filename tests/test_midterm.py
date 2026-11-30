@@ -22,6 +22,19 @@ class Basis(unittest.TestCase):
         self.assertTrue(c["eligible"])
         self.assertFalse(basis.contract("okx", "BTC", "x", datetime(2026, 12, 25, tzinfo=timezone.utc), 3.0, 101.0, 100.0, None, None)["eligible"])
 
+    def test_exec_quote(self):
+        """P44: 체결 가능 가격 — 선물 매수호가에 팔고 현물 매도호가에 산다. 호가가 없으면 None."""
+        exp = datetime(2026, 12, 25, 8, tzinfo=timezone.utc)
+        c = basis.contract("gate", "DOGE", "DOGE_USDT_20261211", exp, 73.0, 103.0, 100.0, 100.5, 104.0, spot_ask=100.5, vol24h=12.0)
+        self.assertAlmostEqual(c["basis_pct"], 3.0)                      # 마지막 체결가 기준은 3%
+        self.assertAlmostEqual(c["exec_basis_pct"], 0.0)                  # 실제로 팔 수 있는 가격으로는 0%
+        self.assertAlmostEqual(c["exec_net_apr_pct"], -basis.fee_apr(73.0), places=3)
+        self.assertEqual(c["vol24h"], 12.0)
+        n = basis.contract("gate", "DOGE", "x", exp, 73.0, 103.0, 100.0, None, None)
+        self.assertIsNone(n["exec_net_apr_pct"])
+        self.assertIsNone(basis.contract("gate", "DOGE", "x", exp, 73.0, 103.0, 100.0, 0.0, 104.0, spot_ask=100.5)["exec_basis_pct"])
+        self.assertAlmostEqual(n["net_apr_pct"], c["net_apr_pct"])        # 기존 숫자는 그대로
+
     def test_negative_basis(self):
         c = basis.contract("gate", "ETH", "ETH_USDT_20261225", datetime(2026, 12, 25, tzinfo=timezone.utc), 365.0, 99.0, 100.0, None, None)
         self.assertAlmostEqual(c["gross_apr_pct"], -1.0)

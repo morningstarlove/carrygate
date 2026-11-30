@@ -5,6 +5,7 @@ name: "probe (수동 도구 — 접속 시험 · 4시간봉 fixture 저장)"
 #  - reversal_fixture: 추세 전환 매매법(reversal.py)의 오프라인 검증용 4시간봉 3년치를 업비트·OKX 에서 받아
 #                      tests/fixtures/reversal/ 에 CSV 로 저장하고 실행한 브랜치에 커밋한다.
 #                      (클라우드 세션 컨테이너에서는 거래소 접속이 막혀 있어 Actions 에서 받는다.)
+#  - basis_quote:      베이시스 캐리의 체결 가능 가격(P44) 확인 — 게이트 만기 선물 호가·거래량 원본 몇 줄과 basis.py --dry-run 표. 저장 안 함.
 # 새 워크플로 파일은 main 에 있어야 실행 목록에 뜨므로, 브랜치에서 쓸 도구는 이 파일에 task 로 더한다.
 on:
   workflow_dispatch:
@@ -12,7 +13,7 @@ on:
       task:
         description: "할 일"
         type: choice
-        options: [probe, reversal_fixture]
+        options: [probe, reversal_fixture, basis_quote]
         default: probe
 
 permissions:
@@ -77,3 +78,27 @@ jobs:
             git pull --rebase origin "${GITHUB_REF_NAME}" || true
             git push
           fi
+
+  basis_quote:
+    if: inputs.task == 'basis_quote'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Gate delivery tickers raw (원본 필드 확인)
+        run: |
+          python - <<'PY'
+          import json, urllib.request
+          req = urllib.request.Request("https://api.gateio.ws/api/v4/delivery/usdt/tickers", headers={"User-Agent": "carrygate/1.0", "Accept": "application/json"})
+          rows = json.loads(urllib.request.urlopen(req, timeout=20).read().decode())
+          print("계약 수", len(rows))
+          for r in rows:
+              print(json.dumps(r, ensure_ascii=False))
+          PY
+
+      - name: Basis dry-run (호가 기준 열 포함)
+        run: python basis.py --dry-run

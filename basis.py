@@ -42,9 +42,10 @@ def annualize(fut, spot, days):
 
 def src_okx(now):
     out = {}
-    spot = {}
+    spot, spot_ask = {}, {}
     for r in (http_json("https://www.okx.com/api/v5/market/tickers?instType=SPOT").get("data") or []):
         spot[r["instId"]] = f(r.get("last"))
+        spot_ask[r["instId"]] = f(r.get("askPx"))
     futs = http_json("https://www.okx.com/api/v5/market/tickers?instType=FUTURES").get("data") or []
     for c in COINS:
         s = spot.get("%s-USDT" % c)
@@ -66,7 +67,8 @@ def src_okx(now):
             px = (bid + ask) / 2.0 if (bid and ask) else last
             if not px or days <= 0:
                 continue
-            rows.append(contract("okx", c, inst, exp, days, px, s, bid, ask))
+            rows.append(contract("okx", c, inst, exp, days, px, s, bid, ask,
+                                 spot_ask=spot_ask.get("%s-USDT" % c), vol24h=f(r.get("volCcy24h"))))
         if rows:
             out[c] = rows
     return out
@@ -75,10 +77,16 @@ def src_okx(now):
 def src_gate(now):
     out = {}
     rows = http_json("https://api.gateio.ws/api/v4/delivery/usdt/contracts")
-    spot = {}
+    spot, spot_ask, tick = {}, {}, {}
     try:
         for r in http_json("https://api.gateio.ws/api/v4/spot/tickers"):
             spot[r["currency_pair"]] = f(r.get("last"))
+            spot_ask[r["currency_pair"]] = f(r.get("lowest_ask"))
+    except Exception:
+        pass
+    try:   # 체결 가능 가격(P44): 만기 선물의 최우선 매수·매도 호가와 24시간 거래량. 못 받으면 None 으로 남긴다
+        for r in http_json("https://api.gateio.ws/api/v4/delivery/usdt/tickers"):
+            tick[r.get("contract", "")] = r
     except Exception:
         pass
     for c in COINS:
@@ -98,16 +106,28 @@ def src_gate(now):
             px = f(r.get("last_price")) or f(r.get("mark_price"))
             if not px or days <= 0:
                 continue
-            got.append(contract("gate", c, name, exp, days, px, s, None, None))
+            t = tick.get(name) or {}
+            vol = f(t.get("volume_24h_settle")) or f(t.get("volume_24h_quote")) or f(t.get("volume_24h_usd")) or f(t.get("volume_24h"))
+            got.append(contract("gate", c, name, exp, days, px, s, f(t.get("highest_bid")), f(t.get("lowest_ask")),
+                                spot_ask=spot_ask.get("%s_USDT" % c), vol24h=vol))
         if got:
             out[c] = got
     return out
 
 
-def contract(venue, coin, inst, exp, days, fut, spot, bid, ask):
+def exec_quote(bid, spot_ask, days):
+    """체결 가능 가격 기준(P44, 기록만): 선물은 최우선 매수 호가에 팔고 현물은 최우선 매도 호가에 산다고 본 베이시스·순 연환산.
+    호가가 하나라도 없거나 0 이면 None — '살 수 있는 가격이 확인되지 않았다'."""
+    if not bid or not spot_ask or bid <= 0 or spot_ask <= 0 or days <= 0:
+        return None, None
+    return round((bid / spot_ask - 1.0) * 100.0, 4), round(annualize(bid, spot_ask, days) - fee_apr(days), 4)
+
+
+def contract(venue, coin, inst, exp, days, fut, spot, bid, ask, spot_ask=None, vol24h=None):
     gross = annualize(fut, spot, days)
     fa = fee_apr(days)
-    return {"venue": venue, "coin": coin, "inst": inst, "expiry_utc": exp.strftime("%Y-%m-%d %H:%M"),
+    eb, en = exec_quote(bid, spot_ask, days)
+    return {"spot_ask": spot_ask, "vol24h": vol24h, "exec_basis_pct": eb, "exec_net_apr_pct": en,"venue": venue, "coin": coin, "inst": inst, "expiry_utc": exp.strftime("%Y-%m-%d %H:%M"),
             "days": round(days, 4), "fut_px": fut, "spot_px": spot,
             "bid": bid, "ask": ask,
             "basis_pct": round((fut / spot - 1.0) * 100.0, 4),
@@ -190,24 +210,36 @@ def main(argv=None):
         rows = sorted(per_coin[c], key=lambda r: r["net_apr_pct"], reverse=True)
         if not rows:
             continue
-        elig = [r for r in rows if r["eligible"]]
+        # 2026-11-30 (P44, 사용자 결정 A): 대표 계약·진입 판정은 호가 기준(exec_net_apr_pct)으로 한다.
+        # 호가가 없는 계약은 살 수 있는 가격이 확인되지 않았으므로 대표가 될 수 없다.
+        elig = sorted((r for r in rows if r["eligible"] and r.get("exec_net_apr_pct") is not None),
+                      key=lambda r: r["exec_net_apr_pct"], reverse=True)
         best = elig[0] if elig else None
         coins[c] = {"contracts": rows, "best": best, "funding_net_apr_pct": funding.get(c)}
-        if best and (best_all is None or best["net_apr_pct"] > best_all["net_apr_pct"]):
+        if best and (best_all is None or best["exec_net_apr_pct"] > best_all["exec_net_apr_pct"]):
             best_all = best
 
     if not coins:
         verdict, state = "데이터 없음", "미상"
     elif best_all is None:
-        verdict, state = "만기 %d일 이상 남은 계약 없음" % MIN_DAYS, "대기"
-    elif best_all["net_apr_pct"] >= ENTER_APR:
+        verdict, state = "만기 %d일 이상 남고 호가가 있는 계약 없음" % MIN_DAYS, "대기"
+    elif best_all["exec_net_apr_pct"] >= ENTER_APR:
         state = "진입 가능"
-        verdict = "%s %s 확정 순 연 %.1f%% (베이시스 %.2f%%, 만기 %.0f일) — 문턱(연 %.0f%%) 충족" % (
-            best_all["coin"], best_all["inst"], best_all["net_apr_pct"], best_all["basis_pct"], best_all["days"], ENTER_APR)
+        verdict = "%s %s 호가 기준 확정 순 연 %.1f%% (베이시스 %.2f%%, 만기 %.0f일) — 문턱(연 %.0f%%) 충족" % (
+            best_all["coin"], best_all["inst"], best_all["exec_net_apr_pct"], best_all["exec_basis_pct"], best_all["days"], ENTER_APR)
     else:
         state = "대기"
-        verdict = "최고 %s %s 확정 순 연 %.1f%% — 문턱(연 %.0f%%) 미달" % (
-            best_all["coin"], best_all["inst"], best_all["net_apr_pct"], ENTER_APR)
+        verdict = "최고 %s %s 호가 기준 확정 순 연 %.1f%% — 문턱(연 %.0f%%) 미달" % (
+            best_all["coin"], best_all["inst"], best_all["exec_net_apr_pct"], ENTER_APR)
+
+    # 참고: 마지막 체결가 기준 1위(예전 판정 방식). 호가 기준과 크게 다르면 그 계약은 거래가 없는 것이다.
+    last_rows = [r for c in coins.values() for r in c["contracts"] if r["eligible"]]
+    last_best = max(last_rows, key=lambda r: r["net_apr_pct"]) if last_rows else None
+    exec_note = None
+    if last_best and (best_all is None or last_best["inst"] != best_all["inst"]):
+        exec_note = "마지막 체결가 기준 1위 %s 순 연 %.1f%% 는 호가 기준 %s — 판정에 쓰지 않는다" % (
+            last_best["inst"], last_best["net_apr_pct"],
+            "%.1f%%" % last_best["exec_net_apr_pct"] if last_best.get("exec_net_apr_pct") is not None else "호가 없음")
 
     now_kst = datetime.now(KST)
     out = {"schema": "carrygate-basis/1", "date": now_kst.strftime("%Y-%m-%d"),
@@ -221,27 +253,36 @@ def main(argv=None):
            "summary": {"state": state, "verdict": verdict,
                        "best_coin": best_all["coin"] if best_all else None,
                        "best_inst": best_all["inst"] if best_all else None,
-                       "best_net_apr_pct": best_all["net_apr_pct"] if best_all else None}}
+                       "best_net_apr_pct": best_all["exec_net_apr_pct"] if best_all else None,
+                       "basis": "호가 기준 (선물 매수호가에 팔고 현물 매도호가에 삼, P44 2026-11-30)",
+                       "last_price_best_inst": last_best["inst"] if last_best else None,
+                       "last_price_best_net_apr_pct": last_best["net_apr_pct"] if last_best else None,
+                       "exec_note": exec_note}}
 
     print("=== 베이시스 캐리 (%s) ===" % out["date"])
-    print("%-5s %-8s %-18s %6s %9s %9s %9s %9s  %s" % ("코인", "거래소", "계약", "만기일", "베이시스%", "총연%", "수수료연%", "순연%", "펀딩순연%"))
+    print("%-5s %-8s %-18s %6s %9s %9s %9s %9s %10s %12s  %s" % ("코인", "거래소", "계약", "만기일", "베이시스%", "총연%", "수수료연%", "순연%", "호가순연%", "24h거래량", "펀딩순연%"))
     for c, d in coins.items():
         for r in d["contracts"]:
-            print("%-5s %-8s %-18s %6.0f %9.3f %9.2f %9.2f %9.2f  %s%s"
+            print("%-5s %-8s %-18s %6.0f %9.3f %9.2f %9.2f %9.2f %10s %12s  %s%s"
                   % (c, r["venue"], r["inst"], r["days"], r["basis_pct"], r["gross_apr_pct"], r["fee_apr_pct"], r["net_apr_pct"],
+                     "%.2f" % r["exec_net_apr_pct"] if r.get("exec_net_apr_pct") is not None else "호가없음",
+                     "%.4g" % r["vol24h"] if r.get("vol24h") is not None else "-",
                      "%.2f" % d["funding_net_apr_pct"] if d["funding_net_apr_pct"] is not None else "-",
                      "" if r["eligible"] else "  (만기 임박, 제외)"))
     if failed:
         print("수집 실패:", failed)
     print("판정:", verdict)
+    if exec_note:
+        print("참고:", exec_note)
     if a.dry_run:
         print("\n(dry-run: 저장하지 않음)")
         return 0
     with open(a.out, "w", encoding="utf-8") as fp:
         json.dump(out, fp, ensure_ascii=False, indent=1)
     append_history({"date": out["date"], "summary": out["summary"],
-                    "coins": {c: {"net": d["best"]["net_apr_pct"], "gross": d["best"]["gross_apr_pct"],
+                    "coins": {c: {"net": d["best"]["exec_net_apr_pct"], "last_net": d["best"]["net_apr_pct"], "gross": d["best"]["gross_apr_pct"],
                                   "inst": d["best"]["inst"], "days": d["best"]["days"],
+                                  "vol24h": d["best"].get("vol24h"),
                                   "funding_net": d["funding_net_apr_pct"]}
                               for c, d in coins.items() if d["best"]}}, a.history)
     return 0 if coins else 1
