@@ -1,6 +1,6 @@
 {
- "date": "2026-11-29",
- "generated_at_kst": "2026-11-29 16:53",
+ "date": "2026-11-30",
+ "generated_at_kst": "2026-11-30 17:51",
  "source": "bitstamp",
  "rules": {
   "source": "bitstamp btcusd 1d close (fallback okx BTC-USDT 1Dutc)",
@@ -33,18 +33,18 @@
   "exit": "none; cycle ends on close > ath_close",
   "rule_fixed": "2026-11-13"
  },
- "bar_date": "2026-11-28",
- "close": 59317.99,
- "dd_pct": -52.44,
- "days_since_ath": 418,
- "sma200": 71704.6,
+ "bar_date": "2026-11-29",
+ "close": 59942.1,
+ "dd_pct": -51.94,
+ "days_since_ath": 419,
+ "sma200": 71607.89,
  "above_sma200": false,
- "forward_days": 16,
+ "forward_days": 17,
  "ladder": {
   "n": 1,
   "invested": 0.25,
   "avg_cost": 62006.92,
-  "mtm_pct": -4.48,
+  "mtm_pct": -3.47,
   "fills": [
    {
     "name": "L50",
@@ -59,7 +59,7 @@
   "n": 3,
   "invested": 3.0,
   "avg_cost": 62125.03,
-  "mtm_pct": -4.66,
+  "mtm_pct": -3.66,
   "last_buy": {
    "date": "2026-11-27",
    "price": 59872.5
@@ -79,14 +79,14 @@
   {
    "name": "T200",
    "rule": "종가가 200일 평균을 위로 건너는 날(낙폭 ≤ −30%)",
-   "sma200": 71704.6
+   "sma200": 71607.89
   }
  ],
  "cycle_end": null,
  "analog": {
   "2013": {
    "ath_date": "2013-11-29",
-   "dd_same_day_pct": -79.93,
+   "dd_same_day_pct": -79.32,
    "min_so_far_pct": -84.86,
    "min_day": 411,
    "cycle_min_pct": -84.86,
@@ -94,7 +94,7 @@
   },
   "2017": {
    "ath_date": "2017-12-16",
-   "dd_same_day_pct": -82.49,
+   "dd_same_day_pct": -81.12,
    "min_so_far_pct": -83.43,
    "min_day": 364,
    "cycle_min_pct": -83.43,
@@ -102,12 +102,12 @@
   },
   "2021": {
    "ath_date": "2021-11-08",
-   "dd_same_day_pct": -75.54,
+   "dd_same_day_pct": -75.41,
    "min_so_far_pct": -76.66,
    "min_day": 378,
    "cycle_min_pct": -76.66,
    "cycle_min_day": 378
   }
  },
- "summary": "2026-11-28 종가 59,318, 고점 대비 -52.44% (418일째). 분할매수 1/4 묶음 평균 62,007 평가 -4.48% | DCA 3회 평균 62,125 평가 -4.66%"
+ "summary": "2026-11-29 종가 59,942, 고점 대비 -51.94% (419일째). 분할매수 1/4 묶음 평균 62,007 평가 -3.47% | DCA 3회 평균 62,125 평가 -3.66%"
 }
