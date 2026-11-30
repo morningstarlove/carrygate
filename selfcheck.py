@@ -470,7 +470,15 @@ def check_basis(problems, notes):
             checked += 1
         best = cd.get("best")
         elig = [c for c in cd.get("contracts", []) if c.get("eligible")]
-        if best and elig and max(elig, key=lambda c: c["net_apr_pct"])["inst"] != best["inst"]:
+        if best and "exec_net_apr_pct" in best:      # 2026-11-30 P44 부터: 대표 = 호가 기준 순수익 1위
+            q = [c for c in elig if c.get("exec_net_apr_pct") is not None]
+            if not q or max(q, key=lambda c: c["exec_net_apr_pct"])["inst"] != best["inst"]:
+                problems.append("베이시스 %s: 대표 계약이 호가 기준 순수익 1위가 아니다" % coin)
+            for c in q:
+                ex = ((c["bid"] / c["spot_ask"] - 1.0) * 365.0 / c["days"] * 100.0) - (one_off if one_off is not None else c.get("fee_one_off_pct", 0.0)) * 365.0 / c["days"]
+                if abs(ex - c["exec_net_apr_pct"]) > max(0.05, 0.002 * abs(ex)):
+                    problems.append("베이시스 %s/%s: 호가 기준 연환산 불일치 (저장 %s vs 재계산 %.3f)" % (coin, c.get("inst"), c["exec_net_apr_pct"], ex))
+        elif best and elig and max(elig, key=lambda c: c["net_apr_pct"])["inst"] != best["inst"]:
             problems.append("베이시스 %s: 대표 계약이 순수익 1위가 아니다" % coin)
     return checked
 

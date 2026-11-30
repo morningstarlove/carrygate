@@ -210,35 +210,36 @@ def main(argv=None):
         rows = sorted(per_coin[c], key=lambda r: r["net_apr_pct"], reverse=True)
         if not rows:
             continue
-        elig = [r for r in rows if r["eligible"]]
+        # 2026-11-30 (P44, 사용자 결정 A): 대표 계약·진입 판정은 호가 기준(exec_net_apr_pct)으로 한다.
+        # 호가가 없는 계약은 살 수 있는 가격이 확인되지 않았으므로 대표가 될 수 없다.
+        elig = sorted((r for r in rows if r["eligible"] and r.get("exec_net_apr_pct") is not None),
+                      key=lambda r: r["exec_net_apr_pct"], reverse=True)
         best = elig[0] if elig else None
         coins[c] = {"contracts": rows, "best": best, "funding_net_apr_pct": funding.get(c)}
-        if best and (best_all is None or best["net_apr_pct"] > best_all["net_apr_pct"]):
+        if best and (best_all is None or best["exec_net_apr_pct"] > best_all["exec_net_apr_pct"]):
             best_all = best
 
     if not coins:
         verdict, state = "데이터 없음", "미상"
     elif best_all is None:
-        verdict, state = "만기 %d일 이상 남은 계약 없음" % MIN_DAYS, "대기"
-    elif best_all["net_apr_pct"] >= ENTER_APR:
+        verdict, state = "만기 %d일 이상 남고 호가가 있는 계약 없음" % MIN_DAYS, "대기"
+    elif best_all["exec_net_apr_pct"] >= ENTER_APR:
         state = "진입 가능"
-        verdict = "%s %s 확정 순 연 %.1f%% (베이시스 %.2f%%, 만기 %.0f일) — 문턱(연 %.0f%%) 충족" % (
-            best_all["coin"], best_all["inst"], best_all["net_apr_pct"], best_all["basis_pct"], best_all["days"], ENTER_APR)
+        verdict = "%s %s 호가 기준 확정 순 연 %.1f%% (베이시스 %.2f%%, 만기 %.0f일) — 문턱(연 %.0f%%) 충족" % (
+            best_all["coin"], best_all["inst"], best_all["exec_net_apr_pct"], best_all["exec_basis_pct"], best_all["days"], ENTER_APR)
     else:
         state = "대기"
-        verdict = "최고 %s %s 확정 순 연 %.1f%% — 문턱(연 %.0f%%) 미달" % (
-            best_all["coin"], best_all["inst"], best_all["net_apr_pct"], ENTER_APR)
+        verdict = "최고 %s %s 호가 기준 확정 순 연 %.1f%% — 문턱(연 %.0f%%) 미달" % (
+            best_all["coin"], best_all["inst"], best_all["exec_net_apr_pct"], ENTER_APR)
 
-    # 체결 가능 가격 기준 최고(P44, 기록만 — 위 state 판정은 그대로 둔다)
-    quoted = [r for c in coins.values() for r in c["contracts"] if r["eligible"] and r.get("exec_net_apr_pct") is not None]
-    exec_best = max(quoted, key=lambda r: r["exec_net_apr_pct"]) if quoted else None
-    if best_all is None:
-        exec_note = None
-    elif best_all.get("exec_net_apr_pct") is None:
-        exec_note = "대표 계약 %s 는 호가가 없어 체결 가능 가격을 확인하지 못했다 (마지막 체결가 기준 숫자)" % best_all["inst"]
-    else:
-        exec_note = "대표 계약 %s: 마지막 체결가 기준 순 연 %.1f%% → 호가 기준(선물 매수호가에 팔고 현물 매도호가에 삼) %.1f%%" % (
-            best_all["inst"], best_all["net_apr_pct"], best_all["exec_net_apr_pct"])
+    # 참고: 마지막 체결가 기준 1위(예전 판정 방식). 호가 기준과 크게 다르면 그 계약은 거래가 없는 것이다.
+    last_rows = [r for c in coins.values() for r in c["contracts"] if r["eligible"]]
+    last_best = max(last_rows, key=lambda r: r["net_apr_pct"]) if last_rows else None
+    exec_note = None
+    if last_best and (best_all is None or last_best["inst"] != best_all["inst"]):
+        exec_note = "마지막 체결가 기준 1위 %s 순 연 %.1f%% 는 호가 기준 %s — 판정에 쓰지 않는다" % (
+            last_best["inst"], last_best["net_apr_pct"],
+            "%.1f%%" % last_best["exec_net_apr_pct"] if last_best.get("exec_net_apr_pct") is not None else "호가 없음")
 
     now_kst = datetime.now(KST)
     out = {"schema": "carrygate-basis/1", "date": now_kst.strftime("%Y-%m-%d"),
@@ -252,11 +253,10 @@ def main(argv=None):
            "summary": {"state": state, "verdict": verdict,
                        "best_coin": best_all["coin"] if best_all else None,
                        "best_inst": best_all["inst"] if best_all else None,
-                       "best_net_apr_pct": best_all["net_apr_pct"] if best_all else None,
-                       "best_exec_net_apr_pct": best_all.get("exec_net_apr_pct") if best_all else None,
-                       "exec_best_inst": exec_best["inst"] if exec_best else None,
-                       "exec_best_net_apr_pct": exec_best["exec_net_apr_pct"] if exec_best else None,
-                       "exec_enter": bool(exec_best and exec_best["exec_net_apr_pct"] >= ENTER_APR),
+                       "best_net_apr_pct": best_all["exec_net_apr_pct"] if best_all else None,
+                       "basis": "호가 기준 (선물 매수호가에 팔고 현물 매도호가에 삼, P44 2026-11-30)",
+                       "last_price_best_inst": last_best["inst"] if last_best else None,
+                       "last_price_best_net_apr_pct": last_best["net_apr_pct"] if last_best else None,
                        "exec_note": exec_note}}
 
     print("=== 베이시스 캐리 (%s) ===" % out["date"])
@@ -272,17 +272,17 @@ def main(argv=None):
     if failed:
         print("수집 실패:", failed)
     print("판정:", verdict)
-    print("체결 가능 가격(P44, 기록만):", exec_note or "-", "| 호가 기준 최고",
-          "%s %.1f%%" % (exec_best["inst"], exec_best["exec_net_apr_pct"]) if exec_best else "없음")
+    if exec_note:
+        print("참고:", exec_note)
     if a.dry_run:
         print("\n(dry-run: 저장하지 않음)")
         return 0
     with open(a.out, "w", encoding="utf-8") as fp:
         json.dump(out, fp, ensure_ascii=False, indent=1)
     append_history({"date": out["date"], "summary": out["summary"],
-                    "coins": {c: {"net": d["best"]["net_apr_pct"], "gross": d["best"]["gross_apr_pct"],
+                    "coins": {c: {"net": d["best"]["exec_net_apr_pct"], "last_net": d["best"]["net_apr_pct"], "gross": d["best"]["gross_apr_pct"],
                                   "inst": d["best"]["inst"], "days": d["best"]["days"],
-                                  "exec_net": d["best"].get("exec_net_apr_pct"), "vol24h": d["best"].get("vol24h"),
+                                  "vol24h": d["best"].get("vol24h"),
                                   "funding_net": d["funding_net_apr_pct"]}
                               for c, d in coins.items() if d["best"]}}, a.history)
     return 0 if coins else 1
