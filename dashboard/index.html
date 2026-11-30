@@ -210,10 +210,18 @@ details{margin-top:8px} summary{cursor:pointer;font-size:13px;color:var(--accent
   }
   function rBasis(d){
     var s=section("s-basis"); s.when.textContent=d.date||"";
-    var sm=d.summary||{};
-    $("t-basis").innerHTML=sm.best_net_apr_pct!=null?sgn(sm.best_net_apr_pct,1,"%"):"-"; $("t-basis-d").textContent=(sm.best_coin||"")+" "+(sm.best_inst||"")+" · "+(sm.state||"");
-    var rows=Object.keys(d.coins||{}).filter(function(c){return d.coins[c].best;}).map(function(c){var b=d.coins[c].best; return [esc(c), esc(b.venue+" "+b.inst), num(b.days,0)+"일", sgn(b.net_apr_pct,2,"%"), d.coins[c].funding_net_apr_pct!=null?sgn(d.coins[c].funding_net_apr_pct,2,"%"):"-"];});
-    s.body.innerHTML='<div class="verdict">'+esc(sm.verdict||"")+'</div>'+tbl([{t:"코인"},{t:"계약"},{t:"만기",n:1},{t:"확정 순연",n:1},{t:"펀딩 순연",n:1}],rows)+'<div class="note">만기 7일 미만 계약은 제외. 1회성 수수료 0.30%를 만기까지 연환산해 차감.</div>';
+    var sm=d.summary||{}; var isNew=!!sm.basis;   // 2026-11-30 제안함 P44 부터: 호가 기준 판정
+    $("t-basis").innerHTML=sm.best_net_apr_pct!=null?sgn(sm.best_net_apr_pct,1,"%"):"-"; $("t-basis-d").textContent=(sm.best_coin||"")+" "+(sm.best_inst||"")+" · "+(sm.state||"")+(isNew?" · 호가 기준":"");
+    var rows=[]; Object.keys(d.coins||{}).forEach(function(c){ var cd=d.coins[c]||{}; var b=cd.best; var fn=cd.funding_net_apr_pct!=null?sgn(cd.funding_net_apr_pct,2,"%"):"-";
+      if(!b){ if(isNew) rows.push([esc(c), pill("호가 없음","neutral"), "-", "-", "-", fn]); return; }
+      var hasExec=b.exec_net_apr_pct!==undefined;
+      rows.push([esc(c), esc(b.venue+" "+b.inst), num(b.days,0)+"일", sgn(hasExec?b.exec_net_apr_pct:b.net_apr_pct,2,"%"), hasExec?sgn(b.net_apr_pct,2,"%"):"-", fn]); });
+    var foot=isNew?"선물은 매수호가에 팔고 현물은 매도호가에 산다고 본 값으로 판정한다(2026-11-30, 제안함 P44). 호가 없는 계약은 제외. 만기 7일 미만 제외. 1회성 수수료 0.30%를 만기까지 연환산해 차감."
+                  :"이 사본은 예전 형식이라 첫 숫자 열이 마지막 체결가 기준이다(호가 기준 값 없음). 만기 7일 미만 계약은 제외. 1회성 수수료 0.30%를 만기까지 연환산해 차감.";
+    s.body.innerHTML='<div class="verdict">'+esc(sm.verdict||"")+'</div>'+
+      tbl([{t:"코인"},{t:"계약"},{t:"만기",n:1},{t:isNew?"호가 기준 순연":"확정 순연 (체결가 기준)",n:1},{t:"체결가 기준 (참고)",n:1},{t:"펀딩 순연",n:1}],rows)+
+      (sm.exec_note?'<div class="note">'+esc(sm.exec_note)+'</div>':'')+
+      '<div class="note">'+esc(foot)+'</div>';
   }
   function rTurtle(d){
     var s=section("s-turtle"); s.when.textContent=d.date||"";
