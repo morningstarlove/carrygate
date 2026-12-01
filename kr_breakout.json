@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at_utc": "2026-11-30T19:50:43Z",
+ "generated_at_utc": "2026-12-01T07:14:42Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -74,25 +74,58 @@
   }
  },
  "forward": {
-  "days": 39,
+  "days": 40,
   "from": "2026-10-05",
-  "to": "2026-11-30",
-  "codes": 370,
+  "to": "2026-12-01",
+  "codes": 372,
   "bar_errors": 0,
   "stale_codes": 1,
   "by_source": {
-   "naver_api": 3,
-   "yahoo": 1,
-   "yahoo+naver_api": 365,
-   "yahoo+naver_api+gapfill": 1
+   "yahoo+gapfill": 4,
+   "yahoo": 282,
+   "yahoo+naver_api": 86
   },
   "skipped_days": [
    "2026-10-05"
   ],
-  "gap_filled": 1,
+  "gap_filled": 4,
   "gap_filled_codes": {
+   "271160": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30"
+   ],
+   "345290": [
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30"
+   ],
    "493410": [
-    "2026-11-16"
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30"
+   ],
+   "498150": [
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30"
    ]
   },
   "gap_unfilled": 1,
@@ -101,75 +134,20 @@
  "signals_today": {
   "base": [
    {
-    "code": "000660",
-    "name": "SK hynix Inc.",
-    "group": "Semiconductors",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 1249000.0,
-    "pattern_low": 1095857.14,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 1348920 이상이면 포기)",
-    "stop_plan": "max(1095857, 진입가×0.93)"
-   },
-   {
-    "code": "267260",
-    "name": "HD Hyundai Electric",
-    "group": "Electrical Products",
-    "pattern": "triangle",
+    "code": "126340",
+    "name": "VINATECH CO,. LTD.",
+    "group": "Electronic Components",
+    "pattern": "box",
     "patterns": [
      "box",
-     "triangle"
+     "triangle",
+     "flag"
     ],
-    "signal_close": 453000.0,
-    "pattern_low": 380741.94,
+    "signal_close": 118100.0,
+    "pattern_low": 77100.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 489240 이상이면 포기)",
-    "stop_plan": "max(380742, 진입가×0.93)"
-   },
-   {
-    "code": "039490",
-    "name": "Kiwoom Securities Co., Ltd",
-    "group": "Investment Banks/Brokers",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 256500.0,
-    "pattern_low": 178400.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 277020 이상이면 포기)",
-    "stop_plan": "max(178400, 진입가×0.93)"
-   },
-   {
-    "code": "006800",
-    "name": "MIRAE ASSET SECURITIES CO., LTD.",
-    "group": "Investment Banks/Brokers",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 25300.0,
-    "pattern_low": 17850.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 27324 이상이면 포기)",
-    "stop_plan": "max(17850, 진입가×0.93)"
-   },
-   {
-    "code": "043260",
-    "name": "Sungho Electronics Corp.",
-    "group": "Electronic Components",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 26400.0,
-    "pattern_low": 22741.42,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 28512 이상이면 포기)",
-    "stop_plan": "max(22741, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 127548 이상이면 포기)",
+    "stop_plan": "max(77100, 진입가×0.93)"
    },
    {
     "code": "016360",
@@ -179,169 +157,29 @@
     "patterns": [
      "box"
     ],
-    "signal_close": 82500.0,
+    "signal_close": 83500.0,
     "pattern_low": 66500.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 89100 이상이면 포기)",
+    "sync_by": "week",
+    "entry_plan": "내일 시가 (시가가 90180 이상이면 포기)",
     "stop_plan": "max(66500, 진입가×0.93)"
-   },
-   {
-    "code": "203650",
-    "name": "Dream Security Co., Ltd.",
-    "group": "Packaged Software",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 2820.0,
-    "pattern_low": 1824.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 3046 이상이면 포기)",
-    "stop_plan": "max(1824, 진입가×0.93)"
-   },
-   {
-    "code": "218410",
-    "name": "RFHIC Corp.",
-    "group": "Semiconductors",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 72700.0,
-    "pattern_low": 50300.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 78516 이상이면 포기)",
-    "stop_plan": "max(50300, 진입가×0.93)"
-   },
-   {
-    "code": "000500",
-    "name": "Gaon Cable Co., Ltd.",
-    "group": "Electrical Products",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 242000.0,
-    "pattern_low": 211700.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 261360 이상이면 포기)",
-    "stop_plan": "max(211700, 진입가×0.93)"
-   },
-   {
-    "code": "005940",
-    "name": "NH INVESTMENT & SECURITIES CO.LTD.",
-    "group": "Investment Banks/Brokers",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 25300.0,
-    "pattern_low": 21400.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 27324 이상이면 포기)",
-    "stop_plan": "max(21400, 진입가×0.93)"
    }
   ],
   "no_sector": [
    {
-    "code": "000660",
-    "name": "SK hynix Inc.",
-    "group": "Semiconductors",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 1249000.0,
-    "pattern_low": 1095857.14,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 1348920 이상이면 포기)",
-    "stop_plan": "max(1095857, 진입가×0.93)"
-   },
-   {
-    "code": "066570",
-    "name": "LG Electronics Inc.",
-    "group": "Electronics/Appliances",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 154400.0,
-    "pattern_low": 134100.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 166752 이상이면 포기)",
-    "stop_plan": "max(134100, 진입가×0.93)"
-   },
-   {
-    "code": "011070",
-    "name": "LG Innotek Co., Ltd",
-    "group": "Electronic Production Equipment",
+    "code": "126340",
+    "name": "VINATECH CO,. LTD.",
+    "group": "Electronic Components",
     "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 318000.0,
-    "pattern_low": 250000.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 343440 이상이면 포기)",
-    "stop_plan": "max(250000, 진입가×0.93)"
-   },
-   {
-    "code": "267260",
-    "name": "HD Hyundai Electric",
-    "group": "Electrical Products",
-    "pattern": "triangle",
     "patterns": [
      "box",
-     "triangle"
+     "triangle",
+     "flag"
     ],
-    "signal_close": 453000.0,
-    "pattern_low": 380741.94,
+    "signal_close": 118100.0,
+    "pattern_low": 77100.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 489240 이상이면 포기)",
-    "stop_plan": "max(380742, 진입가×0.93)"
-   },
-   {
-    "code": "039490",
-    "name": "Kiwoom Securities Co., Ltd",
-    "group": "Investment Banks/Brokers",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 256500.0,
-    "pattern_low": 178400.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 277020 이상이면 포기)",
-    "stop_plan": "max(178400, 진입가×0.93)"
-   },
-   {
-    "code": "006800",
-    "name": "MIRAE ASSET SECURITIES CO., LTD.",
-    "group": "Investment Banks/Brokers",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 25300.0,
-    "pattern_low": 17850.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 27324 이상이면 포기)",
-    "stop_plan": "max(17850, 진입가×0.93)"
-   },
-   {
-    "code": "043260",
-    "name": "Sungho Electronics Corp.",
-    "group": "Electronic Components",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 26400.0,
-    "pattern_low": 22741.42,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 28512 이상이면 포기)",
-    "stop_plan": "max(22741, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 127548 이상이면 포기)",
+    "stop_plan": "max(77100, 진입가×0.93)"
    },
    {
     "code": "016360",
@@ -351,170 +189,43 @@
     "patterns": [
      "box"
     ],
-    "signal_close": 82500.0,
+    "signal_close": 83500.0,
     "pattern_low": 66500.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 89100 이상이면 포기)",
+    "sync_by": "week",
+    "entry_plan": "내일 시가 (시가가 90180 이상이면 포기)",
     "stop_plan": "max(66500, 진입가×0.93)"
    },
    {
-    "code": "203650",
-    "name": "Dream Security Co., Ltd.",
-    "group": "Packaged Software",
+    "code": "018880",
+    "name": "Hanon Systems",
+    "group": "Auto Parts: OEM",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 2820.0,
-    "pattern_low": 1824.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 3046 이상이면 포기)",
-    "stop_plan": "max(1824, 진입가×0.93)"
-   },
-   {
-    "code": "218410",
-    "name": "RFHIC Corp.",
-    "group": "Semiconductors",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 72700.0,
-    "pattern_low": 50300.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 78516 이상이면 포기)",
-    "stop_plan": "max(50300, 진입가×0.93)"
-   },
-   {
-    "code": "032820",
-    "name": "Woori Technology Inc.",
-    "group": "Electronics/Appliances",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 9290.0,
-    "pattern_low": 8236.67,
+    "signal_close": 3440.0,
+    "pattern_low": 2820.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 10033 이상이면 포기)",
-    "stop_plan": "max(8237, 진입가×0.93)"
-   },
-   {
-    "code": "000500",
-    "name": "Gaon Cable Co., Ltd.",
-    "group": "Electrical Products",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 242000.0,
-    "pattern_low": 211700.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 261360 이상이면 포기)",
-    "stop_plan": "max(211700, 진입가×0.93)"
-   },
-   {
-    "code": "323410",
-    "name": "KakaoBank Corp.",
-    "group": "Regional Banks",
-    "pattern": "cup_handle",
-    "patterns": [
-     "box",
-     "cup_handle"
-    ],
-    "signal_close": 22750.0,
-    "pattern_low": 20600.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 24570 이상이면 포기)",
-    "stop_plan": "max(20600, 진입가×0.93)"
-   },
-   {
-    "code": "005940",
-    "name": "NH INVESTMENT & SECURITIES CO.LTD.",
-    "group": "Investment Banks/Brokers",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 25300.0,
-    "pattern_low": 21400.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 27324 이상이면 포기)",
-    "stop_plan": "max(21400, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 3715 이상이면 포기)",
+    "stop_plan": "max(2820, 진입가×0.93)"
    }
   ],
   "hold_10": [
    {
-    "code": "000660",
-    "name": "SK hynix Inc.",
-    "group": "Semiconductors",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 1249000.0,
-    "pattern_low": 1095857.14,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 1348920 이상이면 포기)",
-    "stop_plan": "max(1095857, 진입가×0.93)"
-   },
-   {
-    "code": "267260",
-    "name": "HD Hyundai Electric",
-    "group": "Electrical Products",
-    "pattern": "triangle",
+    "code": "126340",
+    "name": "VINATECH CO,. LTD.",
+    "group": "Electronic Components",
+    "pattern": "box",
     "patterns": [
      "box",
-     "triangle"
+     "triangle",
+     "flag"
     ],
-    "signal_close": 453000.0,
-    "pattern_low": 380741.94,
+    "signal_close": 118100.0,
+    "pattern_low": 77100.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 489240 이상이면 포기)",
-    "stop_plan": "max(380742, 진입가×0.93)"
-   },
-   {
-    "code": "039490",
-    "name": "Kiwoom Securities Co., Ltd",
-    "group": "Investment Banks/Brokers",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 256500.0,
-    "pattern_low": 178400.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 277020 이상이면 포기)",
-    "stop_plan": "max(178400, 진입가×0.93)"
-   },
-   {
-    "code": "006800",
-    "name": "MIRAE ASSET SECURITIES CO., LTD.",
-    "group": "Investment Banks/Brokers",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 25300.0,
-    "pattern_low": 17850.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 27324 이상이면 포기)",
-    "stop_plan": "max(17850, 진입가×0.93)"
-   },
-   {
-    "code": "043260",
-    "name": "Sungho Electronics Corp.",
-    "group": "Electronic Components",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 26400.0,
-    "pattern_low": 22741.42,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 28512 이상이면 포기)",
-    "stop_plan": "max(22741, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 127548 이상이면 포기)",
+    "stop_plan": "max(77100, 진입가×0.93)"
    },
    {
     "code": "016360",
@@ -524,141 +235,29 @@
     "patterns": [
      "box"
     ],
-    "signal_close": 82500.0,
+    "signal_close": 83500.0,
     "pattern_low": 66500.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 89100 이상이면 포기)",
+    "sync_by": "week",
+    "entry_plan": "내일 시가 (시가가 90180 이상이면 포기)",
     "stop_plan": "max(66500, 진입가×0.93)"
-   },
-   {
-    "code": "203650",
-    "name": "Dream Security Co., Ltd.",
-    "group": "Packaged Software",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 2820.0,
-    "pattern_low": 1824.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 3046 이상이면 포기)",
-    "stop_plan": "max(1824, 진입가×0.93)"
-   },
-   {
-    "code": "218410",
-    "name": "RFHIC Corp.",
-    "group": "Semiconductors",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 72700.0,
-    "pattern_low": 50300.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 78516 이상이면 포기)",
-    "stop_plan": "max(50300, 진입가×0.93)"
-   },
-   {
-    "code": "000500",
-    "name": "Gaon Cable Co., Ltd.",
-    "group": "Electrical Products",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 242000.0,
-    "pattern_low": 211700.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 261360 이상이면 포기)",
-    "stop_plan": "max(211700, 진입가×0.93)"
-   },
-   {
-    "code": "005940",
-    "name": "NH INVESTMENT & SECURITIES CO.LTD.",
-    "group": "Investment Banks/Brokers",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 25300.0,
-    "pattern_low": 21400.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 27324 이상이면 포기)",
-    "stop_plan": "max(21400, 진입가×0.93)"
    }
   ],
   "risk_2": [
    {
-    "code": "000660",
-    "name": "SK hynix Inc.",
-    "group": "Semiconductors",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 1249000.0,
-    "pattern_low": 1095857.14,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 1348920 이상이면 포기)",
-    "stop_plan": "max(1095857, 진입가×0.93)"
-   },
-   {
-    "code": "267260",
-    "name": "HD Hyundai Electric",
-    "group": "Electrical Products",
-    "pattern": "triangle",
+    "code": "126340",
+    "name": "VINATECH CO,. LTD.",
+    "group": "Electronic Components",
+    "pattern": "box",
     "patterns": [
      "box",
-     "triangle"
+     "triangle",
+     "flag"
     ],
-    "signal_close": 453000.0,
-    "pattern_low": 380741.94,
+    "signal_close": 118100.0,
+    "pattern_low": 77100.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 489240 이상이면 포기)",
-    "stop_plan": "max(380742, 진입가×0.93)"
-   },
-   {
-    "code": "039490",
-    "name": "Kiwoom Securities Co., Ltd",
-    "group": "Investment Banks/Brokers",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 256500.0,
-    "pattern_low": 178400.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 277020 이상이면 포기)",
-    "stop_plan": "max(178400, 진입가×0.93)"
-   },
-   {
-    "code": "006800",
-    "name": "MIRAE ASSET SECURITIES CO., LTD.",
-    "group": "Investment Banks/Brokers",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 25300.0,
-    "pattern_low": 17850.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 27324 이상이면 포기)",
-    "stop_plan": "max(17850, 진입가×0.93)"
-   },
-   {
-    "code": "043260",
-    "name": "Sungho Electronics Corp.",
-    "group": "Electronic Components",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 26400.0,
-    "pattern_low": 22741.42,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 28512 이상이면 포기)",
-    "stop_plan": "max(22741, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 127548 이상이면 포기)",
+    "stop_plan": "max(77100, 진입가×0.93)"
    },
    {
     "code": "016360",
@@ -668,141 +267,29 @@
     "patterns": [
      "box"
     ],
-    "signal_close": 82500.0,
+    "signal_close": 83500.0,
     "pattern_low": 66500.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 89100 이상이면 포기)",
+    "sync_by": "week",
+    "entry_plan": "내일 시가 (시가가 90180 이상이면 포기)",
     "stop_plan": "max(66500, 진입가×0.93)"
-   },
-   {
-    "code": "203650",
-    "name": "Dream Security Co., Ltd.",
-    "group": "Packaged Software",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 2820.0,
-    "pattern_low": 1824.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 3046 이상이면 포기)",
-    "stop_plan": "max(1824, 진입가×0.93)"
-   },
-   {
-    "code": "218410",
-    "name": "RFHIC Corp.",
-    "group": "Semiconductors",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 72700.0,
-    "pattern_low": 50300.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 78516 이상이면 포기)",
-    "stop_plan": "max(50300, 진입가×0.93)"
-   },
-   {
-    "code": "000500",
-    "name": "Gaon Cable Co., Ltd.",
-    "group": "Electrical Products",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 242000.0,
-    "pattern_low": 211700.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 261360 이상이면 포기)",
-    "stop_plan": "max(211700, 진입가×0.93)"
-   },
-   {
-    "code": "005940",
-    "name": "NH INVESTMENT & SECURITIES CO.LTD.",
-    "group": "Investment Banks/Brokers",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 25300.0,
-    "pattern_low": 21400.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 27324 이상이면 포기)",
-    "stop_plan": "max(21400, 진입가×0.93)"
    }
   ],
   "no_flag": [
    {
-    "code": "000660",
-    "name": "SK hynix Inc.",
-    "group": "Semiconductors",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 1249000.0,
-    "pattern_low": 1095857.14,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 1348920 이상이면 포기)",
-    "stop_plan": "max(1095857, 진입가×0.93)"
-   },
-   {
-    "code": "267260",
-    "name": "HD Hyundai Electric",
-    "group": "Electrical Products",
-    "pattern": "triangle",
+    "code": "126340",
+    "name": "VINATECH CO,. LTD.",
+    "group": "Electronic Components",
+    "pattern": "box",
     "patterns": [
      "box",
-     "triangle"
+     "triangle",
+     "flag"
     ],
-    "signal_close": 453000.0,
-    "pattern_low": 380741.94,
+    "signal_close": 118100.0,
+    "pattern_low": 77100.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 489240 이상이면 포기)",
-    "stop_plan": "max(380742, 진입가×0.93)"
-   },
-   {
-    "code": "039490",
-    "name": "Kiwoom Securities Co., Ltd",
-    "group": "Investment Banks/Brokers",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 256500.0,
-    "pattern_low": 178400.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 277020 이상이면 포기)",
-    "stop_plan": "max(178400, 진입가×0.93)"
-   },
-   {
-    "code": "006800",
-    "name": "MIRAE ASSET SECURITIES CO., LTD.",
-    "group": "Investment Banks/Brokers",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 25300.0,
-    "pattern_low": 17850.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 27324 이상이면 포기)",
-    "stop_plan": "max(17850, 진입가×0.93)"
-   },
-   {
-    "code": "043260",
-    "name": "Sungho Electronics Corp.",
-    "group": "Electronic Components",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 26400.0,
-    "pattern_low": 22741.42,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 28512 이상이면 포기)",
-    "stop_plan": "max(22741, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 127548 이상이면 포기)",
+    "stop_plan": "max(77100, 진입가×0.93)"
    },
    {
     "code": "016360",
@@ -812,58 +299,15 @@
     "patterns": [
      "box"
     ],
-    "signal_close": 82500.0,
+    "signal_close": 83500.0,
     "pattern_low": 66500.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 89100 이상이면 포기)",
+    "sync_by": "week",
+    "entry_plan": "내일 시가 (시가가 90180 이상이면 포기)",
     "stop_plan": "max(66500, 진입가×0.93)"
-   },
-   {
-    "code": "203650",
-    "name": "Dream Security Co., Ltd.",
-    "group": "Packaged Software",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 2820.0,
-    "pattern_low": 1824.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 3046 이상이면 포기)",
-    "stop_plan": "max(1824, 진입가×0.93)"
-   },
-   {
-    "code": "000500",
-    "name": "Gaon Cable Co., Ltd.",
-    "group": "Electrical Products",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 242000.0,
-    "pattern_low": 211700.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 261360 이상이면 포기)",
-    "stop_plan": "max(211700, 진입가×0.93)"
-   },
-   {
-    "code": "005940",
-    "name": "NH INVESTMENT & SECURITIES CO.LTD.",
-    "group": "Investment Banks/Brokers",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 25300.0,
-    "pattern_low": 21400.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 27324 이상이면 포기)",
-    "stop_plan": "max(21400, 진입가×0.93)"
    }
   ]
  },
- "signal_date": "2026-11-30",
+ "signal_date": "2026-12-01",
  "signals_frozen": false,
  "frozen_dates": [
   "2026-10-06",
@@ -904,7 +348,7 @@
  "variants": {
   "base": {
    "label": "동조 업종 + 패턴 돌파 (기본)",
-   "signals": 52,
+   "signals": 53,
    "trades": 16,
    "wins": 1,
    "win_rate": 6.25,
@@ -912,13 +356,13 @@
    "avg_loss_pct": -7.34,
    "payoff": 1.32,
    "profit_factor": 0.09,
-   "total_return_pct": -1.52,
-   "equity_final": 9847610,
+   "total_return_pct": -1.68,
+   "equity_final": 9831850,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 5.88,
    "skipped": {
     "gap": 0,
-    "limit": 20,
+    "limit": 29,
     "cooldown": 5,
     "size": 1,
     "no_bar": 0,
@@ -973,7 +417,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -1.52
+    "2026": -1.68
    },
    "open_positions": [
     {
@@ -985,9 +429,9 @@
      "entry": 9638.83,
      "stop": 8964.11,
      "shares": 132,
-     "bars_held": 19,
-     "last_close": 13440.0,
-     "unrealized_pct": 39.44
+     "bars_held": 20,
+     "last_close": 13140.0,
+     "unrealized_pct": 36.32
     },
     {
      "code": "090430",
@@ -998,22 +442,22 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 7,
-     "last_close": 138100.0,
-     "unrealized_pct": -2.83
+     "bars_held": 8,
+     "last_close": 139000.0,
+     "unrealized_pct": -2.2
     },
     {
      "code": "319400",
-     "name": "HUYNDAI MOVEX Co. Ltd.",
+     "name": null,
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 78,
-     "bars_held": 4,
-     "last_close": 19600.0,
-     "unrealized_pct": 16.32
+     "bars_held": 5,
+     "last_close": 19350.0,
+     "unrealized_pct": 14.83
     },
     {
      "code": "125490",
@@ -1024,9 +468,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 116,
-     "bars_held": 4,
-     "last_close": 12880.0,
-     "unrealized_pct": 14.55
+     "bars_held": 5,
+     "last_close": 13570.0,
+     "unrealized_pct": 20.69
     },
     {
      "code": "263860",
@@ -1037,15 +481,15 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 32,
-     "bars_held": 3,
-     "last_close": 48400.0,
-     "unrealized_pct": 19.74
+     "bars_held": 4,
+     "last_close": 47000.0,
+     "unrealized_pct": 16.28
     }
    ]
   },
   "no_sector": {
    "label": "패턴 돌파만 (업종 동조 없음, 대조군)",
-   "signals": 132,
+   "signals": 135,
    "trades": 31,
    "wins": 1,
    "win_rate": 3.23,
@@ -1053,14 +497,14 @@
    "avg_loss_pct": -7.25,
    "payoff": 0.92,
    "profit_factor": 0.03,
-   "total_return_pct": -11.8,
-   "equity_final": 8819806,
+   "total_return_pct": -13.74,
+   "equity_final": 8625606,
    "max_drawdown_pct": 20.82,
    "avg_hold_days": 4.03,
    "skipped": {
     "gap": 0,
-    "limit": 81,
-    "cooldown": 21,
+    "limit": 95,
+    "cooldown": 24,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
@@ -1119,7 +563,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -11.8
+    "2026": -13.74
    },
    "open_positions": [
     {
@@ -1131,9 +575,9 @@
      "entry": 9638.83,
      "stop": 8964.11,
      "shares": 125,
-     "bars_held": 19,
-     "last_close": 13440.0,
-     "unrealized_pct": 39.44
+     "bars_held": 20,
+     "last_close": 13140.0,
+     "unrealized_pct": 36.32
     },
     {
      "code": "035900",
@@ -1144,9 +588,9 @@
      "entry": 44332.6,
      "stop": 41229.32,
      "shares": 26,
-     "bars_held": 12,
-     "last_close": 51900.0,
-     "unrealized_pct": 17.07
+     "bars_held": 13,
+     "last_close": 49050.0,
+     "unrealized_pct": 10.64
     },
     {
      "code": "437730",
@@ -1157,22 +601,22 @@
      "entry": 52858.1,
      "stop": 49158.03,
      "shares": 22,
-     "bars_held": 8,
-     "last_close": 69400.0,
-     "unrealized_pct": 31.29
+     "bars_held": 9,
+     "last_close": 68200.0,
+     "unrealized_pct": 29.02
     },
     {
      "code": "319400",
-     "name": "HUYNDAI MOVEX Co. Ltd.",
+     "name": null,
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 68,
-     "bars_held": 4,
-     "last_close": 19600.0,
-     "unrealized_pct": 16.32
+     "bars_held": 5,
+     "last_close": 19350.0,
+     "unrealized_pct": 14.83
     },
     {
      "code": "263860",
@@ -1183,15 +627,15 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 28,
-     "bars_held": 3,
-     "last_close": 48400.0,
-     "unrealized_pct": 19.74
+     "bars_held": 4,
+     "last_close": 47000.0,
+     "unrealized_pct": 16.28
     }
    ]
   },
   "hold_10": {
    "label": "동조 + 패턴, 보유 10일",
-   "signals": 52,
+   "signals": 53,
    "trades": 18,
    "wins": 2,
    "win_rate": 11.11,
@@ -1199,13 +643,13 @@
    "avg_loss_pct": -6.73,
    "payoff": 1.83,
    "profit_factor": 0.23,
-   "total_return_pct": -4.82,
-   "equity_final": 9517698,
+   "total_return_pct": -4.44,
+   "equity_final": 9555558,
    "max_drawdown_pct": 12.95,
    "avg_hold_days": 5.06,
    "skipped": {
     "gap": 0,
-    "limit": 18,
+    "limit": 27,
     "cooldown": 8,
     "size": 1,
     "no_bar": 0,
@@ -1260,7 +704,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -4.82
+    "2026": -4.44
    },
    "open_positions": [
     {
@@ -1272,22 +716,22 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 7,
-     "last_close": 138100.0,
-     "unrealized_pct": -2.83
+     "bars_held": 8,
+     "last_close": 139000.0,
+     "unrealized_pct": -2.2
     },
     {
      "code": "319400",
-     "name": "HUYNDAI MOVEX Co. Ltd.",
+     "name": null,
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 76,
-     "bars_held": 4,
-     "last_close": 19600.0,
-     "unrealized_pct": 16.32
+     "bars_held": 5,
+     "last_close": 19350.0,
+     "unrealized_pct": 14.83
     },
     {
      "code": "125490",
@@ -1298,9 +742,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 114,
-     "bars_held": 4,
-     "last_close": 12880.0,
-     "unrealized_pct": 14.55
+     "bars_held": 5,
+     "last_close": 13570.0,
+     "unrealized_pct": 20.69
     },
     {
      "code": "263860",
@@ -1311,28 +755,28 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 31,
-     "bars_held": 3,
-     "last_close": 48400.0,
-     "unrealized_pct": 19.74
+     "bars_held": 4,
+     "last_close": 47000.0,
+     "unrealized_pct": 16.28
     },
     {
      "code": "192820",
-     "name": "COSMAX, Inc.",
+     "name": null,
      "group": "Household/Personal Care",
      "pattern": "flag",
      "entry_date": "2026-11-26",
      "entry": 327981.0,
      "stop": 305022.33,
      "shares": 3,
-     "bars_held": 3,
-     "last_close": 322500.0,
-     "unrealized_pct": -1.67
+     "bars_held": 4,
+     "last_close": 327000.0,
+     "unrealized_pct": -0.3
     }
    ]
   },
   "risk_2": {
    "label": "동조 + 패턴, 위험 2% (명목 상한 30%)",
-   "signals": 55,
+   "signals": 56,
    "trades": 12,
    "wins": 1,
    "win_rate": 8.33,
@@ -1340,15 +784,15 @@
    "avg_loss_pct": -7.26,
    "payoff": 1.5,
    "profit_factor": 0.14,
-   "total_return_pct": -3.06,
-   "equity_final": 9694014,
+   "total_return_pct": -4.55,
+   "equity_final": 9545114,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 4.42,
    "skipped": {
     "gap": 0,
     "limit": 0,
     "cooldown": 1,
-    "size": 30,
+    "size": 39,
     "no_bar": 0,
     "pattern": 0
    },
@@ -1406,7 +850,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -3.06
+    "2026": -4.55
    },
    "open_positions": [
     {
@@ -1418,9 +862,9 @@
      "entry": 9638.83,
      "stop": 8964.11,
      "shares": 247,
-     "bars_held": 19,
-     "last_close": 13440.0,
-     "unrealized_pct": 39.44
+     "bars_held": 20,
+     "last_close": 13140.0,
+     "unrealized_pct": 36.32
     },
     {
      "code": "090430",
@@ -1431,9 +875,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 18,
-     "bars_held": 7,
-     "last_close": 138100.0,
-     "unrealized_pct": -2.83
+     "bars_held": 8,
+     "last_close": 139000.0,
+     "unrealized_pct": -2.2
     },
     {
      "code": "263860",
@@ -1444,15 +888,15 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 65,
-     "bars_held": 3,
-     "last_close": 48400.0,
-     "unrealized_pct": 19.74
+     "bars_held": 4,
+     "last_close": 47000.0,
+     "unrealized_pct": 16.28
     }
    ]
   },
   "no_flag": {
    "label": "동조 + 패턴, 깃발형 제외",
-   "signals": 31,
+   "signals": 32,
    "trades": 11,
    "wins": 1,
    "win_rate": 9.09,
@@ -1460,13 +904,13 @@
    "avg_loss_pct": -7.29,
    "payoff": 1.52,
    "profit_factor": 0.15,
-   "total_return_pct": 0.95,
-   "equity_final": 10094798,
+   "total_return_pct": 1.06,
+   "equity_final": 10105838,
    "max_drawdown_pct": 9.14,
    "avg_hold_days": 7.64,
    "skipped": {
     "gap": 0,
-    "limit": 6,
+    "limit": 14,
     "cooldown": 3,
     "size": 0,
     "no_bar": 0,
@@ -1516,7 +960,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 0.95
+    "2026": 1.06
    },
    "open_positions": [
     {
@@ -1528,9 +972,9 @@
      "entry": 9638.83,
      "stop": 8964.11,
      "shares": 137,
-     "bars_held": 19,
-     "last_close": 13440.0,
-     "unrealized_pct": 39.44
+     "bars_held": 20,
+     "last_close": 13140.0,
+     "unrealized_pct": 36.32
     },
     {
      "code": "090430",
@@ -1541,22 +985,22 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 7,
-     "last_close": 138100.0,
-     "unrealized_pct": -2.83
+     "bars_held": 8,
+     "last_close": 139000.0,
+     "unrealized_pct": -2.2
     },
     {
      "code": "319400",
-     "name": "HUYNDAI MOVEX Co. Ltd.",
+     "name": null,
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 81,
-     "bars_held": 4,
-     "last_close": 19600.0,
-     "unrealized_pct": 16.32
+     "bars_held": 5,
+     "last_close": 19350.0,
+     "unrealized_pct": 14.83
     },
     {
      "code": "125490",
@@ -1567,9 +1011,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 121,
-     "bars_held": 4,
-     "last_close": 12880.0,
-     "unrealized_pct": 14.55
+     "bars_held": 5,
+     "last_close": 13570.0,
+     "unrealized_pct": 20.69
     },
     {
      "code": "000100",
@@ -1580,9 +1024,9 @@
      "entry": 82546.9,
      "stop": 76768.62,
      "shares": 16,
-     "bars_held": 3,
-     "last_close": 82100.0,
-     "unrealized_pct": -0.54
+     "bars_held": 4,
+     "last_close": 80900.0,
+     "unrealized_pct": -2.0
     }
    ]
   }
