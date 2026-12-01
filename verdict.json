@@ -1,7 +1,7 @@
 {
   "schema": "carrygate-verdict/1",
-  "date": "2026-12-01",
-  "generated_at_utc": "2026-12-01T10:30:54Z",
+  "date": "2026-12-02",
+  "generated_at_utc": "2026-12-01T16:26:34Z",
   "criteria_sealed": "2026-11-18",
   "tracks": {
     "kr_breakout": {
@@ -279,10 +279,10 @@
               "profit_factor": 0.126
             },
             "zone_limit": {
-              "trades": 7,
+              "trades": 8,
               "wins": 1,
-              "net_pct": -4.1097,
-              "profit_factor": 0.186
+              "net_pct": -4.4205,
+              "profit_factor": 0.175
             },
             "target_2r": {
               "trades": 6,
@@ -513,85 +513,92 @@
       }
     },
     "scalp": {
-      "history_days": 64,
+      "history_days": 65,
       "combos": 810,
-      "candidates": 9,
+      "candidates": 13,
       "top": [
         {
-          "key": "hyperliquid:LINK:30m:vwap_fade_lim",
-          "net_pct": 22.193,
-          "days": 49,
-          "pos_days": 30,
+          "key": "okx:ETH:30m:vwap_fade_lim",
+          "net_pct": 24.895,
+          "days": 50,
+          "pos_days": 31,
           "trades": 76
         },
         {
-          "key": "okx:ETH:30m:vwap_fade_lim",
-          "net_pct": 21.566,
-          "days": 49,
-          "pos_days": 30,
-          "trades": 74
-        },
-        {
-          "key": "hyperliquid:DOGE:30m:vwap_fade_lim",
-          "net_pct": 19.278,
-          "days": 49,
+          "key": "hyperliquid:LINK:30m:vwap_fade_lim",
+          "net_pct": 22.877,
+          "days": 50,
           "pos_days": 31,
-          "trades": 70
+          "trades": 77
         },
         {
           "key": "okx:ETH:30m:vwap_fade",
-          "net_pct": 18.286,
-          "days": 49,
+          "net_pct": 21.494,
+          "days": 50,
+          "pos_days": 31,
+          "trades": 76
+        },
+        {
+          "key": "hyperliquid:DOGE:30m:vwap_fade_lim",
+          "net_pct": 19.647,
+          "days": 50,
+          "pos_days": 32,
+          "trades": 72
+        },
+        {
+          "key": "hyperliquid:DOGE:30m:vwap_fade",
+          "net_pct": 19.274,
+          "days": 50,
+          "pos_days": 30,
+          "trades": 75
+        },
+        {
+          "key": "hyperliquid:LINK:30m:vwap_fade",
+          "net_pct": 18.821,
+          "days": 50,
+          "pos_days": 31,
+          "trades": 77
+        },
+        {
+          "key": "okx:DOGE:30m:vwap_fade_lim",
+          "net_pct": 18.282,
+          "days": 50,
           "pos_days": 30,
           "trades": 74
         },
         {
-          "key": "hyperliquid:LINK:30m:vwap_fade",
-          "net_pct": 18.145,
-          "days": 49,
+          "key": "okx:DOGE:30m:vwap_fade",
+          "net_pct": 14.007,
+          "days": 50,
           "pos_days": 30,
-          "trades": 76
+          "trades": 74
+        },
+        {
+          "key": "okx:BTC:30m:vwap_fade_lim",
+          "net_pct": 13.414,
+          "days": 50,
+          "pos_days": 30,
+          "trades": 75
         },
         {
           "key": "okx:XRP:30m:mr_z20_lim",
-          "net_pct": 10.308,
-          "days": 49,
+          "net_pct": 9.723,
+          "days": 50,
           "pos_days": 31,
-          "trades": 99
-        },
-        {
-          "key": "okx:DOGE:60m:mr_z20_lim",
-          "net_pct": 10.14,
-          "days": 49,
-          "pos_days": 30,
-          "trades": 50
-        },
-        {
-          "key": "hyperliquid:DOGE:60m:mr_z20_lim",
-          "net_pct": 8.147,
-          "days": 49,
-          "pos_days": 30,
-          "trades": 49
-        },
-        {
-          "key": "okx:XRP:30m:mr_z20",
-          "net_pct": 4.51,
-          "days": 49,
-          "pos_days": 30,
-          "trades": 99
+          "trades": 101
         }
       ],
       "warnings": [],
       "noise_floor": {
         "sims": 500,
         "seed": 7,
-        "median": 17,
-        "p95": 24,
-        "max": 31,
+        "median": 21,
+        "p95": 30,
+        "max": 40,
         "note": "부호 뒤집기(실력 0) 기록에 같은 후보 규칙을 적용했을 때 뜨는 후보 수. 실제 후보 수가 median 이하면 운으로 설명된다"
       },
       "status": "NOT_YET",
-      "reason": "누적 64일, 후보 9개 ≤ 잡음 바닥 중앙값 17개 (실력 0 이어도 조합 810개 중 이만큼 뜬다) — 운으로 설명된다, 판단 보류"
+      "reason": "누적 65일, 후보 13개 ≤ 잡음 바닥 중앙값 21개 (실력 0 이어도 조합 810개 중 이만큼 뜬다) — 운으로 설명된다, 판단 보류"
     },
     "forecast": {
       "days": 22,
