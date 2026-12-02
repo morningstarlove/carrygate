@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at_utc": "2026-12-02T03:43:38Z",
+ "generated_at_utc": "2026-12-02T07:14:40Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -74,15 +74,16 @@
   }
  },
  "forward": {
-  "days": 40,
+  "days": 41,
   "from": "2026-10-05",
-  "to": "2026-12-01",
-  "codes": 372,
+  "to": "2026-12-02",
+  "codes": 375,
   "bar_errors": 0,
-  "stale_codes": 0,
+  "stale_codes": 1,
   "by_source": {
+   "yahoo+naver_api": 86,
    "yahoo+gapfill": 4,
-   "yahoo": 368
+   "yahoo": 285
   },
   "skipped_days": [
    "2026-10-05"
@@ -131,86 +132,152 @@
     "2026-12-01"
    ]
   },
-  "gap_unfilled": 0,
+  "gap_unfilled": 1,
   "note": null
  },
  "signals_today": {
   "base": [
    {
-    "code": "126340",
-    "name": "VINATECH CO,. LTD.",
-    "group": "Electronic Components",
-    "pattern": "box",
-    "patterns": [
-     "box",
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 118100.0,
-    "pattern_low": 77100.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 127548 이상이면 포기)",
-    "stop_plan": "max(77100, 진입가×0.93)"
-   },
-   {
-    "code": "016360",
-    "name": "Samsung Securities Co., Ltd.",
-    "group": "Investment Banks/Brokers",
+    "code": "403870",
+    "name": "HPSP Co., Ltd.",
+    "group": "Semiconductors",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 83500.0,
-    "pattern_low": 66500.0,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 90180 이상이면 포기)",
-    "stop_plan": "max(66500, 진입가×0.93)"
+    "signal_close": 44000.0,
+    "pattern_low": 35450.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 47520 이상이면 포기)",
+    "stop_plan": "max(35450, 진입가×0.93)"
+   },
+   {
+    "code": "000500",
+    "name": "Gaon Cable Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 268500.0,
+    "pattern_low": 195000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 289980 이상이면 포기)",
+    "stop_plan": "max(195000, 진입가×0.93)"
+   },
+   {
+    "code": "042370",
+    "name": "Vitzro Tech Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 10080.0,
+    "pattern_low": 7030.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 10886 이상이면 포기)",
+    "stop_plan": "max(7030, 진입가×0.93)"
+   },
+   {
+    "code": "006260",
+    "name": "LS Corp.",
+    "group": "Electrical Products",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 212500.0,
+    "pattern_low": 153600.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 229500 이상이면 포기)",
+    "stop_plan": "max(153600, 진입가×0.93)"
+   },
+   {
+    "code": "103590",
+    "name": "Iljin Electric Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 63300.0,
+    "pattern_low": 49900.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 68364 이상이면 포기)",
+    "stop_plan": "max(49900, 진입가×0.93)"
    }
   ],
   "no_sector": [
    {
-    "code": "126340",
-    "name": "VINATECH CO,. LTD.",
-    "group": "Electronic Components",
-    "pattern": "box",
-    "patterns": [
-     "box",
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 118100.0,
-    "pattern_low": 77100.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 127548 이상이면 포기)",
-    "stop_plan": "max(77100, 진입가×0.93)"
-   },
-   {
-    "code": "069540",
-    "name": "LIGHTRON FIBER-OPTIC DEVICES INC.",
+    "code": "403870",
+    "name": "HPSP Co., Ltd.",
     "group": "Semiconductors",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 3625.0,
-    "pattern_low": 2906.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 3915 이상이면 포기)",
-    "stop_plan": "max(2906, 진입가×0.93)"
-   },
-   {
-    "code": "016360",
-    "name": "Samsung Securities Co., Ltd.",
-    "group": "Investment Banks/Brokers",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 83500.0,
-    "pattern_low": 66500.0,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 90180 이상이면 포기)",
-    "stop_plan": "max(66500, 진입가×0.93)"
+    "signal_close": 44000.0,
+    "pattern_low": 35450.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 47520 이상이면 포기)",
+    "stop_plan": "max(35450, 진입가×0.93)"
+   },
+   {
+    "code": "001440",
+    "name": "Taihan Cable & Solution Co., Ltd.",
+    "group": "Metal Fabrication",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 20250.0,
+    "pattern_low": 16080.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 21870 이상이면 포기)",
+    "stop_plan": "max(16080, 진입가×0.93)"
+   },
+   {
+    "code": "000500",
+    "name": "Gaon Cable Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 268500.0,
+    "pattern_low": 195000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 289980 이상이면 포기)",
+    "stop_plan": "max(195000, 진입가×0.93)"
+   },
+   {
+    "code": "042370",
+    "name": "Vitzro Tech Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 10080.0,
+    "pattern_low": 7030.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 10886 이상이면 포기)",
+    "stop_plan": "max(7030, 진입가×0.93)"
+   },
+   {
+    "code": "006260",
+    "name": "LS Corp.",
+    "group": "Electrical Products",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 212500.0,
+    "pattern_low": 153600.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 229500 이상이면 포기)",
+    "stop_plan": "max(153600, 진입가×0.93)"
    },
    {
     "code": "018880",
@@ -220,111 +287,231 @@
     "patterns": [
      "box"
     ],
-    "signal_close": 3440.0,
+    "signal_close": 3670.0,
     "pattern_low": 2820.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 3715 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 3964 이상이면 포기)",
     "stop_plan": "max(2820, 진입가×0.93)"
+   },
+   {
+    "code": "003350",
+    "name": "Hankook Cosmetics Manufacturing Co., Ltd",
+    "group": "Household/Personal Care",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 15190.0,
+    "pattern_low": 13280.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 16405 이상이면 포기)",
+    "stop_plan": "max(13280, 진입가×0.93)"
+   },
+   {
+    "code": "103590",
+    "name": "Iljin Electric Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 63300.0,
+    "pattern_low": 49900.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 68364 이상이면 포기)",
+    "stop_plan": "max(49900, 진입가×0.93)"
    }
   ],
   "hold_10": [
    {
-    "code": "126340",
-    "name": "VINATECH CO,. LTD.",
-    "group": "Electronic Components",
-    "pattern": "box",
-    "patterns": [
-     "box",
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 118100.0,
-    "pattern_low": 77100.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 127548 이상이면 포기)",
-    "stop_plan": "max(77100, 진입가×0.93)"
-   },
-   {
-    "code": "016360",
-    "name": "Samsung Securities Co., Ltd.",
-    "group": "Investment Banks/Brokers",
+    "code": "403870",
+    "name": "HPSP Co., Ltd.",
+    "group": "Semiconductors",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 83500.0,
-    "pattern_low": 66500.0,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 90180 이상이면 포기)",
-    "stop_plan": "max(66500, 진입가×0.93)"
+    "signal_close": 44000.0,
+    "pattern_low": 35450.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 47520 이상이면 포기)",
+    "stop_plan": "max(35450, 진입가×0.93)"
+   },
+   {
+    "code": "000500",
+    "name": "Gaon Cable Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 268500.0,
+    "pattern_low": 195000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 289980 이상이면 포기)",
+    "stop_plan": "max(195000, 진입가×0.93)"
+   },
+   {
+    "code": "042370",
+    "name": "Vitzro Tech Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 10080.0,
+    "pattern_low": 7030.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 10886 이상이면 포기)",
+    "stop_plan": "max(7030, 진입가×0.93)"
+   },
+   {
+    "code": "006260",
+    "name": "LS Corp.",
+    "group": "Electrical Products",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 212500.0,
+    "pattern_low": 153600.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 229500 이상이면 포기)",
+    "stop_plan": "max(153600, 진입가×0.93)"
+   },
+   {
+    "code": "103590",
+    "name": "Iljin Electric Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 63300.0,
+    "pattern_low": 49900.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 68364 이상이면 포기)",
+    "stop_plan": "max(49900, 진입가×0.93)"
    }
   ],
   "risk_2": [
    {
-    "code": "126340",
-    "name": "VINATECH CO,. LTD.",
-    "group": "Electronic Components",
-    "pattern": "box",
-    "patterns": [
-     "box",
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 118100.0,
-    "pattern_low": 77100.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 127548 이상이면 포기)",
-    "stop_plan": "max(77100, 진입가×0.93)"
-   },
-   {
-    "code": "016360",
-    "name": "Samsung Securities Co., Ltd.",
-    "group": "Investment Banks/Brokers",
+    "code": "403870",
+    "name": "HPSP Co., Ltd.",
+    "group": "Semiconductors",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 83500.0,
-    "pattern_low": 66500.0,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 90180 이상이면 포기)",
-    "stop_plan": "max(66500, 진입가×0.93)"
+    "signal_close": 44000.0,
+    "pattern_low": 35450.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 47520 이상이면 포기)",
+    "stop_plan": "max(35450, 진입가×0.93)"
+   },
+   {
+    "code": "000500",
+    "name": "Gaon Cable Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 268500.0,
+    "pattern_low": 195000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 289980 이상이면 포기)",
+    "stop_plan": "max(195000, 진입가×0.93)"
+   },
+   {
+    "code": "042370",
+    "name": "Vitzro Tech Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 10080.0,
+    "pattern_low": 7030.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 10886 이상이면 포기)",
+    "stop_plan": "max(7030, 진입가×0.93)"
+   },
+   {
+    "code": "006260",
+    "name": "LS Corp.",
+    "group": "Electrical Products",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 212500.0,
+    "pattern_low": 153600.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 229500 이상이면 포기)",
+    "stop_plan": "max(153600, 진입가×0.93)"
+   },
+   {
+    "code": "103590",
+    "name": "Iljin Electric Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 63300.0,
+    "pattern_low": 49900.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 68364 이상이면 포기)",
+    "stop_plan": "max(49900, 진입가×0.93)"
    }
   ],
   "no_flag": [
    {
-    "code": "126340",
-    "name": "VINATECH CO,. LTD.",
-    "group": "Electronic Components",
-    "pattern": "box",
-    "patterns": [
-     "box",
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 118100.0,
-    "pattern_low": 77100.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 127548 이상이면 포기)",
-    "stop_plan": "max(77100, 진입가×0.93)"
-   },
-   {
-    "code": "016360",
-    "name": "Samsung Securities Co., Ltd.",
-    "group": "Investment Banks/Brokers",
+    "code": "403870",
+    "name": "HPSP Co., Ltd.",
+    "group": "Semiconductors",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 83500.0,
-    "pattern_low": 66500.0,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 90180 이상이면 포기)",
-    "stop_plan": "max(66500, 진입가×0.93)"
+    "signal_close": 44000.0,
+    "pattern_low": 35450.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 47520 이상이면 포기)",
+    "stop_plan": "max(35450, 진입가×0.93)"
+   },
+   {
+    "code": "042370",
+    "name": "Vitzro Tech Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 10080.0,
+    "pattern_low": 7030.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 10886 이상이면 포기)",
+    "stop_plan": "max(7030, 진입가×0.93)"
+   },
+   {
+    "code": "006260",
+    "name": "LS Corp.",
+    "group": "Electrical Products",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 212500.0,
+    "pattern_low": 153600.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 229500 이상이면 포기)",
+    "stop_plan": "max(153600, 진입가×0.93)"
    }
   ]
  },
- "signal_date": "2026-12-01",
+ "signal_date": "2026-12-02",
  "signals_frozen": false,
  "frozen_dates": [
   "2026-10-06",
@@ -360,25 +547,26 @@
   "2026-11-18",
   "2026-11-19",
   "2026-11-20",
-  "2026-11-23"
+  "2026-11-23",
+  "2026-12-01"
  ],
  "variants": {
   "base": {
    "label": "동조 업종 + 패턴 돌파 (기본)",
-   "signals": 52,
-   "trades": 16,
-   "wins": 1,
-   "win_rate": 6.25,
-   "avg_win_pct": 10.53,
+   "signals": 57,
+   "trades": 17,
+   "wins": 2,
+   "win_rate": 11.76,
+   "avg_win_pct": 23.1,
    "avg_loss_pct": -7.34,
-   "payoff": 1.32,
-   "profit_factor": 0.09,
-   "total_return_pct": -1.59,
-   "equity_final": 9840790,
+   "payoff": 3.09,
+   "profit_factor": 0.41,
+   "total_return_pct": -2.06,
+   "equity_final": 9793614,
    "max_drawdown_pct": 10.79,
-   "avg_hold_days": 5.88,
+   "avg_hold_days": 6.71,
    "skipped": {
-    "gap": 0,
+    "gap": 1,
     "limit": 28,
     "cooldown": 5,
     "size": 1,
@@ -397,9 +585,9 @@
      "pnl_krw": -177810
     },
     "box": {
-     "n": 5,
-     "wins": 0,
-     "pnl_krw": -461276
+     "n": 6,
+     "wins": 1,
+     "pnl_krw": -7369
     },
     "triangle": {
      "n": 2,
@@ -409,9 +597,9 @@
    },
    "by_sync": {
     "day": {
-     "n": 16,
-     "wins": 1,
-     "pnl_krw": -1276568
+     "n": 17,
+     "wins": 2,
+     "pnl_krw": -822661
     }
    },
    "by_exit": {
@@ -421,35 +609,22 @@
      "pnl_krw": -1399483
     },
     "hold20": {
-     "n": 1,
-     "wins": 1,
-     "pnl_krw": 122915
+     "n": 2,
+     "wins": 2,
+     "pnl_krw": 576822
     }
    },
    "by_year": {
     "2026": {
-     "n": 16,
-     "wins": 1,
-     "pnl_krw": -1276568
+     "n": 17,
+     "wins": 2,
+     "pnl_krw": -822661
     }
    },
    "yearly_return_pct": {
-    "2026": -1.59
+    "2026": -2.06
    },
    "open_positions": [
-    {
-     "code": "267850",
-     "name": "Asiana IDT Inc.",
-     "group": "Information Technology Services",
-     "pattern": "box",
-     "entry_date": "2026-11-04",
-     "entry": 9638.83,
-     "stop": 8964.11,
-     "shares": 132,
-     "bars_held": 20,
-     "last_close": 13140.0,
-     "unrealized_pct": 36.32
-    },
     {
      "code": "090430",
      "name": "Amorepacific Corp.",
@@ -459,9 +634,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 8,
-     "last_close": 139000.0,
-     "unrealized_pct": -2.2
+     "bars_held": 9,
+     "last_close": 142900.0,
+     "unrealized_pct": 0.55
     },
     {
      "code": "319400",
@@ -472,22 +647,22 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 78,
-     "bars_held": 5,
-     "last_close": 19280.0,
-     "unrealized_pct": 14.42
+     "bars_held": 6,
+     "last_close": 19010.0,
+     "unrealized_pct": 12.82
     },
     {
      "code": "125490",
-     "name": "Hallacast Co., Ltd.",
+     "name": null,
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 116,
-     "bars_held": 5,
-     "last_close": 13570.0,
-     "unrealized_pct": 20.69
+     "bars_held": 6,
+     "last_close": 13700.0,
+     "unrealized_pct": 21.85
     },
     {
      "code": "263860",
@@ -498,29 +673,42 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 32,
-     "bars_held": 4,
-     "last_close": 47450.0,
-     "unrealized_pct": 17.39
+     "bars_held": 5,
+     "last_close": 46950.0,
+     "unrealized_pct": 16.15
+    },
+    {
+     "code": "016360",
+     "name": "Samsung Securities Co., Ltd.",
+     "group": "Investment Banks/Brokers",
+     "pattern": "box",
+     "entry_date": "2026-12-02",
+     "entry": 84352.3,
+     "stop": 78447.64,
+     "shares": 16,
+     "bars_held": 1,
+     "last_close": 81100.0,
+     "unrealized_pct": -3.86
     }
    ]
   },
   "no_sector": {
    "label": "패턴 돌파만 (업종 동조 없음, 대조군)",
-   "signals": 135,
-   "trades": 31,
-   "wins": 1,
-   "win_rate": 3.23,
-   "avg_win_pct": 6.57,
+   "signals": 143,
+   "trades": 32,
+   "wins": 2,
+   "win_rate": 6.25,
+   "avg_win_pct": 21.12,
    "avg_loss_pct": -7.25,
-   "payoff": 0.92,
-   "profit_factor": 0.03,
-   "total_return_pct": -13.69,
-   "equity_final": 8631246,
+   "payoff": 2.84,
+   "profit_factor": 0.19,
+   "total_return_pct": -14.21,
+   "equity_final": 8578639,
    "max_drawdown_pct": 20.82,
-   "avg_hold_days": 4.03,
+   "avg_hold_days": 4.53,
    "skipped": {
-    "gap": 0,
-    "limit": 94,
+    "gap": 1,
+    "limit": 96,
     "cooldown": 24,
     "size": 1,
     "no_bar": 0,
@@ -543,16 +731,16 @@
      "pnl_krw": -401380
     },
     "box": {
-     "n": 15,
-     "wins": 0,
-     "pnl_krw": -1303474
+     "n": 16,
+     "wins": 1,
+     "pnl_krw": -873638
     }
    },
    "by_sync": {
     "day": {
-     "n": 8,
-     "wins": 0,
-     "pnl_krw": -728770
+     "n": 9,
+     "wins": 1,
+     "pnl_krw": -298934
     },
     "none": {
      "n": 23,
@@ -570,32 +758,24 @@
      "n": 2,
      "wins": 1,
      "pnl_krw": 49977
+    },
+    "hold20": {
+     "n": 1,
+     "wins": 1,
+     "pnl_krw": 429836
     }
    },
    "by_year": {
     "2026": {
-     "n": 31,
-     "wins": 1,
-     "pnl_krw": -2625536
+     "n": 32,
+     "wins": 2,
+     "pnl_krw": -2195700
     }
    },
    "yearly_return_pct": {
-    "2026": -13.69
+    "2026": -14.21
    },
    "open_positions": [
-    {
-     "code": "267850",
-     "name": "Asiana IDT Inc.",
-     "group": "Information Technology Services",
-     "pattern": "box",
-     "entry_date": "2026-11-04",
-     "entry": 9638.83,
-     "stop": 8964.11,
-     "shares": 125,
-     "bars_held": 20,
-     "last_close": 13140.0,
-     "unrealized_pct": 36.32
-    },
     {
      "code": "035900",
      "name": "JYP Entertainment Corp",
@@ -605,9 +785,9 @@
      "entry": 44332.6,
      "stop": 41229.32,
      "shares": 26,
-     "bars_held": 13,
-     "last_close": 49050.0,
-     "unrealized_pct": 10.64
+     "bars_held": 14,
+     "last_close": 50200.0,
+     "unrealized_pct": 13.23
     },
     {
      "code": "437730",
@@ -618,9 +798,9 @@
      "entry": 52858.1,
      "stop": 49158.03,
      "shares": 22,
-     "bars_held": 9,
-     "last_close": 68100.0,
-     "unrealized_pct": 28.84
+     "bars_held": 10,
+     "last_close": 67100.0,
+     "unrealized_pct": 26.94
     },
     {
      "code": "319400",
@@ -631,9 +811,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 68,
-     "bars_held": 5,
-     "last_close": 19280.0,
-     "unrealized_pct": 14.42
+     "bars_held": 6,
+     "last_close": 19010.0,
+     "unrealized_pct": 12.82
     },
     {
      "code": "263860",
@@ -644,15 +824,28 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 28,
-     "bars_held": 4,
-     "last_close": 47450.0,
-     "unrealized_pct": 17.39
+     "bars_held": 5,
+     "last_close": 46950.0,
+     "unrealized_pct": 16.15
+    },
+    {
+     "code": "069540",
+     "name": "LIGHTRON FIBER-OPTIC DEVICES INC.",
+     "group": "Semiconductors",
+     "pattern": "triangle",
+     "entry_date": "2026-12-02",
+     "entry": 3756.23,
+     "stop": 3493.3,
+     "shares": 332,
+     "bars_held": 1,
+     "last_close": 3695.0,
+     "unrealized_pct": -1.63
     }
    ]
   },
   "hold_10": {
    "label": "동조 + 패턴, 보유 10일",
-   "signals": 52,
+   "signals": 57,
    "trades": 18,
    "wins": 2,
    "win_rate": 11.11,
@@ -660,13 +853,13 @@
    "avg_loss_pct": -6.73,
    "payoff": 1.83,
    "profit_factor": 0.23,
-   "total_return_pct": -4.36,
-   "equity_final": 9564188,
+   "total_return_pct": -3.96,
+   "equity_final": 9603588,
    "max_drawdown_pct": 12.95,
    "avg_hold_days": 5.06,
    "skipped": {
     "gap": 0,
-    "limit": 26,
+    "limit": 28,
     "cooldown": 8,
     "size": 1,
     "no_bar": 0,
@@ -721,7 +914,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -4.36
+    "2026": -3.96
    },
    "open_positions": [
     {
@@ -733,9 +926,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 8,
-     "last_close": 139000.0,
-     "unrealized_pct": -2.2
+     "bars_held": 9,
+     "last_close": 142900.0,
+     "unrealized_pct": 0.55
     },
     {
      "code": "319400",
@@ -746,22 +939,22 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 76,
-     "bars_held": 5,
-     "last_close": 19280.0,
-     "unrealized_pct": 14.42
+     "bars_held": 6,
+     "last_close": 19010.0,
+     "unrealized_pct": 12.82
     },
     {
      "code": "125490",
-     "name": "Hallacast Co., Ltd.",
+     "name": null,
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 114,
-     "bars_held": 5,
-     "last_close": 13570.0,
-     "unrealized_pct": 20.69
+     "bars_held": 6,
+     "last_close": 13700.0,
+     "unrealized_pct": 21.85
     },
     {
      "code": "263860",
@@ -772,9 +965,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 31,
-     "bars_held": 4,
-     "last_close": 47450.0,
-     "unrealized_pct": 17.39
+     "bars_held": 5,
+     "last_close": 46950.0,
+     "unrealized_pct": 16.15
     },
     {
      "code": "192820",
@@ -785,28 +978,28 @@
      "entry": 327981.0,
      "stop": 305022.33,
      "shares": 3,
-     "bars_held": 4,
-     "last_close": 327000.0,
-     "unrealized_pct": -0.3
+     "bars_held": 5,
+     "last_close": 335500.0,
+     "unrealized_pct": 2.29
     }
    ]
   },
   "risk_2": {
    "label": "동조 + 패턴, 위험 2% (명목 상한 30%)",
-   "signals": 55,
-   "trades": 12,
-   "wins": 1,
-   "win_rate": 8.33,
-   "avg_win_pct": 10.53,
+   "signals": 60,
+   "trades": 13,
+   "wins": 2,
+   "win_rate": 15.38,
+   "avg_win_pct": 23.1,
    "avg_loss_pct": -7.26,
-   "payoff": 1.5,
-   "profit_factor": 0.14,
-   "total_return_pct": -4.26,
-   "equity_final": 9574364,
+   "payoff": 3.14,
+   "profit_factor": 0.57,
+   "total_return_pct": -5.07,
+   "equity_final": 9492509,
    "max_drawdown_pct": 16.49,
-   "avg_hold_days": 4.42,
+   "avg_hold_days": 5.62,
    "skipped": {
-    "gap": 0,
+    "gap": 1,
     "limit": 0,
     "cooldown": 1,
     "size": 38,
@@ -825,9 +1018,9 @@
      "pnl_krw": -152873
     },
     "box": {
-     "n": 5,
-     "wins": 0,
-     "pnl_krw": -900712
+     "n": 6,
+     "wins": 1,
+     "pnl_krw": -51356
     },
     "triangle": {
      "n": 1,
@@ -837,9 +1030,9 @@
    },
    "by_sync": {
     "day": {
-     "n": 11,
-     "wins": 1,
-     "pnl_krw": -1588081
+     "n": 12,
+     "wins": 2,
+     "pnl_krw": -738725
     },
     "week": {
      "n": 1,
@@ -854,35 +1047,22 @@
      "pnl_krw": -1956246
     },
     "hold20": {
-     "n": 1,
-     "wins": 1,
-     "pnl_krw": 266315
+     "n": 2,
+     "wins": 2,
+     "pnl_krw": 1115671
     }
    },
    "by_year": {
     "2026": {
-     "n": 12,
-     "wins": 1,
-     "pnl_krw": -1689931
+     "n": 13,
+     "wins": 2,
+     "pnl_krw": -840575
     }
    },
    "yearly_return_pct": {
-    "2026": -4.26
+    "2026": -5.07
    },
    "open_positions": [
-    {
-     "code": "267850",
-     "name": "Asiana IDT Inc.",
-     "group": "Information Technology Services",
-     "pattern": "box",
-     "entry_date": "2026-11-04",
-     "entry": 9638.83,
-     "stop": 8964.11,
-     "shares": 247,
-     "bars_held": 20,
-     "last_close": 13140.0,
-     "unrealized_pct": 36.32
-    },
     {
      "code": "090430",
      "name": "Amorepacific Corp.",
@@ -892,9 +1072,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 18,
-     "bars_held": 8,
-     "last_close": 139000.0,
-     "unrealized_pct": -2.2
+     "bars_held": 9,
+     "last_close": 142900.0,
+     "unrealized_pct": 0.55
     },
     {
      "code": "263860",
@@ -905,33 +1085,46 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 65,
-     "bars_held": 4,
-     "last_close": 47450.0,
-     "unrealized_pct": 17.39
+     "bars_held": 5,
+     "last_close": 46950.0,
+     "unrealized_pct": 16.15
+    },
+    {
+     "code": "016360",
+     "name": "Samsung Securities Co., Ltd.",
+     "group": "Investment Banks/Brokers",
+     "pattern": "box",
+     "entry_date": "2026-12-02",
+     "entry": 84352.3,
+     "stop": 78447.64,
+     "shares": 32,
+     "bars_held": 1,
+     "last_close": 81100.0,
+     "unrealized_pct": -3.86
     }
    ]
   },
   "no_flag": {
    "label": "동조 + 패턴, 깃발형 제외",
-   "signals": 31,
-   "trades": 11,
-   "wins": 1,
-   "win_rate": 9.09,
-   "avg_win_pct": 10.53,
+   "signals": 34,
+   "trades": 12,
+   "wins": 2,
+   "win_rate": 16.67,
+   "avg_win_pct": 23.1,
    "avg_loss_pct": -7.29,
-   "payoff": 1.52,
-   "profit_factor": 0.15,
-   "total_return_pct": 1.0,
-   "equity_final": 10100168,
+   "payoff": 3.25,
+   "profit_factor": 0.65,
+   "total_return_pct": 0.46,
+   "equity_final": 10046062,
    "max_drawdown_pct": 9.14,
-   "avg_hold_days": 7.64,
+   "avg_hold_days": 8.67,
    "skipped": {
-    "gap": 0,
+    "gap": 1,
     "limit": 13,
     "cooldown": 3,
     "size": 0,
     "no_bar": 0,
-    "pattern": 8
+    "pattern": 10
    },
    "by_pattern": {
     "cup_handle": {
@@ -940,9 +1133,9 @@
      "pnl_krw": -206110
     },
     "box": {
-     "n": 6,
-     "wins": 0,
-     "pnl_krw": -576356
+     "n": 7,
+     "wins": 1,
+     "pnl_krw": -105256
     },
     "triangle": {
      "n": 3,
@@ -952,9 +1145,9 @@
    },
    "by_sync": {
     "day": {
-     "n": 11,
-     "wins": 1,
-     "pnl_krw": -802307
+     "n": 12,
+     "wins": 2,
+     "pnl_krw": -331207
     }
    },
    "by_exit": {
@@ -964,35 +1157,22 @@
      "pnl_krw": -945708
     },
     "hold20": {
-     "n": 1,
-     "wins": 1,
-     "pnl_krw": 143401
+     "n": 2,
+     "wins": 2,
+     "pnl_krw": 614501
     }
    },
    "by_year": {
     "2026": {
-     "n": 11,
-     "wins": 1,
-     "pnl_krw": -802307
+     "n": 12,
+     "wins": 2,
+     "pnl_krw": -331207
     }
    },
    "yearly_return_pct": {
-    "2026": 1.0
+    "2026": 0.46
    },
    "open_positions": [
-    {
-     "code": "267850",
-     "name": "Asiana IDT Inc.",
-     "group": "Information Technology Services",
-     "pattern": "box",
-     "entry_date": "2026-11-04",
-     "entry": 9638.83,
-     "stop": 8964.11,
-     "shares": 137,
-     "bars_held": 20,
-     "last_close": 13140.0,
-     "unrealized_pct": 36.32
-    },
     {
      "code": "090430",
      "name": "Amorepacific Corp.",
@@ -1002,9 +1182,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 8,
-     "last_close": 139000.0,
-     "unrealized_pct": -2.2
+     "bars_held": 9,
+     "last_close": 142900.0,
+     "unrealized_pct": 0.55
     },
     {
      "code": "319400",
@@ -1015,22 +1195,22 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 81,
-     "bars_held": 5,
-     "last_close": 19280.0,
-     "unrealized_pct": 14.42
+     "bars_held": 6,
+     "last_close": 19010.0,
+     "unrealized_pct": 12.82
     },
     {
      "code": "125490",
-     "name": "Hallacast Co., Ltd.",
+     "name": null,
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 121,
-     "bars_held": 5,
-     "last_close": 13570.0,
-     "unrealized_pct": 20.69
+     "bars_held": 6,
+     "last_close": 13700.0,
+     "unrealized_pct": 21.85
     },
     {
      "code": "000100",
@@ -1041,9 +1221,22 @@
      "entry": 82546.9,
      "stop": 76768.62,
      "shares": 16,
-     "bars_held": 4,
-     "last_close": 80900.0,
-     "unrealized_pct": -2.0
+     "bars_held": 5,
+     "last_close": 79700.0,
+     "unrealized_pct": -3.45
+    },
+    {
+     "code": "016360",
+     "name": "Samsung Securities Co., Ltd.",
+     "group": "Investment Banks/Brokers",
+     "pattern": "box",
+     "entry_date": "2026-12-02",
+     "entry": 84352.3,
+     "stop": 78447.64,
+     "shares": 17,
+     "bars_held": 1,
+     "last_close": 81100.0,
+     "unrealized_pct": -3.86
     }
    ]
   }
@@ -1407,6 +1600,28 @@
     "pnl_krw": -97333,
     "pnl_pct": -7.45,
     "hold_days": 1,
+    "gap": false
+   },
+   {
+    "code": "267850",
+    "name": "Asiana IDT Inc.",
+    "group": "Information Technology Services",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-03",
+    "entry_date": "2026-11-04",
+    "entry": 9638.83,
+    "stop": 8964.11,
+    "exit_date": "2026-12-02",
+    "exit": 13100.58,
+    "why": "hold20",
+    "shares": 132,
+    "pnl_krw": 453907,
+    "pnl_pct": 35.67,
+    "hold_days": 20,
     "gap": false
    }
   ],
@@ -2101,6 +2316,28 @@
     "pnl_pct": -7.45,
     "hold_days": 1,
     "gap": false
+   },
+   {
+    "code": "267850",
+    "name": "Asiana IDT Inc.",
+    "group": "Information Technology Services",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-03",
+    "entry_date": "2026-11-04",
+    "entry": 9638.83,
+    "stop": 8964.11,
+    "exit_date": "2026-12-02",
+    "exit": 13100.58,
+    "why": "hold20",
+    "shares": 125,
+    "pnl_krw": 429836,
+    "pnl_pct": 35.67,
+    "hold_days": 20,
+    "gap": false
    }
   ],
   "hold_10": [
@@ -2776,6 +3013,28 @@
     "pnl_pct": -7.45,
     "hold_days": 1,
     "gap": false
+   },
+   {
+    "code": "267850",
+    "name": "Asiana IDT Inc.",
+    "group": "Information Technology Services",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-03",
+    "entry_date": "2026-11-04",
+    "entry": 9638.83,
+    "stop": 8964.11,
+    "exit_date": "2026-12-02",
+    "exit": 13100.58,
+    "why": "hold20",
+    "shares": 247,
+    "pnl_krw": 849356,
+    "pnl_pct": 35.67,
+    "hold_days": 20,
+    "gap": false
    }
   ],
   "no_flag": [
@@ -3026,9 +3285,33 @@
     "pnl_pct": -7.45,
     "hold_days": 12,
     "gap": false
+   },
+   {
+    "code": "267850",
+    "name": "Asiana IDT Inc.",
+    "group": "Information Technology Services",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-03",
+    "entry_date": "2026-11-04",
+    "entry": 9638.83,
+    "stop": 8964.11,
+    "exit_date": "2026-12-02",
+    "exit": 13100.58,
+    "why": "hold20",
+    "shares": 137,
+    "pnl_krw": 471100,
+    "pnl_pct": 35.67,
+    "hold_days": 20,
+    "gap": false
    }
   ]
  },
  "errors": {},
- "stale": []
+ "stale": [
+  "317240"
+ ]
 }
