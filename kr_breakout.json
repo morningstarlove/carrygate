@@ -1,6 +1,6 @@
 {
- "date": "2026-12-01",
- "generated_at_utc": "2026-12-01T07:14:42Z",
+ "date": "2026-12-02",
+ "generated_at_utc": "2026-12-02T03:43:38Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -79,11 +79,10 @@
   "to": "2026-12-01",
   "codes": 372,
   "bar_errors": 0,
-  "stale_codes": 1,
+  "stale_codes": 0,
   "by_source": {
    "yahoo+gapfill": 4,
-   "yahoo": 282,
-   "yahoo+naver_api": 86
+   "yahoo": 368
   },
   "skipped_days": [
    "2026-10-05"
@@ -95,7 +94,8 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
    ],
    "345290": [
     "2026-11-18",
@@ -106,7 +106,8 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
    ],
    "493410": [
     "2026-11-16",
@@ -119,16 +120,18 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
    ],
    "498150": [
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
    ]
   },
-  "gap_unfilled": 1,
+  "gap_unfilled": 0,
   "note": null
  },
  "signals_today": {
@@ -180,6 +183,20 @@
     "sync_by": "day",
     "entry_plan": "내일 시가 (시가가 127548 이상이면 포기)",
     "stop_plan": "max(77100, 진입가×0.93)"
+   },
+   {
+    "code": "069540",
+    "name": "LIGHTRON FIBER-OPTIC DEVICES INC.",
+    "group": "Semiconductors",
+    "pattern": "triangle",
+    "patterns": [
+     "triangle"
+    ],
+    "signal_close": 3625.0,
+    "pattern_low": 2906.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 3915 이상이면 포기)",
+    "stop_plan": "max(2906, 진입가×0.93)"
    },
    {
     "code": "016360",
@@ -348,7 +365,7 @@
  "variants": {
   "base": {
    "label": "동조 업종 + 패턴 돌파 (기본)",
-   "signals": 53,
+   "signals": 52,
    "trades": 16,
    "wins": 1,
    "win_rate": 6.25,
@@ -356,13 +373,13 @@
    "avg_loss_pct": -7.34,
    "payoff": 1.32,
    "profit_factor": 0.09,
-   "total_return_pct": -1.68,
-   "equity_final": 9831850,
+   "total_return_pct": -1.59,
+   "equity_final": 9840790,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 5.88,
    "skipped": {
     "gap": 0,
-    "limit": 29,
+    "limit": 28,
     "cooldown": 5,
     "size": 1,
     "no_bar": 0,
@@ -417,7 +434,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -1.68
+    "2026": -1.59
    },
    "open_positions": [
     {
@@ -456,12 +473,12 @@
      "stop": 15670.87,
      "shares": 78,
      "bars_held": 5,
-     "last_close": 19350.0,
-     "unrealized_pct": 14.83
+     "last_close": 19280.0,
+     "unrealized_pct": 14.42
     },
     {
      "code": "125490",
-     "name": null,
+     "name": "Hallacast Co., Ltd.",
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
@@ -482,8 +499,8 @@
      "stop": 37591.44,
      "shares": 32,
      "bars_held": 4,
-     "last_close": 47000.0,
-     "unrealized_pct": 16.28
+     "last_close": 47450.0,
+     "unrealized_pct": 17.39
     }
    ]
   },
@@ -497,13 +514,13 @@
    "avg_loss_pct": -7.25,
    "payoff": 0.92,
    "profit_factor": 0.03,
-   "total_return_pct": -13.74,
-   "equity_final": 8625606,
+   "total_return_pct": -13.69,
+   "equity_final": 8631246,
    "max_drawdown_pct": 20.82,
    "avg_hold_days": 4.03,
    "skipped": {
     "gap": 0,
-    "limit": 95,
+    "limit": 94,
     "cooldown": 24,
     "size": 1,
     "no_bar": 0,
@@ -563,7 +580,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -13.74
+    "2026": -13.69
    },
    "open_positions": [
     {
@@ -602,8 +619,8 @@
      "stop": 49158.03,
      "shares": 22,
      "bars_held": 9,
-     "last_close": 68200.0,
-     "unrealized_pct": 29.02
+     "last_close": 68100.0,
+     "unrealized_pct": 28.84
     },
     {
      "code": "319400",
@@ -615,8 +632,8 @@
      "stop": 15670.87,
      "shares": 68,
      "bars_held": 5,
-     "last_close": 19350.0,
-     "unrealized_pct": 14.83
+     "last_close": 19280.0,
+     "unrealized_pct": 14.42
     },
     {
      "code": "263860",
@@ -628,14 +645,14 @@
      "stop": 37591.44,
      "shares": 28,
      "bars_held": 4,
-     "last_close": 47000.0,
-     "unrealized_pct": 16.28
+     "last_close": 47450.0,
+     "unrealized_pct": 17.39
     }
    ]
   },
   "hold_10": {
    "label": "동조 + 패턴, 보유 10일",
-   "signals": 53,
+   "signals": 52,
    "trades": 18,
    "wins": 2,
    "win_rate": 11.11,
@@ -643,13 +660,13 @@
    "avg_loss_pct": -6.73,
    "payoff": 1.83,
    "profit_factor": 0.23,
-   "total_return_pct": -4.44,
-   "equity_final": 9555558,
+   "total_return_pct": -4.36,
+   "equity_final": 9564188,
    "max_drawdown_pct": 12.95,
    "avg_hold_days": 5.06,
    "skipped": {
     "gap": 0,
-    "limit": 27,
+    "limit": 26,
     "cooldown": 8,
     "size": 1,
     "no_bar": 0,
@@ -704,7 +721,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -4.44
+    "2026": -4.36
    },
    "open_positions": [
     {
@@ -730,12 +747,12 @@
      "stop": 15670.87,
      "shares": 76,
      "bars_held": 5,
-     "last_close": 19350.0,
-     "unrealized_pct": 14.83
+     "last_close": 19280.0,
+     "unrealized_pct": 14.42
     },
     {
      "code": "125490",
-     "name": null,
+     "name": "Hallacast Co., Ltd.",
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
@@ -756,8 +773,8 @@
      "stop": 37591.44,
      "shares": 31,
      "bars_held": 4,
-     "last_close": 47000.0,
-     "unrealized_pct": 16.28
+     "last_close": 47450.0,
+     "unrealized_pct": 17.39
     },
     {
      "code": "192820",
@@ -776,7 +793,7 @@
   },
   "risk_2": {
    "label": "동조 + 패턴, 위험 2% (명목 상한 30%)",
-   "signals": 56,
+   "signals": 55,
    "trades": 12,
    "wins": 1,
    "win_rate": 8.33,
@@ -784,15 +801,15 @@
    "avg_loss_pct": -7.26,
    "payoff": 1.5,
    "profit_factor": 0.14,
-   "total_return_pct": -4.55,
-   "equity_final": 9545114,
+   "total_return_pct": -4.26,
+   "equity_final": 9574364,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 4.42,
    "skipped": {
     "gap": 0,
     "limit": 0,
     "cooldown": 1,
-    "size": 39,
+    "size": 38,
     "no_bar": 0,
     "pattern": 0
    },
@@ -850,7 +867,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -4.55
+    "2026": -4.26
    },
    "open_positions": [
     {
@@ -889,14 +906,14 @@
      "stop": 37591.44,
      "shares": 65,
      "bars_held": 4,
-     "last_close": 47000.0,
-     "unrealized_pct": 16.28
+     "last_close": 47450.0,
+     "unrealized_pct": 17.39
     }
    ]
   },
   "no_flag": {
    "label": "동조 + 패턴, 깃발형 제외",
-   "signals": 32,
+   "signals": 31,
    "trades": 11,
    "wins": 1,
    "win_rate": 9.09,
@@ -904,13 +921,13 @@
    "avg_loss_pct": -7.29,
    "payoff": 1.52,
    "profit_factor": 0.15,
-   "total_return_pct": 1.06,
-   "equity_final": 10105838,
+   "total_return_pct": 1.0,
+   "equity_final": 10100168,
    "max_drawdown_pct": 9.14,
    "avg_hold_days": 7.64,
    "skipped": {
     "gap": 0,
-    "limit": 14,
+    "limit": 13,
     "cooldown": 3,
     "size": 0,
     "no_bar": 0,
@@ -960,7 +977,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 1.06
+    "2026": 1.0
    },
    "open_positions": [
     {
@@ -999,12 +1016,12 @@
      "stop": 15670.87,
      "shares": 81,
      "bars_held": 5,
-     "last_close": 19350.0,
-     "unrealized_pct": 14.83
+     "last_close": 19280.0,
+     "unrealized_pct": 14.42
     },
     {
      "code": "125490",
-     "name": null,
+     "name": "Hallacast Co., Ltd.",
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
@@ -3013,7 +3030,5 @@
   ]
  },
  "errors": {},
- "stale": [
-  "317240"
- ]
+ "stale": []
 }
