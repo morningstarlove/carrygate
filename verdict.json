@@ -1,7 +1,7 @@
 {
   "schema": "carrygate-verdict/1",
-  "date": "2026-12-02",
-  "generated_at_utc": "2026-12-02T08:27:57Z",
+  "date": "2026-12-03",
+  "generated_at_utc": "2026-12-02T21:59:40Z",
   "criteria_sealed": "2026-11-18",
   "tracks": {
     "kr_breakout": {
@@ -325,10 +325,10 @@
               "profit_factor": 1.645
             },
             "zone_limit": {
-              "trades": 20,
-              "wins": 6,
-              "net_pct": 1.9632,
-              "profit_factor": 1.2
+              "trades": 21,
+              "wins": 7,
+              "net_pct": 2.6981,
+              "profit_factor": 1.275
             },
             "target_2r": {
               "trades": 14,
@@ -465,9 +465,9 @@
           "net_pct": 0,
           "profit_factor": null,
           "avg_r": null,
-          "backtest_win_rate_pct": 28.26,
+          "backtest_win_rate_pct": 28.14,
           "backtest_profit_factor": 1.13,
-          "backtest_trades": 230,
+          "backtest_trades": 231,
           "luck": null,
           "variants": {
             "소_base": {
@@ -497,12 +497,12 @@
           },
           "warnings": [],
           "interpretation": {
-            "false_pass_pct": 24.17,
-            "miss_pct": 67.36,
+            "false_pass_pct": 23.79,
+            "miss_pct": 67.8,
             "wins_needed": 7,
             "per_trade_sharpe": 0.05,
-            "min_trades_95": 944,
-            "min_trades_t3": 3140,
+            "min_trades_95": 947,
+            "min_trades_t3": 3149,
             "note": "false_pass = 실력 0 규칙이 이 합격선을 넘을 확률, miss = 백테스트만큼 실력이어도 못 넘을 확률, min_trades_95 = 샤프>0 을 95% 확신하는 데 필요한 건수(MinTRL), min_trades_t3 = t>3 기준 건수. PASS = 소액 시험 후보"
           },
           "status": "NOT_YET",
@@ -599,132 +599,132 @@
       "reason": "누적 65일, 후보 15개 ≤ 잡음 바닥 중앙값 21개 (실력 0 이어도 조합 810개 중 이만큼 뜬다) — 운으로 설명된다, 판단 보류"
     },
     "forecast": {
-      "days": 23,
-      "points": 276,
+      "days": 24,
+      "points": 288,
       "first_date": "2026-11-09",
-      "last_date": "2026-12-01",
+      "last_date": "2026-12-02",
       "missing_days": 0,
-      "base_up_rate": 0.4239,
+      "base_up_rate": 0.4236,
       "size": {
         "all": {
           "n": {
-            "low": 45,
+            "low": 57,
             "mid": 115,
             "high": 116
           },
           "mean_abs_pct": {
-            "low": 1.5458,
+            "low": 1.3499,
             "mid": 1.9273,
             "high": 2.7031
           },
-          "ratio_high_low": 1.7487
+          "ratio_high_low": 2.0024
         },
         "first_half": {
           "n": {
             "low": 19,
-            "mid": 48,
-            "high": 65
+            "mid": 53,
+            "high": 72
           },
           "mean_abs_pct": {
             "low": 1.6979,
-            "mid": 1.8642,
-            "high": 2.2161
+            "mid": 2.2535,
+            "high": 2.5715
           },
-          "ratio_high_low": 1.3052
+          "ratio_high_low": 1.5145
         },
         "second_half": {
           "n": {
-            "low": 26,
-            "mid": 67,
-            "high": 51
+            "low": 38,
+            "mid": 62,
+            "high": 44
           },
           "mean_abs_pct": {
-            "low": 1.4346,
-            "mid": 1.9724,
-            "high": 3.3237
+            "low": 1.1759,
+            "mid": 1.6484,
+            "high": 2.9183
           },
-          "ratio_high_low": 2.3168
+          "ratio_high_low": 2.4818
         }
       },
       "direction": {
         "all": {
           "D1": {
-            "n": 276,
-            "decisive": 271,
-            "hits": 159,
-            "hit_rate": 0.5867,
-            "brier": 0.2501
+            "n": 288,
+            "decisive": 283,
+            "hits": 167,
+            "hit_rate": 0.5901,
+            "brier": 0.25
           },
           "D2": {
-            "n": 276,
-            "decisive": 269,
-            "hits": 153,
-            "hit_rate": 0.5688,
-            "brier": 0.267
+            "n": 288,
+            "decisive": 281,
+            "hits": 161,
+            "hit_rate": 0.573,
+            "brier": 0.2652
           },
           "D3": {
-            "n": 276,
-            "decisive": 276,
-            "hits": 156,
-            "hit_rate": 0.5652,
-            "brier": 0.25
+            "n": 288,
+            "decisive": 288,
+            "hits": 163,
+            "hit_rate": 0.566,
+            "brier": 0.2499
           }
         },
         "first_half": {
           "D1": {
-            "n": 132,
-            "decisive": 130,
-            "hits": 89,
-            "hit_rate": 0.6846,
-            "brier": 0.2233
+            "n": 144,
+            "decisive": 142,
+            "hits": 94,
+            "hit_rate": 0.662,
+            "brier": 0.2267
           },
           "D2": {
-            "n": 132,
-            "decisive": 130,
-            "hits": 89,
-            "hit_rate": 0.6846,
-            "brier": 0.2128
+            "n": 144,
+            "decisive": 141,
+            "hits": 96,
+            "hit_rate": 0.6809,
+            "brier": 0.2182
           },
           "D3": {
-            "n": 132,
-            "decisive": 132,
-            "hits": 81,
-            "hit_rate": 0.6136,
-            "brier": 0.2402
+            "n": 144,
+            "decisive": 144,
+            "hits": 93,
+            "hit_rate": 0.6458,
+            "brier": 0.2355
           }
         },
         "second_half": {
           "D1": {
             "n": 144,
             "decisive": 141,
-            "hits": 70,
-            "hit_rate": 0.4965,
-            "brier": 0.2746
+            "hits": 73,
+            "hit_rate": 0.5177,
+            "brier": 0.2733
           },
           "D2": {
             "n": 144,
-            "decisive": 139,
-            "hits": 64,
-            "hit_rate": 0.4604,
-            "brier": 0.3167
+            "decisive": 140,
+            "hits": 65,
+            "hit_rate": 0.4643,
+            "brier": 0.3121
           },
           "D3": {
             "n": 144,
             "decisive": 144,
-            "hits": 75,
-            "hit_rate": 0.5208,
-            "brier": 0.259
+            "hits": 70,
+            "hit_rate": 0.4861,
+            "brier": 0.2642
           }
         }
       },
       "predictors": {
         "D1": {
           "status": "NOT_YET",
-          "reason": "채점 23일 — 최소 60일 전에는 판단하지 않는다"
+          "reason": "채점 24일 — 최소 60일 전에는 판단하지 않는다"
         },
         "D2": {
           "status": "NOT_YET",
-          "reason": "채점 23일 — 최소 60일 전에는 판단하지 않는다"
+          "reason": "채점 24일 — 최소 60일 전에는 판단하지 않는다"
         }
       },
       "warnings": [],
@@ -732,18 +732,18 @@
         "sims": 500,
         "seed": 7,
         "hit_rate_median": {
-          "D1": 0.5351,
-          "D2": 0.5242,
-          "D3": 0.5725
+          "D1": 0.5371,
+          "D2": 0.5267,
+          "D3": 0.5729
         },
         "hit_rate_p95": {
-          "D1": 0.5793,
-          "D2": 0.5762,
-          "D3": 0.587
+          "D1": 0.5795,
+          "D2": 0.5694,
+          "D3": 0.5868
         }
       },
       "status": "NOT_YET",
-      "reason": "채점 23일 276건 — 최소 60일 전에는 판단하지 않는다"
+      "reason": "채점 24일 288건 — 최소 60일 전에는 판단하지 않는다"
     },
     "cycle": {
       "forward_days": 19,

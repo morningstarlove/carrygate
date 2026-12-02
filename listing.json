@@ -1,16 +1,16 @@
 {
  "schema": "carrygate-listing/1",
- "date": "2026-12-02",
- "generated_at_kst": "2026-12-02 17:16:00",
+ "date": "2026-12-03",
+ "generated_at_kst": "2026-12-03 06:45:37",
  "method": {
   "notice": "업비트 공지(category=trade) 중 제목에 ('신규 거래지원', '거래지원 안내', '디지털 자산 추가', '원화 마켓 추가', '마켓 추가') 가 있고 ('종료', '유의', '해제', '변경', '이벤트', '입출금', '지연') 가 없는 것. 괄호 안 티커 추출",
   "reaction": "공지 시각(분)의 해외 선물 시가 대비 (5, 15, 60, 240)분 뒤 시가 수익률(%), 60분 내 최고가 상승폭"
  },
  "notices_seen": 0,
- "markets_krw": 302,
+ "markets_krw": 303,
  "market_snapshot_existed": true,
  "listings_seen": 1,
- "new_today": 0,
+ "new_today": 3,
  "events": [
   {
    "id": "mkt:KRW-POD:1790924700",
@@ -351,15 +351,47 @@
    "post60_pct": -21.707,
    "post240_pct": -12.927,
    "maxup60_pct": 8.293
+  },
+  {
+   "id": "mkt:KRW-MEME2:1796209500",
+   "title": "업비트 마켓 목록에 새로 등장: KRW-MEME2",
+   "time_utc": "2026-12-02T11:05:00Z",
+   "ts": 1796209500,
+   "ticker": "MEME2",
+   "venue": "hyperliquid",
+   "listed_abroad": false
+  },
+  {
+   "id": "mkt:KRW-MEME2:1796209500",
+   "title": "업비트 마켓 목록에 새로 등장: KRW-MEME2",
+   "time_utc": "2026-12-02T11:05:00Z",
+   "ts": 1796209500,
+   "ticker": "MEME2",
+   "venue": "okx",
+   "listed_abroad": false
+  },
+  {
+   "id": "mkt:KRW-MEME2:1796209500",
+   "title": "업비트 마켓 목록에 새로 등장: KRW-MEME2",
+   "time_utc": "2026-12-02T11:05:00Z",
+   "ts": 1796209500,
+   "ticker": "MEME2",
+   "venue": "upbit",
+   "listed_abroad": true,
+   "post5_pct": 663.38,
+   "post15_pct": 308.451,
+   "post60_pct": 209.859,
+   "post240_pct": 176.62,
+   "maxup60_pct": 728.169
   }
  ],
  "errors": {
   "notices": "fetch failed https://api-manager.upbit.com/api/v1/announcements?os=web&page=1&per_page=20&category=trade : HTTP Error 403: Forbidden"
  },
  "summary": {
-  "notices": 10,
-  "pairs": 30,
-  "with_price": 14,
+  "notices": 11,
+  "pairs": 33,
+  "with_price": 15,
   "by_venue": {
    "hyperliquid": {
     "n": 1,
@@ -386,16 +418,16 @@
     "maxup60_pct": 4.53
    },
    "upbit": {
-    "n": 10,
-    "post5_pct": 22.49,
-    "post5_pos_pct": 60.0,
-    "post15_pct": 18.08,
-    "post15_pos_pct": 70.0,
-    "post60_pct": 16.8,
-    "post60_pos_pct": 60.0,
-    "post240_pct": 9.74,
-    "post240_pos_pct": 40.0,
-    "maxup60_pct": 38.04
+    "n": 11,
+    "post5_pct": 80.76,
+    "post5_pos_pct": 63.6,
+    "post15_pct": 44.48,
+    "post15_pos_pct": 72.7,
+    "post60_pct": 34.35,
+    "post60_pos_pct": 63.6,
+    "post240_pct": 24.91,
+    "post240_pos_pct": 45.5,
+    "maxup60_pct": 100.78
    }
   }
  }
