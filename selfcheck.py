@@ -352,17 +352,18 @@ def check_scalp_history(problems, notes):
         if r is None:
             problems.append("초단타 기록 %d번째 줄이 깨져 있다" % n)
             continue
-        date = r.get("date")
+        # 평가일(UTC) 기준. 실행일 date 는 한국 날짜라 늦은 실행과 다음 실행이 같은 date 를 가질 수 있다(12/3)
+        date = r.get("eval_day_utc") or r.get("date")
         if not date:
             problems.append("초단타 기록 %d번째 줄에 날짜가 없다" % n)
             continue
         if date in seen:
-            problems.append("초단타 기록 날짜 %s 가 %d번, %d번 줄에 중복" % (date, seen[date], n))
+            problems.append("초단타 기록 평가일 %s 가 %d번, %d번 줄에 중복" % (date, seen[date], n))
         seen[date] = n
         dates.append(date)
     if dates != sorted(dates):
         problems.append("초단타 기록이 날짜순이 아니다")
-    notes.append("초단타 기록 %d일치 (%s ~ %s)" % (len(dates), dates[0] if dates else "-", dates[-1] if dates else "-"))
+    notes.append("초단타 기록 %d일치 (평가일 %s ~ %s)" % (len(dates), dates[0] if dates else "-", dates[-1] if dates else "-"))
 
 
 def check_jsonl_dates(path, label, problems, notes):

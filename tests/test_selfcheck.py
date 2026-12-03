@@ -84,3 +84,31 @@ class RealFiles(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ScalpHistoryEvalDay(unittest.TestCase):
+    """초단타 기록 중복은 평가일 기준 — 같은 한국 날짜에 평가일이 다른 두 줄은 정상(2026-12-03)."""
+
+    def run_check(self, lines):
+        import tempfile
+        cwd = os.getcwd()
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "scalp_history.jsonl"), "w", encoding="utf-8") as fp:
+                fp.write("\n".join(json.dumps(l) for l in lines) + "\n")
+            os.chdir(d)
+            try:
+                problems, notes = [], []
+                S.check_scalp_history(problems, notes)
+            finally:
+                os.chdir(cwd)
+        return problems
+
+    def test_same_date_different_eval_day_ok(self):
+        self.assertEqual(self.run_check([{"date": "2026-12-03", "eval_day_utc": "2026-12-01"},
+                                         {"date": "2026-12-03", "eval_day_utc": "2026-12-02"}]), [])
+
+    def test_same_eval_day_is_duplicate(self):
+        p = self.run_check([{"date": "2026-12-01", "eval_day_utc": "2026-11-30"},
+                            {"date": "2026-12-02", "eval_day_utc": "2026-11-30"}])
+        self.assertEqual(len(p), 1)
+        self.assertIn("2026-11-30", p[0])
