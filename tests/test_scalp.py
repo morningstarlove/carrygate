@@ -272,6 +272,11 @@ class HistoryFile(unittest.TestCase):
             rows2 = scalp.load_history(p)
             self.assertEqual([(r["date"], r["eval_day_utc"]) for r in rows2],
                              [("2026-09-29", "2026-09-28"), ("2026-10-01", "2026-09-29")])
+            # 그 다음 날 정상 실행(같은 한국 날짜, 다음 평가일)은 앞 평가일 줄을 지우지 않는다
+            nxt = dict(out2, date="2026-10-01", eval_day_utc="2026-09-30")
+            scalp.write_history(nxt, p)
+            rows3 = scalp.load_history(p)
+            self.assertEqual([r["eval_day_utc"] for r in rows3], ["2026-09-28", "2026-09-29", "2026-09-30"])
             self.assertEqual(rows[0]["rows"]["okx:BTC:1m:mr_z20"]["nt"], -0.2)
             self.assertEqual(rows[0]["hurdle"]["okx:BTC"]["h5_needed_win_rate_pct"], 120.0)
             self.assertEqual(rows[0]["rows"]["okx:BTC:1m:mr_z20"]["f"], 0.3)
