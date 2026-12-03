@@ -706,11 +706,16 @@ def write_history(out, path):
             rows = [l for l in fp.read().splitlines() if l.strip()]
     except IOError:
         rows = []
-    # 같은 실행일(date) 또는 같은 평가일(eval_day_utc) 줄은 새 줄로 바꾼다.
+    # 같은 평가일(eval_day_utc) 줄만 새 줄로 바꾼다(평가일이 없는 옛 줄은 실행일 date 로).
     # date 는 한국 날짜, 평가일은 UTC 전날이라 UTC 15시 뒤 늦은 실행·수동 실행이 겹치면
     # 같은 평가일이 두 줄 생겨 묶음 합이 두 번 세어졌다(2026-12-01 발견, 평가일 11/30).
-    rows = [l for l in rows if json.loads(l).get("date") != out["date"]
-            and json.loads(l).get("eval_day_utc") != out["eval_day_utc"]]
+    # 실행일로 지우면 늦은 실행(한국 날짜 다음 날) 뒤의 정상 실행이 다른 평가일 줄을 지운다(12/3 발견).
+    def same(l):
+        r = json.loads(l)
+        if r.get("eval_day_utc"):
+            return r["eval_day_utc"] == out["eval_day_utc"]
+        return r.get("date") == out["date"]
+    rows = [l for l in rows if not same(l)]
     rows.append(line)
     with open(path, "w", encoding="utf-8") as fp:
         fp.write("\n".join(rows) + "\n")
