@@ -1,6 +1,6 @@
 {
- "date": "2026-12-02",
- "generated_at_utc": "2026-12-02T07:14:40Z",
+ "date": "2026-12-03",
+ "generated_at_utc": "2026-12-03T07:15:09Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -74,16 +74,16 @@
   }
  },
  "forward": {
-  "days": 41,
+  "days": 42,
   "from": "2026-10-05",
-  "to": "2026-12-02",
-  "codes": 375,
+  "to": "2026-12-03",
+  "codes": 377,
   "bar_errors": 0,
   "stale_codes": 1,
   "by_source": {
-   "yahoo+naver_api": 86,
    "yahoo+gapfill": 4,
-   "yahoo": 285
+   "yahoo+naver_api": 86,
+   "yahoo": 287
   },
   "skipped_days": [
    "2026-10-05"
@@ -96,7 +96,8 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
    ],
    "345290": [
     "2026-11-18",
@@ -108,7 +109,8 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
    ],
    "493410": [
     "2026-11-16",
@@ -122,14 +124,16 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
    ],
    "498150": [
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
    ]
   },
   "gap_unfilled": 1,
@@ -138,62 +142,6 @@
  "signals_today": {
   "base": [
    {
-    "code": "403870",
-    "name": "HPSP Co., Ltd.",
-    "group": "Semiconductors",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 44000.0,
-    "pattern_low": 35450.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 47520 이상이면 포기)",
-    "stop_plan": "max(35450, 진입가×0.93)"
-   },
-   {
-    "code": "000500",
-    "name": "Gaon Cable Co., Ltd.",
-    "group": "Electrical Products",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 268500.0,
-    "pattern_low": 195000.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 289980 이상이면 포기)",
-    "stop_plan": "max(195000, 진입가×0.93)"
-   },
-   {
-    "code": "042370",
-    "name": "Vitzro Tech Co., Ltd.",
-    "group": "Electrical Products",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 10080.0,
-    "pattern_low": 7030.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 10886 이상이면 포기)",
-    "stop_plan": "max(7030, 진입가×0.93)"
-   },
-   {
-    "code": "006260",
-    "name": "LS Corp.",
-    "group": "Electrical Products",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 212500.0,
-    "pattern_low": 153600.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 229500 이상이면 포기)",
-    "stop_plan": "max(153600, 진입가×0.93)"
-   },
-   {
     "code": "103590",
     "name": "Iljin Electric Co., Ltd.",
     "group": "Electrical Products",
@@ -201,28 +149,42 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 63300.0,
+    "signal_close": 69100.0,
     "pattern_low": 49900.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 68364 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 74628 이상이면 포기)",
     "stop_plan": "max(49900, 진입가×0.93)"
-   }
-  ],
-  "no_sector": [
+   },
    {
-    "code": "403870",
-    "name": "HPSP Co., Ltd.",
-    "group": "Semiconductors",
+    "code": "388050",
+    "name": "G2Power Co. Ltd",
+    "group": "Electrical Products",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 44000.0,
-    "pattern_low": 35450.0,
+    "signal_close": 8480.0,
+    "pattern_low": 5750.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 47520 이상이면 포기)",
-    "stop_plan": "max(35450, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 9158 이상이면 포기)",
+    "stop_plan": "max(5750, 진입가×0.93)"
    },
+   {
+    "code": "064350",
+    "name": "Hyundai Rotem Co.",
+    "group": "Trucks/Construction/Farm Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 75500.0,
+    "pattern_low": 56700.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 81540 이상이면 포기)",
+    "stop_plan": "max(56700, 진입가×0.93)"
+   }
+  ],
+  "no_sector": [
    {
     "code": "001440",
     "name": "Taihan Cable & Solution Co., Ltd.",
@@ -231,81 +193,25 @@
     "patterns": [
      "box"
     ],
-    "signal_close": 20250.0,
+    "signal_close": 23750.0,
     "pattern_low": 16080.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 21870 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 25650 이상이면 포기)",
     "stop_plan": "max(16080, 진입가×0.93)"
    },
    {
-    "code": "000500",
-    "name": "Gaon Cable Co., Ltd.",
-    "group": "Electrical Products",
+    "code": "100790",
+    "name": "Mirae Asset Venture Investment Co., Ltd.",
+    "group": "Investment Managers",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 268500.0,
-    "pattern_low": 195000.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 289980 이상이면 포기)",
-    "stop_plan": "max(195000, 진입가×0.93)"
-   },
-   {
-    "code": "042370",
-    "name": "Vitzro Tech Co., Ltd.",
-    "group": "Electrical Products",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 10080.0,
-    "pattern_low": 7030.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 10886 이상이면 포기)",
-    "stop_plan": "max(7030, 진입가×0.93)"
-   },
-   {
-    "code": "006260",
-    "name": "LS Corp.",
-    "group": "Electrical Products",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 212500.0,
-    "pattern_low": 153600.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 229500 이상이면 포기)",
-    "stop_plan": "max(153600, 진입가×0.93)"
-   },
-   {
-    "code": "018880",
-    "name": "Hanon Systems",
-    "group": "Auto Parts: OEM",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 3670.0,
-    "pattern_low": 2820.0,
+    "signal_close": 21750.0,
+    "pattern_low": 18240.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 3964 이상이면 포기)",
-    "stop_plan": "max(2820, 진입가×0.93)"
-   },
-   {
-    "code": "003350",
-    "name": "Hankook Cosmetics Manufacturing Co., Ltd",
-    "group": "Household/Personal Care",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 15190.0,
-    "pattern_low": 13280.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 16405 이상이면 포기)",
-    "stop_plan": "max(13280, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 23490 이상이면 포기)",
+    "stop_plan": "max(18240, 진입가×0.93)"
    },
    {
     "code": "103590",
@@ -315,71 +221,43 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 63300.0,
+    "signal_close": 69100.0,
     "pattern_low": 49900.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 68364 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 74628 이상이면 포기)",
     "stop_plan": "max(49900, 진입가×0.93)"
+   },
+   {
+    "code": "388050",
+    "name": "G2Power Co. Ltd",
+    "group": "Electrical Products",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 8480.0,
+    "pattern_low": 5750.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 9158 이상이면 포기)",
+    "stop_plan": "max(5750, 진입가×0.93)"
+   },
+   {
+    "code": "064350",
+    "name": "Hyundai Rotem Co.",
+    "group": "Trucks/Construction/Farm Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 75500.0,
+    "pattern_low": 56700.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 81540 이상이면 포기)",
+    "stop_plan": "max(56700, 진입가×0.93)"
    }
   ],
   "hold_10": [
    {
-    "code": "403870",
-    "name": "HPSP Co., Ltd.",
-    "group": "Semiconductors",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 44000.0,
-    "pattern_low": 35450.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 47520 이상이면 포기)",
-    "stop_plan": "max(35450, 진입가×0.93)"
-   },
-   {
-    "code": "000500",
-    "name": "Gaon Cable Co., Ltd.",
-    "group": "Electrical Products",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 268500.0,
-    "pattern_low": 195000.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 289980 이상이면 포기)",
-    "stop_plan": "max(195000, 진입가×0.93)"
-   },
-   {
-    "code": "042370",
-    "name": "Vitzro Tech Co., Ltd.",
-    "group": "Electrical Products",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 10080.0,
-    "pattern_low": 7030.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 10886 이상이면 포기)",
-    "stop_plan": "max(7030, 진입가×0.93)"
-   },
-   {
-    "code": "006260",
-    "name": "LS Corp.",
-    "group": "Electrical Products",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 212500.0,
-    "pattern_low": 153600.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 229500 이상이면 포기)",
-    "stop_plan": "max(153600, 진입가×0.93)"
-   },
-   {
     "code": "103590",
     "name": "Iljin Electric Co., Ltd.",
     "group": "Electrical Products",
@@ -387,71 +265,43 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 63300.0,
+    "signal_close": 69100.0,
     "pattern_low": 49900.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 68364 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 74628 이상이면 포기)",
     "stop_plan": "max(49900, 진입가×0.93)"
+   },
+   {
+    "code": "388050",
+    "name": "G2Power Co. Ltd",
+    "group": "Electrical Products",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 8480.0,
+    "pattern_low": 5750.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 9158 이상이면 포기)",
+    "stop_plan": "max(5750, 진입가×0.93)"
+   },
+   {
+    "code": "064350",
+    "name": "Hyundai Rotem Co.",
+    "group": "Trucks/Construction/Farm Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 75500.0,
+    "pattern_low": 56700.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 81540 이상이면 포기)",
+    "stop_plan": "max(56700, 진입가×0.93)"
    }
   ],
   "risk_2": [
    {
-    "code": "403870",
-    "name": "HPSP Co., Ltd.",
-    "group": "Semiconductors",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 44000.0,
-    "pattern_low": 35450.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 47520 이상이면 포기)",
-    "stop_plan": "max(35450, 진입가×0.93)"
-   },
-   {
-    "code": "000500",
-    "name": "Gaon Cable Co., Ltd.",
-    "group": "Electrical Products",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 268500.0,
-    "pattern_low": 195000.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 289980 이상이면 포기)",
-    "stop_plan": "max(195000, 진입가×0.93)"
-   },
-   {
-    "code": "042370",
-    "name": "Vitzro Tech Co., Ltd.",
-    "group": "Electrical Products",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 10080.0,
-    "pattern_low": 7030.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 10886 이상이면 포기)",
-    "stop_plan": "max(7030, 진입가×0.93)"
-   },
-   {
-    "code": "006260",
-    "name": "LS Corp.",
-    "group": "Electrical Products",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 212500.0,
-    "pattern_low": 153600.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 229500 이상이면 포기)",
-    "stop_plan": "max(153600, 진입가×0.93)"
-   },
-   {
     "code": "103590",
     "name": "Iljin Electric Co., Ltd.",
     "group": "Electrical Products",
@@ -459,59 +309,73 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 63300.0,
+    "signal_close": 69100.0,
     "pattern_low": 49900.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 68364 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 74628 이상이면 포기)",
     "stop_plan": "max(49900, 진입가×0.93)"
+   },
+   {
+    "code": "388050",
+    "name": "G2Power Co. Ltd",
+    "group": "Electrical Products",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 8480.0,
+    "pattern_low": 5750.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 9158 이상이면 포기)",
+    "stop_plan": "max(5750, 진입가×0.93)"
+   },
+   {
+    "code": "064350",
+    "name": "Hyundai Rotem Co.",
+    "group": "Trucks/Construction/Farm Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 75500.0,
+    "pattern_low": 56700.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 81540 이상이면 포기)",
+    "stop_plan": "max(56700, 진입가×0.93)"
    }
   ],
   "no_flag": [
    {
-    "code": "403870",
-    "name": "HPSP Co., Ltd.",
-    "group": "Semiconductors",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 44000.0,
-    "pattern_low": 35450.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 47520 이상이면 포기)",
-    "stop_plan": "max(35450, 진입가×0.93)"
-   },
-   {
-    "code": "042370",
-    "name": "Vitzro Tech Co., Ltd.",
+    "code": "388050",
+    "name": "G2Power Co. Ltd",
     "group": "Electrical Products",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 10080.0,
-    "pattern_low": 7030.0,
+    "signal_close": 8480.0,
+    "pattern_low": 5750.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 10886 이상이면 포기)",
-    "stop_plan": "max(7030, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 9158 이상이면 포기)",
+    "stop_plan": "max(5750, 진입가×0.93)"
    },
    {
-    "code": "006260",
-    "name": "LS Corp.",
-    "group": "Electrical Products",
+    "code": "064350",
+    "name": "Hyundai Rotem Co.",
+    "group": "Trucks/Construction/Farm Machinery",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 212500.0,
-    "pattern_low": 153600.0,
+    "signal_close": 75500.0,
+    "pattern_low": 56700.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 229500 이상이면 포기)",
-    "stop_plan": "max(153600, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 81540 이상이면 포기)",
+    "stop_plan": "max(56700, 진입가×0.93)"
    }
   ]
  },
- "signal_date": "2026-12-02",
+ "signal_date": "2026-12-03",
  "signals_frozen": false,
  "frozen_dates": [
   "2026-10-06",
@@ -547,13 +411,12 @@
   "2026-11-18",
   "2026-11-19",
   "2026-11-20",
-  "2026-11-23",
-  "2026-12-01"
+  "2026-11-23"
  ],
  "variants": {
   "base": {
    "label": "동조 업종 + 패턴 돌파 (기본)",
-   "signals": 57,
+   "signals": 59,
    "trades": 17,
    "wins": 2,
    "win_rate": 11.76,
@@ -561,13 +424,13 @@
    "avg_loss_pct": -7.34,
    "payoff": 3.09,
    "profit_factor": 0.41,
-   "total_return_pct": -2.06,
-   "equity_final": 9793614,
+   "total_return_pct": -0.38,
+   "equity_final": 9961654,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 6.71,
    "skipped": {
     "gap": 1,
-    "limit": 28,
+    "limit": 32,
     "cooldown": 5,
     "size": 1,
     "no_bar": 0,
@@ -622,7 +485,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -2.06
+    "2026": -0.38
    },
    "open_positions": [
     {
@@ -634,9 +497,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 9,
-     "last_close": 142900.0,
-     "unrealized_pct": 0.55
+     "bars_held": 10,
+     "last_close": 141600.0,
+     "unrealized_pct": -0.37
     },
     {
      "code": "319400",
@@ -647,9 +510,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 78,
-     "bars_held": 6,
-     "last_close": 19010.0,
-     "unrealized_pct": 12.82
+     "bars_held": 7,
+     "last_close": 19760.0,
+     "unrealized_pct": 17.27
     },
     {
      "code": "125490",
@@ -660,9 +523,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 116,
-     "bars_held": 6,
-     "last_close": 13700.0,
-     "unrealized_pct": 21.85
+     "bars_held": 7,
+     "last_close": 13890.0,
+     "unrealized_pct": 23.54
     },
     {
      "code": "263860",
@@ -673,28 +536,28 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 32,
-     "bars_held": 5,
-     "last_close": 46950.0,
-     "unrealized_pct": 16.15
+     "bars_held": 6,
+     "last_close": 49400.0,
+     "unrealized_pct": 22.21
     },
     {
      "code": "016360",
-     "name": "Samsung Securities Co., Ltd.",
+     "name": null,
      "group": "Investment Banks/Brokers",
      "pattern": "box",
      "entry_date": "2026-12-02",
      "entry": 84352.3,
      "stop": 78447.64,
      "shares": 16,
-     "bars_held": 1,
-     "last_close": 81100.0,
-     "unrealized_pct": -3.86
+     "bars_held": 2,
+     "last_close": 82400.0,
+     "unrealized_pct": -2.31
     }
    ]
   },
   "no_sector": {
    "label": "패턴 돌파만 (업종 동조 없음, 대조군)",
-   "signals": 143,
+   "signals": 147,
    "trades": 32,
    "wins": 2,
    "win_rate": 6.25,
@@ -702,14 +565,14 @@
    "avg_loss_pct": -7.25,
    "payoff": 2.84,
    "profit_factor": 0.19,
-   "total_return_pct": -14.21,
-   "equity_final": 8578639,
+   "total_return_pct": -11.99,
+   "equity_final": 8800999,
    "max_drawdown_pct": 20.82,
    "avg_hold_days": 4.53,
    "skipped": {
     "gap": 1,
-    "limit": 96,
-    "cooldown": 24,
+    "limit": 103,
+    "cooldown": 29,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
@@ -773,7 +636,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -14.21
+    "2026": -11.99
    },
    "open_positions": [
     {
@@ -785,9 +648,9 @@
      "entry": 44332.6,
      "stop": 41229.32,
      "shares": 26,
-     "bars_held": 14,
-     "last_close": 50200.0,
-     "unrealized_pct": 13.23
+     "bars_held": 15,
+     "last_close": 49400.0,
+     "unrealized_pct": 11.43
     },
     {
      "code": "437730",
@@ -798,9 +661,9 @@
      "entry": 52858.1,
      "stop": 49158.03,
      "shares": 22,
-     "bars_held": 10,
-     "last_close": 67100.0,
-     "unrealized_pct": 26.94
+     "bars_held": 11,
+     "last_close": 70000.0,
+     "unrealized_pct": 32.43
     },
     {
      "code": "319400",
@@ -811,9 +674,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 68,
-     "bars_held": 6,
-     "last_close": 19010.0,
-     "unrealized_pct": 12.82
+     "bars_held": 7,
+     "last_close": 19760.0,
+     "unrealized_pct": 17.27
     },
     {
      "code": "263860",
@@ -824,9 +687,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 28,
-     "bars_held": 5,
-     "last_close": 46950.0,
-     "unrealized_pct": 16.15
+     "bars_held": 6,
+     "last_close": 49400.0,
+     "unrealized_pct": 22.21
     },
     {
      "code": "069540",
@@ -837,15 +700,15 @@
      "entry": 3756.23,
      "stop": 3493.3,
      "shares": 332,
-     "bars_held": 1,
-     "last_close": 3695.0,
-     "unrealized_pct": -1.63
+     "bars_held": 2,
+     "last_close": 3875.0,
+     "unrealized_pct": 3.16
     }
    ]
   },
   "hold_10": {
    "label": "동조 + 패턴, 보유 10일",
-   "signals": 57,
+   "signals": 59,
    "trades": 18,
    "wins": 2,
    "win_rate": 11.11,
@@ -853,13 +716,13 @@
    "avg_loss_pct": -6.73,
    "payoff": 1.83,
    "profit_factor": 0.23,
-   "total_return_pct": -3.96,
-   "equity_final": 9603588,
+   "total_return_pct": -2.57,
+   "equity_final": 9743498,
    "max_drawdown_pct": 12.95,
    "avg_hold_days": 5.06,
    "skipped": {
     "gap": 0,
-    "limit": 28,
+    "limit": 32,
     "cooldown": 8,
     "size": 1,
     "no_bar": 0,
@@ -914,7 +777,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -3.96
+    "2026": -2.57
    },
    "open_positions": [
     {
@@ -926,9 +789,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 9,
-     "last_close": 142900.0,
-     "unrealized_pct": 0.55
+     "bars_held": 10,
+     "last_close": 141600.0,
+     "unrealized_pct": -0.37
     },
     {
      "code": "319400",
@@ -939,9 +802,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 76,
-     "bars_held": 6,
-     "last_close": 19010.0,
-     "unrealized_pct": 12.82
+     "bars_held": 7,
+     "last_close": 19760.0,
+     "unrealized_pct": 17.27
     },
     {
      "code": "125490",
@@ -952,9 +815,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 114,
-     "bars_held": 6,
-     "last_close": 13700.0,
-     "unrealized_pct": 21.85
+     "bars_held": 7,
+     "last_close": 13890.0,
+     "unrealized_pct": 23.54
     },
     {
      "code": "263860",
@@ -965,9 +828,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 31,
-     "bars_held": 5,
-     "last_close": 46950.0,
-     "unrealized_pct": 16.15
+     "bars_held": 6,
+     "last_close": 49400.0,
+     "unrealized_pct": 22.21
     },
     {
      "code": "192820",
@@ -978,15 +841,15 @@
      "entry": 327981.0,
      "stop": 305022.33,
      "shares": 3,
-     "bars_held": 5,
-     "last_close": 335500.0,
-     "unrealized_pct": 2.29
+     "bars_held": 6,
+     "last_close": 334500.0,
+     "unrealized_pct": 1.99
     }
    ]
   },
   "risk_2": {
    "label": "동조 + 패턴, 위험 2% (명목 상한 30%)",
-   "signals": 60,
+   "signals": 62,
    "trades": 13,
    "wins": 2,
    "win_rate": 15.38,
@@ -994,15 +857,15 @@
    "avg_loss_pct": -7.26,
    "payoff": 3.14,
    "profit_factor": 0.57,
-   "total_return_pct": -5.07,
-   "equity_final": 9492509,
+   "total_return_pct": -3.3,
+   "equity_final": 9669959,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 5.62,
    "skipped": {
     "gap": 1,
     "limit": 0,
     "cooldown": 1,
-    "size": 38,
+    "size": 42,
     "no_bar": 0,
     "pattern": 0
    },
@@ -1060,7 +923,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -5.07
+    "2026": -3.3
    },
    "open_positions": [
     {
@@ -1072,9 +935,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 18,
-     "bars_held": 9,
-     "last_close": 142900.0,
-     "unrealized_pct": 0.55
+     "bars_held": 10,
+     "last_close": 141600.0,
+     "unrealized_pct": -0.37
     },
     {
      "code": "263860",
@@ -1085,28 +948,28 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 65,
-     "bars_held": 5,
-     "last_close": 46950.0,
-     "unrealized_pct": 16.15
+     "bars_held": 6,
+     "last_close": 49400.0,
+     "unrealized_pct": 22.21
     },
     {
      "code": "016360",
-     "name": "Samsung Securities Co., Ltd.",
+     "name": null,
      "group": "Investment Banks/Brokers",
      "pattern": "box",
      "entry_date": "2026-12-02",
      "entry": 84352.3,
      "stop": 78447.64,
      "shares": 32,
-     "bars_held": 1,
-     "last_close": 81100.0,
-     "unrealized_pct": -3.86
+     "bars_held": 2,
+     "last_close": 82400.0,
+     "unrealized_pct": -2.31
     }
    ]
   },
   "no_flag": {
    "label": "동조 + 패턴, 깃발형 제외",
-   "signals": 34,
+   "signals": 35,
    "trades": 12,
    "wins": 2,
    "win_rate": 16.67,
@@ -1114,17 +977,17 @@
    "avg_loss_pct": -7.29,
    "payoff": 3.25,
    "profit_factor": 0.65,
-   "total_return_pct": 0.46,
-   "equity_final": 10046062,
+   "total_return_pct": 1.29,
+   "equity_final": 10129002,
    "max_drawdown_pct": 9.14,
    "avg_hold_days": 8.67,
    "skipped": {
     "gap": 1,
-    "limit": 13,
+    "limit": 15,
     "cooldown": 3,
     "size": 0,
     "no_bar": 0,
-    "pattern": 10
+    "pattern": 11
    },
    "by_pattern": {
     "cup_handle": {
@@ -1170,7 +1033,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 0.46
+    "2026": 1.29
    },
    "open_positions": [
     {
@@ -1182,9 +1045,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 9,
-     "last_close": 142900.0,
-     "unrealized_pct": 0.55
+     "bars_held": 10,
+     "last_close": 141600.0,
+     "unrealized_pct": -0.37
     },
     {
      "code": "319400",
@@ -1195,9 +1058,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 81,
-     "bars_held": 6,
-     "last_close": 19010.0,
-     "unrealized_pct": 12.82
+     "bars_held": 7,
+     "last_close": 19760.0,
+     "unrealized_pct": 17.27
     },
     {
      "code": "125490",
@@ -1208,9 +1071,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 121,
-     "bars_held": 6,
-     "last_close": 13700.0,
-     "unrealized_pct": 21.85
+     "bars_held": 7,
+     "last_close": 13890.0,
+     "unrealized_pct": 23.54
     },
     {
      "code": "000100",
@@ -1221,22 +1084,22 @@
      "entry": 82546.9,
      "stop": 76768.62,
      "shares": 16,
-     "bars_held": 5,
-     "last_close": 79700.0,
-     "unrealized_pct": -3.45
+     "bars_held": 6,
+     "last_close": 79000.0,
+     "unrealized_pct": -4.3
     },
     {
      "code": "016360",
-     "name": "Samsung Securities Co., Ltd.",
+     "name": null,
      "group": "Investment Banks/Brokers",
      "pattern": "box",
      "entry_date": "2026-12-02",
      "entry": 84352.3,
      "stop": 78447.64,
      "shares": 17,
-     "bars_held": 1,
-     "last_close": 81100.0,
-     "unrealized_pct": -3.86
+     "bars_held": 2,
+     "last_close": 82400.0,
+     "unrealized_pct": -2.31
     }
    ]
   }
