@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "generated_at_utc": "2026-12-04T07:14:12Z",
+ "date": "2026-12-05",
+ "generated_at_utc": "2026-12-04T15:31:28Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -81,63 +81,26 @@
   "bar_errors": 0,
   "stale_codes": 1,
   "by_source": {
-   "yahoo": 288,
-   "yahoo+gapfill": 4,
-   "yahoo+naver_api": 87
+   "yahoo+naver_api": 375,
+   "yahoo+naver_api+gapfill": 2,
+   "yahoo": 2
   },
   "skipped_days": [
    "2026-10-05"
   ],
-  "gap_filled": 4,
+  "gap_filled": 2,
   "gap_filled_codes": {
-   "271160": [
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03"
-   ],
    "345290": [
     "2026-11-18",
     "2026-11-19",
-    "2026-11-20",
-    "2026-11-23",
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03"
+    "2026-11-20"
    ],
    "493410": [
     "2026-11-16",
     "2026-11-17",
     "2026-11-18",
     "2026-11-19",
-    "2026-11-20",
-    "2026-11-23",
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03"
-   ],
-   "498150": [
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03"
+    "2026-11-20"
    ]
   },
   "gap_unfilled": 1,
@@ -154,10 +117,10 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 238000.0,
+    "signal_close": 239500.0,
     "pattern_low": 207000.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 257040 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 258660 이상이면 포기)",
     "stop_plan": "max(207000, 진입가×0.93)"
    },
    {
@@ -168,25 +131,11 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 40800.0,
+    "signal_close": 40400.0,
     "pattern_low": 35100.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 44064 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 43632 이상이면 포기)",
     "stop_plan": "max(35100, 진입가×0.93)"
-   },
-   {
-    "code": "053300",
-    "name": "Korea Information Certificate Authority, Inc.",
-    "group": "Internet Retail",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 8390.0,
-    "pattern_low": 5110.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 9061 이상이면 포기)",
-    "stop_plan": "max(5110, 진입가×0.93)"
    },
    {
     "code": "150900",
@@ -196,10 +145,10 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 10090.0,
+    "signal_close": 10250.0,
     "pattern_low": 7530.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 10897 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 11070 이상이면 포기)",
     "stop_plan": "max(7530, 진입가×0.93)"
    }
   ],
@@ -256,8 +205,8 @@
    "avg_loss_pct": -7.35,
    "payoff": 3.08,
    "profit_factor": 0.38,
-   "total_return_pct": -2.54,
-   "equity_final": 9745786,
+   "total_return_pct": -2.39,
+   "equity_final": 9761246,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 6.5,
    "skipped": {
@@ -322,7 +271,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -2.54
+    "2026": -2.39
    },
    "open_positions": [
     {
@@ -335,8 +284,8 @@
      "stop": 132176.34,
      "shares": 9,
      "bars_held": 11,
-     "last_close": 140600.0,
-     "unrealized_pct": -1.07
+     "last_close": 139300.0,
+     "unrealized_pct": -1.99
     },
     {
      "code": "319400",
@@ -348,8 +297,8 @@
      "stop": 15670.87,
      "shares": 78,
      "bars_held": 8,
-     "last_close": 18440.0,
-     "unrealized_pct": 9.43
+     "last_close": 18580.0,
+     "unrealized_pct": 10.26
     },
     {
      "code": "125490",
@@ -361,8 +310,8 @@
      "stop": 10456.58,
      "shares": 116,
      "bars_held": 8,
-     "last_close": 12100.0,
-     "unrealized_pct": 7.62
+     "last_close": 12240.0,
+     "unrealized_pct": 8.86
     },
     {
      "code": "263860",
@@ -381,7 +330,7 @@
   },
   "no_sector": {
    "label": "패턴 돌파만 (업종 동조 없음, 대조군)",
-   "signals": 151,
+   "signals": 150,
    "trades": 32,
    "wins": 2,
    "win_rate": 6.25,
@@ -389,8 +338,8 @@
    "avg_loss_pct": -7.25,
    "payoff": 2.84,
    "profit_factor": 0.19,
-   "total_return_pct": -14.16,
-   "equity_final": 8583679,
+   "total_return_pct": -13.94,
+   "equity_final": 8606439,
    "max_drawdown_pct": 20.82,
    "avg_hold_days": 4.53,
    "skipped": {
@@ -460,7 +409,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -14.16
+    "2026": -13.94
    },
    "open_positions": [
     {
@@ -473,8 +422,8 @@
      "stop": 41229.32,
      "shares": 26,
      "bars_held": 16,
-     "last_close": 47700.0,
-     "unrealized_pct": 7.6
+     "last_close": 47400.0,
+     "unrealized_pct": 6.92
     },
     {
      "code": "437730",
@@ -486,8 +435,8 @@
      "stop": 49158.03,
      "shares": 22,
      "bars_held": 12,
-     "last_close": 61300.0,
-     "unrealized_pct": 15.97
+     "last_close": 61200.0,
+     "unrealized_pct": 15.78
     },
     {
      "code": "319400",
@@ -499,8 +448,8 @@
      "stop": 15670.87,
      "shares": 68,
      "bars_held": 8,
-     "last_close": 18440.0,
-     "unrealized_pct": 9.43
+     "last_close": 18580.0,
+     "unrealized_pct": 10.26
     },
     {
      "code": "263860",
@@ -525,8 +474,8 @@
      "stop": 3493.3,
      "shares": 332,
      "bars_held": 3,
-     "last_close": 3745.0,
-     "unrealized_pct": -0.3
+     "last_close": 3815.0,
+     "unrealized_pct": 1.56
     }
    ]
   },
@@ -540,8 +489,8 @@
    "avg_loss_pct": -6.44,
    "payoff": 1.91,
    "profit_factor": 0.21,
-   "total_return_pct": -5.11,
-   "equity_final": 9489442,
+   "total_return_pct": -4.94,
+   "equity_final": 9505542,
    "max_drawdown_pct": 12.95,
    "avg_hold_days": 5.1,
    "skipped": {
@@ -601,7 +550,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -5.11
+    "2026": -4.94
    },
    "open_positions": [
     {
@@ -614,8 +563,8 @@
      "stop": 15670.87,
      "shares": 76,
      "bars_held": 8,
-     "last_close": 18440.0,
-     "unrealized_pct": 9.43
+     "last_close": 18580.0,
+     "unrealized_pct": 10.26
     },
     {
      "code": "125490",
@@ -627,8 +576,8 @@
      "stop": 10456.58,
      "shares": 114,
      "bars_held": 8,
-     "last_close": 12100.0,
-     "unrealized_pct": 7.62
+     "last_close": 12240.0,
+     "unrealized_pct": 8.86
     },
     {
      "code": "263860",
@@ -653,8 +602,8 @@
      "stop": 305022.33,
      "shares": 3,
      "bars_held": 7,
-     "last_close": 330500.0,
-     "unrealized_pct": 0.77
+     "last_close": 327000.0,
+     "unrealized_pct": -0.3
     }
    ]
   },
@@ -668,8 +617,8 @@
    "avg_loss_pct": -7.28,
    "payoff": 3.1,
    "profit_factor": 0.52,
-   "total_return_pct": -1.35,
-   "equity_final": 9864823,
+   "total_return_pct": -1.59,
+   "equity_final": 9841423,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 5.43,
    "skipped": {
@@ -734,7 +683,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -1.35
+    "2026": -1.59
    },
    "open_positions": [
     {
@@ -747,8 +696,8 @@
      "stop": 132176.34,
      "shares": 18,
      "bars_held": 11,
-     "last_close": 140600.0,
-     "unrealized_pct": -1.07
+     "last_close": 139300.0,
+     "unrealized_pct": -1.99
     },
     {
      "code": "263860",
@@ -775,8 +724,8 @@
    "avg_loss_pct": -7.3,
    "payoff": 3.21,
    "profit_factor": 0.58,
-   "total_return_pct": -3.06,
-   "equity_final": 9694307,
+   "total_return_pct": -2.84,
+   "equity_final": 9715687,
    "max_drawdown_pct": 9.14,
    "avg_hold_days": 8.23,
    "skipped": {
@@ -836,7 +785,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -3.06
+    "2026": -2.84
    },
    "open_positions": [
     {
@@ -849,8 +798,8 @@
      "stop": 132176.34,
      "shares": 9,
      "bars_held": 11,
-     "last_close": 140600.0,
-     "unrealized_pct": -1.07
+     "last_close": 139300.0,
+     "unrealized_pct": -1.99
     },
     {
      "code": "319400",
@@ -862,8 +811,8 @@
      "stop": 15670.87,
      "shares": 81,
      "bars_held": 8,
-     "last_close": 18440.0,
-     "unrealized_pct": 9.43
+     "last_close": 18580.0,
+     "unrealized_pct": 10.26
     },
     {
      "code": "125490",
@@ -875,8 +824,8 @@
      "stop": 10456.58,
      "shares": 121,
      "bars_held": 8,
-     "last_close": 12100.0,
-     "unrealized_pct": 7.62
+     "last_close": 12240.0,
+     "unrealized_pct": 8.86
     },
     {
      "code": "000100",
@@ -888,8 +837,8 @@
      "stop": 76768.62,
      "shares": 16,
      "bars_held": 7,
-     "last_close": 77200.0,
-     "unrealized_pct": -6.48
+     "last_close": 77500.0,
+     "unrealized_pct": -6.11
     }
    ]
   }
