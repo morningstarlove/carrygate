@@ -1,6 +1,6 @@
 {
- "date": "2026-12-03",
- "generated_at_utc": "2026-12-03T08:24:50Z",
+ "date": "2026-12-04",
+ "generated_at_utc": "2026-12-04T07:14:12Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -74,16 +74,16 @@
   }
  },
  "forward": {
-  "days": 42,
+  "days": 43,
   "from": "2026-10-05",
-  "to": "2026-12-03",
-  "codes": 377,
+  "to": "2026-12-04",
+  "codes": 379,
   "bar_errors": 0,
   "stale_codes": 1,
   "by_source": {
+   "yahoo": 288,
    "yahoo+gapfill": 4,
-   "yahoo": 287,
-   "yahoo+naver_api": 86
+   "yahoo+naver_api": 87
   },
   "skipped_days": [
    "2026-10-05"
@@ -97,7 +97,8 @@
     "2026-11-27",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
    "345290": [
     "2026-11-18",
@@ -110,7 +111,8 @@
     "2026-11-27",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
    "493410": [
     "2026-11-16",
@@ -125,7 +127,8 @@
     "2026-11-27",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
    "498150": [
     "2026-11-25",
@@ -133,249 +136,78 @@
     "2026-11-27",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ]
   },
   "gap_unfilled": 1,
   "note": null
  },
  "signals_today": {
-  "base": [
-   {
-    "code": "103590",
-    "name": "Iljin Electric Co., Ltd.",
-    "group": "Electrical Products",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 69100.0,
-    "pattern_low": 49900.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 74628 이상이면 포기)",
-    "stop_plan": "max(49900, 진입가×0.93)"
-   },
-   {
-    "code": "388050",
-    "name": "G2Power Co. Ltd",
-    "group": "Electrical Products",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 8480.0,
-    "pattern_low": 5750.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 9158 이상이면 포기)",
-    "stop_plan": "max(5750, 진입가×0.93)"
-   },
-   {
-    "code": "064350",
-    "name": "Hyundai Rotem Co.",
-    "group": "Trucks/Construction/Farm Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 75500.0,
-    "pattern_low": 56700.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 81540 이상이면 포기)",
-    "stop_plan": "max(56700, 진입가×0.93)"
-   }
-  ],
+  "base": [],
   "no_sector": [
    {
-    "code": "001440",
-    "name": "Taihan Cable & Solution Co., Ltd.",
-    "group": "Metal Fabrication",
-    "pattern": "box",
+    "code": "018260",
+    "name": "SAMSUNG SDS CO., LTD.",
+    "group": "Information Technology Services",
+    "pattern": "flag",
     "patterns": [
-     "box"
+     "flag"
     ],
-    "signal_close": 23750.0,
-    "pattern_low": 16080.0,
+    "signal_close": 238000.0,
+    "pattern_low": 207000.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 25650 이상이면 포기)",
-    "stop_plan": "max(16080, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 257040 이상이면 포기)",
+    "stop_plan": "max(207000, 진입가×0.93)"
    },
    {
-    "code": "100790",
-    "name": "Mirae Asset Venture Investment Co., Ltd.",
-    "group": "Investment Managers",
+    "code": "084670",
+    "name": "DONGYANG EXPRESS Corporation",
+    "group": "Other Transportation",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 21750.0,
-    "pattern_low": 18240.0,
+    "signal_close": 40800.0,
+    "pattern_low": 35100.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 23490 이상이면 포기)",
-    "stop_plan": "max(18240, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 44064 이상이면 포기)",
+    "stop_plan": "max(35100, 진입가×0.93)"
    },
    {
-    "code": "103590",
-    "name": "Iljin Electric Co., Ltd.",
-    "group": "Electrical Products",
+    "code": "053300",
+    "name": "Korea Information Certificate Authority, Inc.",
+    "group": "Internet Retail",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 8390.0,
+    "pattern_low": 5110.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 9061 이상이면 포기)",
+    "stop_plan": "max(5110, 진입가×0.93)"
+   },
+   {
+    "code": "150900",
+    "name": "FASOO AI Co.Ltd.",
+    "group": "Packaged Software",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 69100.0,
-    "pattern_low": 49900.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 74628 이상이면 포기)",
-    "stop_plan": "max(49900, 진입가×0.93)"
-   },
-   {
-    "code": "388050",
-    "name": "G2Power Co. Ltd",
-    "group": "Electrical Products",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 8480.0,
-    "pattern_low": 5750.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 9158 이상이면 포기)",
-    "stop_plan": "max(5750, 진입가×0.93)"
-   },
-   {
-    "code": "064350",
-    "name": "Hyundai Rotem Co.",
-    "group": "Trucks/Construction/Farm Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 75500.0,
-    "pattern_low": 56700.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 81540 이상이면 포기)",
-    "stop_plan": "max(56700, 진입가×0.93)"
+    "signal_close": 10090.0,
+    "pattern_low": 7530.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 10897 이상이면 포기)",
+    "stop_plan": "max(7530, 진입가×0.93)"
    }
   ],
-  "hold_10": [
-   {
-    "code": "103590",
-    "name": "Iljin Electric Co., Ltd.",
-    "group": "Electrical Products",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 69100.0,
-    "pattern_low": 49900.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 74628 이상이면 포기)",
-    "stop_plan": "max(49900, 진입가×0.93)"
-   },
-   {
-    "code": "388050",
-    "name": "G2Power Co. Ltd",
-    "group": "Electrical Products",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 8480.0,
-    "pattern_low": 5750.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 9158 이상이면 포기)",
-    "stop_plan": "max(5750, 진입가×0.93)"
-   },
-   {
-    "code": "064350",
-    "name": "Hyundai Rotem Co.",
-    "group": "Trucks/Construction/Farm Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 75500.0,
-    "pattern_low": 56700.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 81540 이상이면 포기)",
-    "stop_plan": "max(56700, 진입가×0.93)"
-   }
-  ],
-  "risk_2": [
-   {
-    "code": "103590",
-    "name": "Iljin Electric Co., Ltd.",
-    "group": "Electrical Products",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 69100.0,
-    "pattern_low": 49900.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 74628 이상이면 포기)",
-    "stop_plan": "max(49900, 진입가×0.93)"
-   },
-   {
-    "code": "388050",
-    "name": "G2Power Co. Ltd",
-    "group": "Electrical Products",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 8480.0,
-    "pattern_low": 5750.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 9158 이상이면 포기)",
-    "stop_plan": "max(5750, 진입가×0.93)"
-   },
-   {
-    "code": "064350",
-    "name": "Hyundai Rotem Co.",
-    "group": "Trucks/Construction/Farm Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 75500.0,
-    "pattern_low": 56700.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 81540 이상이면 포기)",
-    "stop_plan": "max(56700, 진입가×0.93)"
-   }
-  ],
-  "no_flag": [
-   {
-    "code": "388050",
-    "name": "G2Power Co. Ltd",
-    "group": "Electrical Products",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 8480.0,
-    "pattern_low": 5750.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 9158 이상이면 포기)",
-    "stop_plan": "max(5750, 진입가×0.93)"
-   },
-   {
-    "code": "064350",
-    "name": "Hyundai Rotem Co.",
-    "group": "Trucks/Construction/Farm Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 75500.0,
-    "pattern_low": 56700.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 81540 이상이면 포기)",
-    "stop_plan": "max(56700, 진입가×0.93)"
-   }
-  ]
+  "hold_10": [],
+  "risk_2": [],
+  "no_flag": []
  },
- "signal_date": "2026-12-03",
+ "signal_date": "2026-12-04",
  "signals_frozen": false,
  "frozen_dates": [
   "2026-10-06",
@@ -417,20 +249,20 @@
   "base": {
    "label": "동조 업종 + 패턴 돌파 (기본)",
    "signals": 59,
-   "trades": 17,
+   "trades": 18,
    "wins": 2,
-   "win_rate": 11.76,
+   "win_rate": 11.11,
    "avg_win_pct": 23.1,
-   "avg_loss_pct": -7.34,
-   "payoff": 3.09,
-   "profit_factor": 0.41,
-   "total_return_pct": -0.32,
-   "equity_final": 9968054,
+   "avg_loss_pct": -7.35,
+   "payoff": 3.08,
+   "profit_factor": 0.38,
+   "total_return_pct": -2.54,
+   "equity_final": 9745786,
    "max_drawdown_pct": 10.79,
-   "avg_hold_days": 6.71,
+   "avg_hold_days": 6.5,
    "skipped": {
     "gap": 1,
-    "limit": 32,
+    "limit": 35,
     "cooldown": 5,
     "size": 1,
     "no_bar": 0,
@@ -448,9 +280,9 @@
      "pnl_krw": -177810
     },
     "box": {
-     "n": 6,
+     "n": 7,
      "wins": 1,
-     "pnl_krw": -7369
+     "pnl_krw": -107876
     },
     "triangle": {
      "n": 2,
@@ -463,13 +295,18 @@
      "n": 17,
      "wins": 2,
      "pnl_krw": -822661
+    },
+    "week": {
+     "n": 1,
+     "wins": 0,
+     "pnl_krw": -100507
     }
    },
    "by_exit": {
     "stop": {
-     "n": 15,
+     "n": 16,
      "wins": 0,
-     "pnl_krw": -1399483
+     "pnl_krw": -1499990
     },
     "hold20": {
      "n": 2,
@@ -479,13 +316,13 @@
    },
    "by_year": {
     "2026": {
-     "n": 17,
+     "n": 18,
      "wins": 2,
-     "pnl_krw": -822661
+     "pnl_krw": -923168
     }
    },
    "yearly_return_pct": {
-    "2026": -0.32
+    "2026": -2.54
    },
    "open_positions": [
     {
@@ -497,9 +334,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 10,
-     "last_close": 141600.0,
-     "unrealized_pct": -0.37
+     "bars_held": 11,
+     "last_close": 140600.0,
+     "unrealized_pct": -1.07
     },
     {
      "code": "319400",
@@ -510,9 +347,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 78,
-     "bars_held": 7,
-     "last_close": 19760.0,
-     "unrealized_pct": 17.27
+     "bars_held": 8,
+     "last_close": 18440.0,
+     "unrealized_pct": 9.43
     },
     {
      "code": "125490",
@@ -523,9 +360,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 116,
-     "bars_held": 7,
-     "last_close": 13890.0,
-     "unrealized_pct": 23.54
+     "bars_held": 8,
+     "last_close": 12100.0,
+     "unrealized_pct": 7.62
     },
     {
      "code": "263860",
@@ -536,28 +373,15 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 32,
-     "bars_held": 6,
-     "last_close": 49600.0,
-     "unrealized_pct": 22.71
-    },
-    {
-     "code": "016360",
-     "name": null,
-     "group": "Investment Banks/Brokers",
-     "pattern": "box",
-     "entry_date": "2026-12-02",
-     "entry": 84352.3,
-     "stop": 78447.64,
-     "shares": 16,
-     "bars_held": 2,
-     "last_close": 82400.0,
-     "unrealized_pct": -2.31
+     "bars_held": 7,
+     "last_close": 54800.0,
+     "unrealized_pct": 35.57
     }
    ]
   },
   "no_sector": {
    "label": "패턴 돌파만 (업종 동조 없음, 대조군)",
-   "signals": 147,
+   "signals": 151,
    "trades": 32,
    "wins": 2,
    "win_rate": 6.25,
@@ -565,14 +389,14 @@
    "avg_loss_pct": -7.25,
    "payoff": 2.84,
    "profit_factor": 0.19,
-   "total_return_pct": -12.04,
-   "equity_final": 8795599,
+   "total_return_pct": -14.16,
+   "equity_final": 8583679,
    "max_drawdown_pct": 20.82,
    "avg_hold_days": 4.53,
    "skipped": {
     "gap": 1,
-    "limit": 103,
-    "cooldown": 29,
+    "limit": 108,
+    "cooldown": 30,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
@@ -636,7 +460,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -12.04
+    "2026": -14.16
    },
    "open_positions": [
     {
@@ -648,9 +472,9 @@
      "entry": 44332.6,
      "stop": 41229.32,
      "shares": 26,
-     "bars_held": 15,
-     "last_close": 49400.0,
-     "unrealized_pct": 11.43
+     "bars_held": 16,
+     "last_close": 47700.0,
+     "unrealized_pct": 7.6
     },
     {
      "code": "437730",
@@ -661,9 +485,9 @@
      "entry": 52858.1,
      "stop": 49158.03,
      "shares": 22,
-     "bars_held": 11,
-     "last_close": 69500.0,
-     "unrealized_pct": 31.48
+     "bars_held": 12,
+     "last_close": 61300.0,
+     "unrealized_pct": 15.97
     },
     {
      "code": "319400",
@@ -674,9 +498,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 68,
-     "bars_held": 7,
-     "last_close": 19760.0,
-     "unrealized_pct": 17.27
+     "bars_held": 8,
+     "last_close": 18440.0,
+     "unrealized_pct": 9.43
     },
     {
      "code": "263860",
@@ -687,9 +511,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 28,
-     "bars_held": 6,
-     "last_close": 49600.0,
-     "unrealized_pct": 22.71
+     "bars_held": 7,
+     "last_close": 54800.0,
+     "unrealized_pct": 35.57
     },
     {
      "code": "069540",
@@ -700,29 +524,29 @@
      "entry": 3756.23,
      "stop": 3493.3,
      "shares": 332,
-     "bars_held": 2,
-     "last_close": 3875.0,
-     "unrealized_pct": 3.16
+     "bars_held": 3,
+     "last_close": 3745.0,
+     "unrealized_pct": -0.3
     }
    ]
   },
   "hold_10": {
    "label": "동조 + 패턴, 보유 10일",
    "signals": 59,
-   "trades": 18,
+   "trades": 20,
    "wins": 2,
-   "win_rate": 11.11,
+   "win_rate": 10.0,
    "avg_win_pct": 12.59,
-   "avg_loss_pct": -6.73,
-   "payoff": 1.83,
-   "profit_factor": 0.23,
-   "total_return_pct": -2.5,
-   "equity_final": 9749698,
+   "avg_loss_pct": -6.44,
+   "payoff": 1.91,
+   "profit_factor": 0.21,
+   "total_return_pct": -5.11,
+   "equity_final": 9489442,
    "max_drawdown_pct": 12.95,
-   "avg_hold_days": 5.06,
+   "avg_hold_days": 5.1,
    "skipped": {
     "gap": 0,
-    "limit": 32,
+    "limit": 34,
     "cooldown": 8,
     "size": 1,
     "no_bar": 0,
@@ -730,9 +554,9 @@
    },
    "by_pattern": {
     "flag": {
-     "n": 7,
+     "n": 8,
      "wins": 0,
-     "pnl_krw": -671668
+     "pnl_krw": -771720
     },
     "cup_handle": {
      "n": 2,
@@ -745,54 +569,41 @@
      "pnl_krw": -306461
     },
     "triangle": {
-     "n": 2,
+     "n": 3,
      "wins": 1,
-     "pnl_krw": 24915
+     "pnl_krw": 14973
     }
    },
    "by_sync": {
     "day": {
-     "n": 18,
+     "n": 20,
      "wins": 2,
-     "pnl_krw": -1071587
+     "pnl_krw": -1181581
     }
    },
    "by_exit": {
     "stop": {
-     "n": 14,
+     "n": 15,
      "wins": 0,
-     "pnl_krw": -1327537
+     "pnl_krw": -1427589
     },
     "hold10": {
-     "n": 4,
+     "n": 5,
      "wins": 2,
-     "pnl_krw": 255950
+     "pnl_krw": 246008
     }
    },
    "by_year": {
     "2026": {
-     "n": 18,
+     "n": 20,
      "wins": 2,
-     "pnl_krw": -1071587
+     "pnl_krw": -1181581
     }
    },
    "yearly_return_pct": {
-    "2026": -2.5
+    "2026": -5.11
    },
    "open_positions": [
-    {
-     "code": "090430",
-     "name": "Amorepacific Corp.",
-     "group": "Household/Personal Care",
-     "pattern": "triangle",
-     "entry_date": "2026-11-20",
-     "entry": 142125.1,
-     "stop": 132176.34,
-     "shares": 9,
-     "bars_held": 10,
-     "last_close": 141600.0,
-     "unrealized_pct": -0.37
-    },
     {
      "code": "319400",
      "name": null,
@@ -802,9 +613,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 76,
-     "bars_held": 7,
-     "last_close": 19760.0,
-     "unrealized_pct": 17.27
+     "bars_held": 8,
+     "last_close": 18440.0,
+     "unrealized_pct": 9.43
     },
     {
      "code": "125490",
@@ -815,9 +626,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 114,
-     "bars_held": 7,
-     "last_close": 13890.0,
-     "unrealized_pct": 23.54
+     "bars_held": 8,
+     "last_close": 12100.0,
+     "unrealized_pct": 7.62
     },
     {
      "code": "263860",
@@ -828,9 +639,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 31,
-     "bars_held": 6,
-     "last_close": 49600.0,
-     "unrealized_pct": 22.71
+     "bars_held": 7,
+     "last_close": 54800.0,
+     "unrealized_pct": 35.57
     },
     {
      "code": "192820",
@@ -841,31 +652,31 @@
      "entry": 327981.0,
      "stop": 305022.33,
      "shares": 3,
-     "bars_held": 6,
-     "last_close": 334500.0,
-     "unrealized_pct": 1.99
+     "bars_held": 7,
+     "last_close": 330500.0,
+     "unrealized_pct": 0.77
     }
    ]
   },
   "risk_2": {
    "label": "동조 + 패턴, 위험 2% (명목 상한 30%)",
    "signals": 62,
-   "trades": 13,
+   "trades": 14,
    "wins": 2,
-   "win_rate": 15.38,
+   "win_rate": 14.29,
    "avg_win_pct": 23.1,
-   "avg_loss_pct": -7.26,
-   "payoff": 3.14,
-   "profit_factor": 0.57,
-   "total_return_pct": -3.17,
-   "equity_final": 9682959,
+   "avg_loss_pct": -7.28,
+   "payoff": 3.1,
+   "profit_factor": 0.52,
+   "total_return_pct": -1.35,
+   "equity_final": 9864823,
    "max_drawdown_pct": 16.49,
-   "avg_hold_days": 5.62,
+   "avg_hold_days": 5.43,
    "skipped": {
     "gap": 1,
     "limit": 0,
     "cooldown": 1,
-    "size": 42,
+    "size": 45,
     "no_bar": 0,
     "pattern": 0
    },
@@ -881,9 +692,9 @@
      "pnl_krw": -152873
     },
     "box": {
-     "n": 6,
+     "n": 7,
      "wins": 1,
-     "pnl_krw": -51356
+     "pnl_krw": -252371
     },
     "triangle": {
      "n": 1,
@@ -898,16 +709,16 @@
      "pnl_krw": -738725
     },
     "week": {
-     "n": 1,
+     "n": 2,
      "wins": 0,
-     "pnl_krw": -101850
+     "pnl_krw": -302865
     }
    },
    "by_exit": {
     "stop": {
-     "n": 11,
+     "n": 12,
      "wins": 0,
-     "pnl_krw": -1956246
+     "pnl_krw": -2157261
     },
     "hold20": {
      "n": 2,
@@ -917,13 +728,13 @@
    },
    "by_year": {
     "2026": {
-     "n": 13,
+     "n": 14,
      "wins": 2,
-     "pnl_krw": -840575
+     "pnl_krw": -1041590
     }
    },
    "yearly_return_pct": {
-    "2026": -3.17
+    "2026": -1.35
    },
    "open_positions": [
     {
@@ -935,9 +746,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 18,
-     "bars_held": 10,
-     "last_close": 141600.0,
-     "unrealized_pct": -0.37
+     "bars_held": 11,
+     "last_close": 140600.0,
+     "unrealized_pct": -1.07
     },
     {
      "code": "263860",
@@ -948,42 +759,29 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 65,
-     "bars_held": 6,
-     "last_close": 49600.0,
-     "unrealized_pct": 22.71
-    },
-    {
-     "code": "016360",
-     "name": null,
-     "group": "Investment Banks/Brokers",
-     "pattern": "box",
-     "entry_date": "2026-12-02",
-     "entry": 84352.3,
-     "stop": 78447.64,
-     "shares": 32,
-     "bars_held": 2,
-     "last_close": 82400.0,
-     "unrealized_pct": -2.31
+     "bars_held": 7,
+     "last_close": 54800.0,
+     "unrealized_pct": 35.57
     }
    ]
   },
   "no_flag": {
    "label": "동조 + 패턴, 깃발형 제외",
    "signals": 35,
-   "trades": 12,
+   "trades": 13,
    "wins": 2,
-   "win_rate": 16.67,
+   "win_rate": 15.38,
    "avg_win_pct": 23.1,
-   "avg_loss_pct": -7.29,
-   "payoff": 3.25,
-   "profit_factor": 0.65,
-   "total_return_pct": 1.29,
-   "equity_final": 10129002,
+   "avg_loss_pct": -7.3,
+   "payoff": 3.21,
+   "profit_factor": 0.58,
+   "total_return_pct": -3.06,
+   "equity_final": 9694307,
    "max_drawdown_pct": 9.14,
-   "avg_hold_days": 8.67,
+   "avg_hold_days": 8.23,
    "skipped": {
     "gap": 1,
-    "limit": 15,
+    "limit": 17,
     "cooldown": 3,
     "size": 0,
     "no_bar": 0,
@@ -996,9 +794,9 @@
      "pnl_krw": -206110
     },
     "box": {
-     "n": 7,
+     "n": 8,
      "wins": 1,
-     "pnl_krw": -105256
+     "pnl_krw": -212045
     },
     "triangle": {
      "n": 3,
@@ -1011,13 +809,18 @@
      "n": 12,
      "wins": 2,
      "pnl_krw": -331207
+    },
+    "week": {
+     "n": 1,
+     "wins": 0,
+     "pnl_krw": -106789
     }
    },
    "by_exit": {
     "stop": {
-     "n": 10,
+     "n": 11,
      "wins": 0,
-     "pnl_krw": -945708
+     "pnl_krw": -1052497
     },
     "hold20": {
      "n": 2,
@@ -1027,13 +830,13 @@
    },
    "by_year": {
     "2026": {
-     "n": 12,
+     "n": 13,
      "wins": 2,
-     "pnl_krw": -331207
+     "pnl_krw": -437996
     }
    },
    "yearly_return_pct": {
-    "2026": 1.29
+    "2026": -3.06
    },
    "open_positions": [
     {
@@ -1045,9 +848,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 10,
-     "last_close": 141600.0,
-     "unrealized_pct": -0.37
+     "bars_held": 11,
+     "last_close": 140600.0,
+     "unrealized_pct": -1.07
     },
     {
      "code": "319400",
@@ -1058,9 +861,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 81,
-     "bars_held": 7,
-     "last_close": 19760.0,
-     "unrealized_pct": 17.27
+     "bars_held": 8,
+     "last_close": 18440.0,
+     "unrealized_pct": 9.43
     },
     {
      "code": "125490",
@@ -1071,9 +874,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 121,
-     "bars_held": 7,
-     "last_close": 13890.0,
-     "unrealized_pct": 23.54
+     "bars_held": 8,
+     "last_close": 12100.0,
+     "unrealized_pct": 7.62
     },
     {
      "code": "000100",
@@ -1084,22 +887,9 @@
      "entry": 82546.9,
      "stop": 76768.62,
      "shares": 16,
-     "bars_held": 6,
-     "last_close": 79000.0,
-     "unrealized_pct": -4.3
-    },
-    {
-     "code": "016360",
-     "name": null,
-     "group": "Investment Banks/Brokers",
-     "pattern": "box",
-     "entry_date": "2026-12-02",
-     "entry": 84352.3,
-     "stop": 78447.64,
-     "shares": 17,
-     "bars_held": 2,
-     "last_close": 82400.0,
-     "unrealized_pct": -2.31
+     "bars_held": 7,
+     "last_close": 77200.0,
+     "unrealized_pct": -6.48
     }
    ]
   }
@@ -1485,6 +1275,28 @@
     "pnl_krw": 453907,
     "pnl_pct": 35.67,
     "hold_days": 20,
+    "gap": false
+   },
+   {
+    "code": "016360",
+    "name": null,
+    "group": "Investment Banks/Brokers",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "week",
+    "signal_date": "2026-12-01",
+    "entry_date": "2026-12-02",
+    "entry": 84352.3,
+    "stop": 78447.64,
+    "exit_date": "2026-12-04",
+    "exit": 78212.3,
+    "why": "stop",
+    "shares": 16,
+    "pnl_krw": -100507,
+    "pnl_pct": -7.45,
+    "hold_days": 3,
     "gap": false
    }
   ],
@@ -2606,6 +2418,51 @@
     "pnl_pct": -7.45,
     "hold_days": 1,
     "gap": false
+   },
+   {
+    "code": "090430",
+    "name": "Amorepacific Corp.",
+    "group": "Household/Personal Care",
+    "pattern": "triangle",
+    "patterns": [
+     "box",
+     "triangle"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-19",
+    "entry_date": "2026-11-20",
+    "entry": 142125.1,
+    "stop": 132176.34,
+    "exit_date": "2026-12-04",
+    "exit": 141274.9,
+    "why": "hold10",
+    "shares": 9,
+    "pnl_krw": -9942,
+    "pnl_pct": -0.78,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
+    "code": "103590",
+    "name": "Iljin Electric Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-12-03",
+    "entry_date": "2026-12-04",
+    "entry": 70711.5,
+    "stop": 65761.69,
+    "exit_date": "2026-12-04",
+    "exit": 65564.41,
+    "why": "stop",
+    "shares": 19,
+    "pnl_krw": -100052,
+    "pnl_pct": -7.45,
+    "hold_days": 1,
+    "gap": false
    }
   ],
   "risk_2": [
@@ -2898,6 +2755,28 @@
     "pnl_pct": 35.67,
     "hold_days": 20,
     "gap": false
+   },
+   {
+    "code": "016360",
+    "name": null,
+    "group": "Investment Banks/Brokers",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "week",
+    "signal_date": "2026-12-01",
+    "entry_date": "2026-12-02",
+    "entry": 84352.3,
+    "stop": 78447.64,
+    "exit_date": "2026-12-04",
+    "exit": 78212.3,
+    "why": "stop",
+    "shares": 32,
+    "pnl_krw": -201015,
+    "pnl_pct": -7.45,
+    "hold_days": 3,
+    "gap": false
    }
   ],
   "no_flag": [
@@ -3169,6 +3048,28 @@
     "pnl_krw": 471100,
     "pnl_pct": 35.67,
     "hold_days": 20,
+    "gap": false
+   },
+   {
+    "code": "016360",
+    "name": null,
+    "group": "Investment Banks/Brokers",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "week",
+    "signal_date": "2026-12-01",
+    "entry_date": "2026-12-02",
+    "entry": 84352.3,
+    "stop": 78447.64,
+    "exit_date": "2026-12-04",
+    "exit": 78212.3,
+    "why": "stop",
+    "shares": 17,
+    "pnl_krw": -106789,
+    "pnl_pct": -7.45,
+    "hold_days": 3,
     "gap": false
    }
   ]
