@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "generated_at_kst": "2026-12-04 10:25",
+ "date": "2026-12-05",
+ "generated_at_kst": "2026-12-05 17:11",
  "source": "bitstamp",
  "rules": {
   "source": "bitstamp btcusd 1d close (fallback okx BTC-USDT 1Dutc)",
@@ -33,44 +33,45 @@
   "exit": "none; cycle ends on close > ath_close",
   "rule_fixed": "2026-11-13"
  },
- "bar_date": "2026-12-03",
- "close": 52758.53,
- "dd_pct": -57.7,
- "days_since_ath": 423,
- "sma200": 71183.48,
+ "bar_date": "2026-12-04",
+ "close": 45413.76,
+ "dd_pct": -63.59,
+ "days_since_ath": 424,
+ "sma200": 71025.81,
  "above_sma200": false,
- "forward_days": 21,
+ "forward_days": 22,
  "ladder": {
-  "n": 1,
-  "invested": 0.25,
-  "avg_cost": 62006.92,
-  "mtm_pct": -15.04,
+  "n": 2,
+  "invested": 0.5,
+  "avg_cost": 52474.14,
+  "mtm_pct": -13.58,
   "fills": [
    {
     "name": "L50",
     "date": "2026-11-19",
     "price": 61914.05,
     "dd_pct": -50.36
+   },
+   {
+    "name": "L60",
+    "date": "2026-12-04",
+    "price": 45413.76,
+    "dd_pct": -63.59
    }
   ],
-  "budget_used_pct": 25.0
+  "budget_used_pct": 50.0
  },
  "dca": {
-  "n": 3,
-  "invested": 3.0,
-  "avg_cost": 62125.03,
-  "mtm_pct": -15.2,
+  "n": 4,
+  "invested": 4.0,
+  "avg_cost": 56918.03,
+  "mtm_pct": -20.33,
   "last_buy": {
-   "date": "2026-11-27",
-   "price": 59872.5
+   "date": "2026-12-04",
+   "price": 45413.76
   }
  },
  "pending": [
-  {
-   "name": "L60",
-   "price_at_or_below": 49891.2,
-   "dd_pct": -60.0
-  },
   {
    "name": "L70",
    "price_at_or_below": 37418.4,
@@ -79,14 +80,14 @@
   {
    "name": "T200",
    "rule": "종가가 200일 평균을 위로 건너는 날(낙폭 ≤ −30%)",
-   "sma200": 71183.48
+   "sma200": 71025.81
   }
  ],
  "cycle_end": null,
  "analog": {
   "2013": {
    "ath_date": "2013-11-29",
-   "dd_same_day_pct": -75.72,
+   "dd_same_day_pct": -76.68,
    "min_so_far_pct": -84.86,
    "min_day": 411,
    "cycle_min_pct": -84.86,
@@ -94,7 +95,7 @@
   },
   "2017": {
    "ath_date": "2017-12-16",
-   "dd_same_day_pct": -81.31,
+   "dd_same_day_pct": -81.37,
    "min_so_far_pct": -83.43,
    "min_day": 364,
    "cycle_min_pct": -83.43,
@@ -102,12 +103,12 @@
   },
   "2021": {
    "ath_date": "2021-11-08",
-   "dd_same_day_pct": -75.09,
+   "dd_same_day_pct": -74.91,
    "min_so_far_pct": -76.66,
    "min_day": 378,
    "cycle_min_pct": -76.66,
    "cycle_min_day": 378
   }
  },
- "summary": "2026-12-03 종가 52,759, 고점 대비 -57.7% (423일째). 분할매수 1/4 묶음 평균 62,007 평가 -15.04% | DCA 3회 평균 62,125 평가 -15.2%"
+ "summary": "2026-12-04 종가 45,414, 고점 대비 -63.59% (424일째). 분할매수 2/4 묶음 평균 52,474 평가 -13.58% | DCA 4회 평균 56,918 평가 -20.33%"
 }
