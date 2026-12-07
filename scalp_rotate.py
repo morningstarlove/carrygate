@@ -57,6 +57,18 @@ OFFSHORE = ("okx", "hyperliquid")
 AUX4_FIXED = "2026-11-24"
 AUX4_FORWARD_FROM = "2026-11-24"
 
+# 재판정(제안함 P45, 2026-12-07 추가, 사용자 결정 "추가해"): P35·P39 의 14일 합격(11/26·12/2) 뒤 평가일 12/3~12/6
+# 나흘 연속 손실로 순방향 합이 마이너스가 됐다(P35 +474.6% → −508.3%). 합격이 짧은 기간의 우연이었는지 같은 세 조건을
+# 28일 창으로 다시 본다. 창의 끝은 결과를 보기 전(평가일 12/6 까지만 본 상태)에 고정. 새 숫자 문턱 없음.
+#   쓴 날 합 > 0 · 쓴 날 플러스 ≥ 60% · 쉰 날 되돌림 합 < 쓴 날 합 → 셋 다면 PASS(유지), 하나라도 아니면 FAIL(탈락, P43 접음)
+# 창의 끝 평가일 기록이 들어오기 전에는 WAIT.
+P45_FIXED = "2026-12-07"
+P45_WINDOWS = {
+    "P35": {"fam": "rev", "from": "2026-11-12", "to": "2026-12-09", "label": "P35(18시장)"},
+    "P39": {"fam": "rev_off", "from": "2026-11-18", "to": "2026-12-15", "label": "P39(OKX·하이퍼리퀴드 12시장)"},
+}
+P45_MIN_PLUS_RATIO = 0.6   # P35·P39 원래 조건 그대로(새 숫자 아님)
+
 
 def load_history(path="scalp_history.jsonl"):
     rows = []
@@ -173,6 +185,29 @@ def summarize(seq):
             "picked_rev": sum(1 for d in seq if d["pick"] == "rev")}
 
 
+def rejudge_p45(rows):
+    """P45: P35·P39 를 고정한 28일 창(평가일 from~to)으로 같은 세 조건 재판정."""
+    out = {}
+    for key, w in P45_WINDOWS.items():
+        seq, _ = rev_after_loss(rows, w["fam"])
+        win = [d for d in seq if w["from"] <= d["eval_day"] <= w["to"]]
+        sm = summarize_after_loss(win)
+        last = seq[-1]["eval_day"] if seq else None
+        if not last or last < w["to"]:
+            verdict, reasons = "WAIT", []
+        else:
+            act = sm.get("active_days", 0)
+            c1 = sm.get("net_pct", 0) > 0
+            c2 = act > 0 and sm.get("plus_days", 0) >= P45_MIN_PLUS_RATIO * act
+            c3 = sm.get("skipped_rev_pct", 0) < sm.get("net_pct", 0)
+            reasons = [n for n, ok in (("쓴 날 합 > 0", c1), ("쓴 날 플러스 ≥ 60%", c2), ("쉰 날 < 쓴 날", c3)) if not ok]
+            verdict = "PASS" if not reasons else "FAIL"
+        out[key] = {"label": w["label"], "from": w["from"], "to": w["to"], "verdict": verdict,
+                    "failed": reasons, "window": sm, "last_eval_day": last}
+    return {"fixed": P45_FIXED, "windows": out,
+            "method": "P45: P35·P39 의 세 조건을 28일 창으로 다시 본다. PASS 유지, FAIL 탈락(P43 접음), 창 끝 기록 전 WAIT"}
+
+
 def build(rows):
     seq, nxt = rotate(rows)
     back = [d for d in seq if d["eval_day"] < FORWARD_FROM]
@@ -205,8 +240,8 @@ def build(rows):
         late[key] = {"label": label, "forward": sm, "forward_days": sq[-30:]}
     aux4 = {"fixed": AUX4_FIXED, "forward_from": AUX4_FORWARD_FROM, "late_start_sec": 7200,
             "method": "P41 보조: P35·P39 를 하루 UTC 2시간 늦게 시작(그 전 진입 매매 제외). 전날 판단은 그대로. full_day_net_pct = 같은 날 하루 전체로 셌다면", "late": late}
-    return {"schema": "carrygate-scalp-rotate/5", "aux_late": aux4, "rule_fixed": RULE_FIXED, "forward_from": FORWARD_FROM, "aux60": aux, "aux_after_loss": aux2,
-            "aux_after_loss_offshore": aux3,
+    return {"schema": "carrygate-scalp-rotate/6", "aux_late": aux4, "rule_fixed": RULE_FIXED, "forward_from": FORWARD_FROM, "aux60": aux, "aux_after_loss": aux2,
+            "aux_after_loss_offshore": aux3, "rejudge_p45": rejudge_p45(rows),
             "method": "전날 18시장 합계가 큰 묶음(되돌림=30·60분 VWAP 지정가+평균회귀 지정가, 돌파=30·60분 20봉 돌파; 같으면 되돌림)의 오늘 합계",
             "date": rows[-1].get("date") if rows else None,
             "next_pick": nxt,
@@ -257,6 +292,14 @@ def print_summary(out):
             print("--- P41 늦게 시작(UTC 2시간 뒤) %s: %s일 중 %s일 씀  합 %+.1f%%  플러스 %s/%s  | 같은 날 하루 전체였다면 %+.1f%%  [순방향 평가일 %s~]"
                   % (a4["late"][k]["label"], x.get("days", 0), x.get("active_days", 0), x.get("net_pct", 0),
                      x.get("plus_days", 0), x.get("active_days", 0), x.get("full_day_net_pct", 0), a4["forward_from"]))
+    a5 = out.get("rejudge_p45")
+    if a5:
+        for k, w in a5["windows"].items():
+            x = w["window"]
+            print("--- P45 재판정 %s 평가일 %s~%s: %s  | %s일 중 %s일 씀  합 %+.1f%%  플러스 %s/%s  쉰 날 %+.1f%%%s"
+                  % (w["label"], w["from"], w["to"], w["verdict"], x.get("days", 0), x.get("active_days", 0),
+                     x.get("net_pct", 0), x.get("plus_days", 0), x.get("active_days", 0), x.get("skipped_rev_pct", 0),
+                     ("  미달: " + ", ".join(w["failed"])) if w["failed"] else ""))
 
 
 def main(argv=None):
