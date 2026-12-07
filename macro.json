@@ -1,7 +1,7 @@
 {
  "schema": "carrygate-macro/1",
- "date": "2026-12-06",
- "generated_at_kst": "2026-12-06 16:44:24",
+ "date": "2026-12-07",
+ "generated_at_kst": "2026-12-07 17:15:59",
  "method": {
   "window": "발표 분의 시가를 기준가로, 직전 30분과 직후 (5, 15, 30, 60)분 수익률(bp), 60분 내 최대 상승·하락",
   "baseline": "전날 같은 시각의 30분 변동폭 = 평소 기준",
@@ -2391,9 +2391,11 @@
    "maxup60_bp": 139.16,
    "maxdown60_bp": -91.68,
    "base_abs_post30_bp": 121.26,
-   "actual": null,
+   "actual": -6,
    "forecast": 93,
-   "previous": 165
+   "previous": 165,
+   "surprise": -99,
+   "surprise_dir": 1
   },
   {
    "type": "nfp",
@@ -2411,9 +2413,11 @@
    "maxup60_bp": 120.35,
    "maxdown60_bp": -20.9,
    "base_abs_post30_bp": 122.92,
-   "actual": null,
+   "actual": -6,
    "forecast": 93,
-   "previous": 165
+   "previous": 165,
+   "surprise": -99,
+   "surprise_dir": 1
   }
  ],
  "new_today": 0,
@@ -2478,16 +2482,16 @@
   },
   "nfp": {
    "n": 28,
-   "n_surprise": 24,
+   "n_surprise": 26,
    "abs_post30_bp": 66.057,
    "base_abs_post30_bp": 36.467,
    "ratio_vs_base": 1.811,
    "abs_post5_bp": 53.946,
    "maxup60_bp": 76.866,
    "maxdown60_bp": -113.396,
-   "signed_post30_bp": 29.252,
-   "signed_post60_bp": 21.546,
-   "hit_rate_pct": 66.7
+   "signed_post30_bp": 26.227,
+   "signed_post60_bp": 20.46,
+   "hit_rate_pct": 65.4
   },
   "pce": {
    "n": 26,
@@ -2551,16 +2555,16 @@
   },
   "nfp": {
    "n": 6,
-   "n_surprise": 4,
+   "n_surprise": 6,
    "abs_post30_bp": 21.447,
    "base_abs_post30_bp": 54.547,
    "ratio_vs_base": 0.393,
    "abs_post5_bp": 43.605,
    "maxup60_bp": 67.957,
    "maxdown60_bp": -55.625,
-   "signed_post30_bp": 23.652,
-   "signed_post60_bp": 25.312,
-   "hit_rate_pct": 100.0
+   "signed_post30_bp": 12.413,
+   "signed_post60_bp": 19.352,
+   "hit_rate_pct": 83.3
   },
   "pce": {
    "n": 4,
@@ -2583,5 +2587,5 @@
   }
  },
  "forward_events": 18,
- "forward_pending_surprise": 4
+ "forward_pending_surprise": 2
 }
