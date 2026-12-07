@@ -1,6 +1,6 @@
 {
- "date": "2026-12-05",
- "generated_at_utc": "2026-12-04T15:31:28Z",
+ "date": "2026-12-07",
+ "generated_at_utc": "2026-12-07T07:13:52Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -74,16 +74,16 @@
   }
  },
  "forward": {
-  "days": 43,
+  "days": 44,
   "from": "2026-10-05",
-  "to": "2026-12-04",
-  "codes": 379,
+  "to": "2026-12-07",
+  "codes": 387,
   "bar_errors": 0,
-  "stale_codes": 1,
+  "stale_codes": 0,
   "by_source": {
-   "yahoo+naver_api": 375,
-   "yahoo+naver_api+gapfill": 2,
-   "yahoo": 2
+   "yahoo": 297,
+   "yahoo+gapfill": 2,
+   "yahoo+naver_api": 88
   },
   "skipped_days": [
    "2026-10-05"
@@ -93,70 +93,209 @@
    "345290": [
     "2026-11-18",
     "2026-11-19",
-    "2026-11-20"
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
    ],
    "493410": [
     "2026-11-16",
     "2026-11-17",
     "2026-11-18",
     "2026-11-19",
-    "2026-11-20"
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
    ]
   },
-  "gap_unfilled": 1,
+  "gap_unfilled": 0,
   "note": null
  },
  "signals_today": {
-  "base": [],
-  "no_sector": [
+  "base": [
    {
-    "code": "018260",
-    "name": "SAMSUNG SDS CO., LTD.",
-    "group": "Information Technology Services",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 239500.0,
-    "pattern_low": 207000.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 258660 이상이면 포기)",
-    "stop_plan": "max(207000, 진입가×0.93)"
-   },
-   {
-    "code": "084670",
-    "name": "DONGYANG EXPRESS Corporation",
-    "group": "Other Transportation",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 40400.0,
-    "pattern_low": 35100.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 43632 이상이면 포기)",
-    "stop_plan": "max(35100, 진입가×0.93)"
-   },
-   {
-    "code": "150900",
-    "name": "FASOO AI Co.Ltd.",
+    "code": "041020",
+    "name": "Polaris Office Corp.",
     "group": "Packaged Software",
-    "pattern": "flag",
+    "pattern": "box",
     "patterns": [
-     "flag"
+     "box"
     ],
-    "signal_close": 10250.0,
-    "pattern_low": 7530.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 11070 이상이면 포기)",
-    "stop_plan": "max(7530, 진입가×0.93)"
+    "signal_close": 3245.0,
+    "pattern_low": 2277.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 3505 이상이면 포기)",
+    "stop_plan": "max(2277, 진입가×0.93)"
    }
   ],
-  "hold_10": [],
-  "risk_2": [],
-  "no_flag": []
+  "no_sector": [
+   {
+    "code": "078930",
+    "name": "GS Holdings Corp.",
+    "group": "Food Retail",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 89000.0,
+    "pattern_low": 66000.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 96120 이상이면 포기)",
+    "stop_plan": "max(66000, 진입가×0.93)"
+   },
+   {
+    "code": "267250",
+    "name": "HD HYUNDAI CO.,LTD.",
+    "group": "Trucks/Construction/Farm Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 143400.0,
+    "pattern_low": 106500.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 154872 이상이면 포기)",
+    "stop_plan": "max(106500, 진입가×0.93)"
+   },
+   {
+    "code": "003550",
+    "name": "LG Corp",
+    "group": "Electronics/Appliances",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 103200.0,
+    "pattern_low": 82800.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 111456 이상이면 포기)",
+    "stop_plan": "max(82800, 진입가×0.93)"
+   },
+   {
+    "code": "011200",
+    "name": "HMM CO.,LTD",
+    "group": "Marine Shipping",
+    "pattern": "cup_handle",
+    "patterns": [
+     "box",
+     "cup_handle"
+    ],
+    "signal_close": 24500.0,
+    "pattern_low": 22350.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 26460 이상이면 포기)",
+    "stop_plan": "max(22350, 진입가×0.93)"
+   },
+   {
+    "code": "025770",
+    "name": "Korea Information & Communication Co., Ltd.",
+    "group": "Finance/Rental/Leasing",
+    "pattern": "cup_handle",
+    "patterns": [
+     "box",
+     "cup_handle"
+    ],
+    "signal_close": 9590.0,
+    "pattern_low": 7580.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 10357 이상이면 포기)",
+    "stop_plan": "max(7580, 진입가×0.93)"
+   },
+   {
+    "code": "041020",
+    "name": "Polaris Office Corp.",
+    "group": "Packaged Software",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 3245.0,
+    "pattern_low": 2277.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 3505 이상이면 포기)",
+    "stop_plan": "max(2277, 진입가×0.93)"
+   },
+   {
+    "code": "001040",
+    "name": "CJ Corporation",
+    "group": "Food: Specialty/Candy",
+    "pattern": "flag",
+    "patterns": [
+     "flag",
+     "cup_handle"
+    ],
+    "signal_close": 139900.0,
+    "pattern_low": 126300.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 151092 이상이면 포기)",
+    "stop_plan": "max(126300, 진입가×0.93)"
+   }
+  ],
+  "hold_10": [
+   {
+    "code": "041020",
+    "name": "Polaris Office Corp.",
+    "group": "Packaged Software",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 3245.0,
+    "pattern_low": 2277.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 3505 이상이면 포기)",
+    "stop_plan": "max(2277, 진입가×0.93)"
+   }
+  ],
+  "risk_2": [
+   {
+    "code": "041020",
+    "name": "Polaris Office Corp.",
+    "group": "Packaged Software",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 3245.0,
+    "pattern_low": 2277.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 3505 이상이면 포기)",
+    "stop_plan": "max(2277, 진입가×0.93)"
+   }
+  ],
+  "no_flag": [
+   {
+    "code": "041020",
+    "name": "Polaris Office Corp.",
+    "group": "Packaged Software",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 3245.0,
+    "pattern_low": 2277.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 3505 이상이면 포기)",
+    "stop_plan": "max(2277, 진입가×0.93)"
+   }
+  ]
  },
- "signal_date": "2026-12-04",
+ "signal_date": "2026-12-07",
  "signals_frozen": false,
  "frozen_dates": [
   "2026-10-06",
@@ -197,7 +336,7 @@
  "variants": {
   "base": {
    "label": "동조 업종 + 패턴 돌파 (기본)",
-   "signals": 59,
+   "signals": 60,
    "trades": 18,
    "wins": 2,
    "win_rate": 11.11,
@@ -205,8 +344,8 @@
    "avg_loss_pct": -7.35,
    "payoff": 3.08,
    "profit_factor": 0.38,
-   "total_return_pct": -2.39,
-   "equity_final": 9761246,
+   "total_return_pct": 2.54,
+   "equity_final": 10254146,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 6.5,
    "skipped": {
@@ -271,7 +410,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -2.39
+    "2026": 2.54
    },
    "open_positions": [
     {
@@ -283,9 +422,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 11,
-     "last_close": 139300.0,
-     "unrealized_pct": -1.99
+     "bars_held": 12,
+     "last_close": 142300.0,
+     "unrealized_pct": 0.12
     },
     {
      "code": "319400",
@@ -296,9 +435,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 78,
-     "bars_held": 8,
-     "last_close": 18580.0,
-     "unrealized_pct": 10.26
+     "bars_held": 9,
+     "last_close": 18610.0,
+     "unrealized_pct": 10.44
     },
     {
      "code": "125490",
@@ -309,9 +448,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 116,
-     "bars_held": 8,
-     "last_close": 12240.0,
-     "unrealized_pct": 8.86
+     "bars_held": 9,
+     "last_close": 11850.0,
+     "unrealized_pct": 5.39
     },
     {
      "code": "263860",
@@ -322,15 +461,15 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 32,
-     "bars_held": 7,
-     "last_close": 54800.0,
-     "unrealized_pct": 35.57
+     "bars_held": 8,
+     "last_close": 70700.0,
+     "unrealized_pct": 74.91
     }
    ]
   },
   "no_sector": {
    "label": "패턴 돌파만 (업종 동조 없음, 대조군)",
-   "signals": 150,
+   "signals": 157,
    "trades": 32,
    "wins": 2,
    "win_rate": 6.25,
@@ -338,13 +477,13 @@
    "avg_loss_pct": -7.25,
    "payoff": 2.84,
    "profit_factor": 0.19,
-   "total_return_pct": -13.94,
-   "equity_final": 8606439,
+   "total_return_pct": -9.7,
+   "equity_final": 9029699,
    "max_drawdown_pct": 20.82,
    "avg_hold_days": 4.53,
    "skipped": {
     "gap": 1,
-    "limit": 108,
+    "limit": 111,
     "cooldown": 30,
     "size": 1,
     "no_bar": 0,
@@ -409,7 +548,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -13.94
+    "2026": -9.7
    },
    "open_positions": [
     {
@@ -421,9 +560,9 @@
      "entry": 44332.6,
      "stop": 41229.32,
      "shares": 26,
-     "bars_held": 16,
-     "last_close": 47400.0,
-     "unrealized_pct": 6.92
+     "bars_held": 17,
+     "last_close": 48200.0,
+     "unrealized_pct": 8.72
     },
     {
      "code": "437730",
@@ -434,9 +573,9 @@
      "entry": 52858.1,
      "stop": 49158.03,
      "shares": 22,
-     "bars_held": 12,
-     "last_close": 61200.0,
-     "unrealized_pct": 15.78
+     "bars_held": 13,
+     "last_close": 60900.0,
+     "unrealized_pct": 15.21
     },
     {
      "code": "319400",
@@ -447,9 +586,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 68,
-     "bars_held": 8,
-     "last_close": 18580.0,
-     "unrealized_pct": 10.26
+     "bars_held": 9,
+     "last_close": 18610.0,
+     "unrealized_pct": 10.44
     },
     {
      "code": "263860",
@@ -460,28 +599,28 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 28,
-     "bars_held": 7,
-     "last_close": 54800.0,
-     "unrealized_pct": 35.57
+     "bars_held": 8,
+     "last_close": 70700.0,
+     "unrealized_pct": 74.91
     },
     {
      "code": "069540",
-     "name": "LIGHTRON FIBER-OPTIC DEVICES INC.",
+     "name": null,
      "group": "Semiconductors",
      "pattern": "triangle",
      "entry_date": "2026-12-02",
      "entry": 3756.23,
      "stop": 3493.3,
      "shares": 332,
-     "bars_held": 3,
-     "last_close": 3815.0,
-     "unrealized_pct": 1.56
+     "bars_held": 4,
+     "last_close": 3700.0,
+     "unrealized_pct": -1.5
     }
    ]
   },
   "hold_10": {
    "label": "동조 + 패턴, 보유 10일",
-   "signals": 59,
+   "signals": 60,
    "trades": 20,
    "wins": 2,
    "win_rate": 10.0,
@@ -489,8 +628,8 @@
    "avg_loss_pct": -6.44,
    "payoff": 1.91,
    "profit_factor": 0.21,
-   "total_return_pct": -4.94,
-   "equity_final": 9505542,
+   "total_return_pct": -0.33,
+   "equity_final": 9966762,
    "max_drawdown_pct": 12.95,
    "avg_hold_days": 5.1,
    "skipped": {
@@ -550,7 +689,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -4.94
+    "2026": -0.33
    },
    "open_positions": [
     {
@@ -562,9 +701,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 76,
-     "bars_held": 8,
-     "last_close": 18580.0,
-     "unrealized_pct": 10.26
+     "bars_held": 9,
+     "last_close": 18610.0,
+     "unrealized_pct": 10.44
     },
     {
      "code": "125490",
@@ -575,9 +714,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 114,
-     "bars_held": 8,
-     "last_close": 12240.0,
-     "unrealized_pct": 8.86
+     "bars_held": 9,
+     "last_close": 11850.0,
+     "unrealized_pct": 5.39
     },
     {
      "code": "263860",
@@ -588,9 +727,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 31,
-     "bars_held": 7,
-     "last_close": 54800.0,
-     "unrealized_pct": 35.57
+     "bars_held": 8,
+     "last_close": 70700.0,
+     "unrealized_pct": 74.91
     },
     {
      "code": "192820",
@@ -601,15 +740,15 @@
      "entry": 327981.0,
      "stop": 305022.33,
      "shares": 3,
-     "bars_held": 7,
-     "last_close": 327000.0,
-     "unrealized_pct": -0.3
+     "bars_held": 8,
+     "last_close": 330500.0,
+     "unrealized_pct": 0.77
     }
    ]
   },
   "risk_2": {
    "label": "동조 + 패턴, 위험 2% (명목 상한 30%)",
-   "signals": 62,
+   "signals": 63,
    "trades": 14,
    "wins": 2,
    "win_rate": 14.29,
@@ -617,8 +756,8 @@
    "avg_loss_pct": -7.28,
    "payoff": 3.1,
    "profit_factor": 0.52,
-   "total_return_pct": -1.59,
-   "equity_final": 9841423,
+   "total_return_pct": 9.29,
+   "equity_final": 10928923,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 5.43,
    "skipped": {
@@ -683,7 +822,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -1.59
+    "2026": 9.29
    },
    "open_positions": [
     {
@@ -695,9 +834,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 18,
-     "bars_held": 11,
-     "last_close": 139300.0,
-     "unrealized_pct": -1.99
+     "bars_held": 12,
+     "last_close": 142300.0,
+     "unrealized_pct": 0.12
     },
     {
      "code": "263860",
@@ -708,15 +847,15 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 65,
-     "bars_held": 7,
-     "last_close": 54800.0,
-     "unrealized_pct": 35.57
+     "bars_held": 8,
+     "last_close": 70700.0,
+     "unrealized_pct": 74.91
     }
    ]
   },
   "no_flag": {
    "label": "동조 + 패턴, 깃발형 제외",
-   "signals": 35,
+   "signals": 36,
    "trades": 13,
    "wins": 2,
    "win_rate": 15.38,
@@ -724,8 +863,8 @@
    "avg_loss_pct": -7.3,
    "payoff": 3.21,
    "profit_factor": 0.58,
-   "total_return_pct": -2.84,
-   "equity_final": 9715687,
+   "total_return_pct": -3.04,
+   "equity_final": 9696327,
    "max_drawdown_pct": 9.14,
    "avg_hold_days": 8.23,
    "skipped": {
@@ -785,7 +924,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -2.84
+    "2026": -3.04
    },
    "open_positions": [
     {
@@ -797,9 +936,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 11,
-     "last_close": 139300.0,
-     "unrealized_pct": -1.99
+     "bars_held": 12,
+     "last_close": 142300.0,
+     "unrealized_pct": 0.12
     },
     {
      "code": "319400",
@@ -810,9 +949,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 81,
-     "bars_held": 8,
-     "last_close": 18580.0,
-     "unrealized_pct": 10.26
+     "bars_held": 9,
+     "last_close": 18610.0,
+     "unrealized_pct": 10.44
     },
     {
      "code": "125490",
@@ -823,9 +962,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 121,
-     "bars_held": 8,
-     "last_close": 12240.0,
-     "unrealized_pct": 8.86
+     "bars_held": 9,
+     "last_close": 11850.0,
+     "unrealized_pct": 5.39
     },
     {
      "code": "000100",
@@ -836,9 +975,9 @@
      "entry": 82546.9,
      "stop": 76768.62,
      "shares": 16,
-     "bars_held": 7,
-     "last_close": 77500.0,
-     "unrealized_pct": -6.11
+     "bars_held": 8,
+     "last_close": 77400.0,
+     "unrealized_pct": -6.24
     }
    ]
   }
@@ -2393,7 +2532,7 @@
    },
    {
     "code": "103590",
-    "name": "Iljin Electric Co., Ltd.",
+    "name": null,
     "group": "Electrical Products",
     "pattern": "flag",
     "patterns": [
@@ -3024,7 +3163,5 @@
   ]
  },
  "errors": {},
- "stale": [
-  "317240"
- ]
+ "stale": []
 }
