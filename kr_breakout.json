@@ -1,6 +1,6 @@
 {
- "date": "2026-12-08",
- "generated_at_utc": "2026-12-08T07:13:33Z",
+ "date": "2026-12-09",
+ "generated_at_utc": "2026-12-08T19:15:35Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -81,9 +81,9 @@
   "bar_errors": 0,
   "stale_codes": 0,
   "by_source": {
-   "yahoo": 301,
-   "yahoo+naver_api": 90,
-   "yahoo+gapfill": 2
+   "yahoo+naver_api+gapfill": 2,
+   "naver_api": 1,
+   "yahoo+naver_api": 390
   },
   "skipped_days": [
    "2026-10-05"
@@ -95,16 +95,7 @@
     "2026-11-19",
     "2026-11-20",
     "2026-11-23",
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-07"
+    "2026-11-24"
    ],
    "493410": [
     "2026-11-16",
@@ -113,16 +104,7 @@
     "2026-11-19",
     "2026-11-20",
     "2026-11-23",
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-07"
+    "2026-11-24"
    ]
   },
   "gap_unfilled": 0,
@@ -442,7 +424,7 @@
   ]
  },
  "signal_date": "2026-12-08",
- "signals_frozen": false,
+ "signals_frozen": true,
  "frozen_dates": [
   "2026-10-06",
   "2026-10-07",
@@ -478,7 +460,8 @@
   "2026-11-19",
   "2026-11-20",
   "2026-11-23",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "variants": {
   "base": {
@@ -491,8 +474,8 @@
    "avg_loss_pct": -7.35,
    "payoff": 3.05,
    "profit_factor": 0.36,
-   "total_return_pct": 0.7,
-   "equity_final": 10070002,
+   "total_return_pct": 0.8,
+   "equity_final": 10080182,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 6.21,
    "skipped": {
@@ -557,7 +540,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 0.7
+    "2026": 0.8
    },
    "open_positions": [
     {
@@ -583,8 +566,8 @@
      "stop": 15670.87,
      "shares": 78,
      "bars_held": 10,
-     "last_close": 19110.0,
-     "unrealized_pct": 13.41
+     "last_close": 19080.0,
+     "unrealized_pct": 13.23
     },
     {
      "code": "125490",
@@ -596,8 +579,8 @@
      "stop": 10456.58,
      "shares": 116,
      "bars_held": 10,
-     "last_close": 11960.0,
-     "unrealized_pct": 6.37
+     "last_close": 11930.0,
+     "unrealized_pct": 6.1
     },
     {
      "code": "263860",
@@ -609,8 +592,8 @@
      "stop": 37591.44,
      "shares": 32,
      "bars_held": 9,
-     "last_close": 67000.0,
-     "unrealized_pct": 65.76
+     "last_close": 67500.0,
+     "unrealized_pct": 66.99
     }
    ]
   },
@@ -624,8 +607,8 @@
    "avg_loss_pct": -7.25,
    "payoff": 2.84,
    "profit_factor": 0.19,
-   "total_return_pct": -10.2,
-   "equity_final": 8980039,
+   "total_return_pct": -10.04,
+   "equity_final": 8995939,
    "max_drawdown_pct": 20.82,
    "avg_hold_days": 4.53,
    "skipped": {
@@ -695,7 +678,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -10.2
+    "2026": -10.04
    },
    "open_positions": [
     {
@@ -721,8 +704,8 @@
      "stop": 49158.03,
      "shares": 22,
      "bars_held": 14,
-     "last_close": 61200.0,
-     "unrealized_pct": 15.78
+     "last_close": 60700.0,
+     "unrealized_pct": 14.84
     },
     {
      "code": "319400",
@@ -734,8 +717,8 @@
      "stop": 15670.87,
      "shares": 68,
      "bars_held": 10,
-     "last_close": 19110.0,
-     "unrealized_pct": 13.41
+     "last_close": 19080.0,
+     "unrealized_pct": 13.23
     },
     {
      "code": "263860",
@@ -747,8 +730,8 @@
      "stop": 37591.44,
      "shares": 28,
      "bars_held": 9,
-     "last_close": 67000.0,
-     "unrealized_pct": 65.76
+     "last_close": 67500.0,
+     "unrealized_pct": 66.99
     },
     {
      "code": "069540",
@@ -760,8 +743,8 @@
      "stop": 3493.3,
      "shares": 332,
      "bars_held": 5,
-     "last_close": 3795.0,
-     "unrealized_pct": 1.03
+     "last_close": 3840.0,
+     "unrealized_pct": 2.23
     }
    ]
   },
@@ -775,8 +758,8 @@
    "avg_loss_pct": -6.5,
    "payoff": 1.89,
    "profit_factor": 0.2,
-   "total_return_pct": -2.35,
-   "equity_final": 9765074,
+   "total_return_pct": -2.27,
+   "equity_final": 9773374,
    "max_drawdown_pct": 12.95,
    "avg_hold_days": 4.9,
    "skipped": {
@@ -836,7 +819,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -2.35
+    "2026": -2.27
    },
    "open_positions": [
     {
@@ -849,8 +832,8 @@
      "stop": 15670.87,
      "shares": 76,
      "bars_held": 10,
-     "last_close": 19110.0,
-     "unrealized_pct": 13.41
+     "last_close": 19080.0,
+     "unrealized_pct": 13.23
     },
     {
      "code": "125490",
@@ -862,8 +845,8 @@
      "stop": 10456.58,
      "shares": 114,
      "bars_held": 10,
-     "last_close": 11960.0,
-     "unrealized_pct": 6.37
+     "last_close": 11930.0,
+     "unrealized_pct": 6.1
     },
     {
      "code": "263860",
@@ -875,8 +858,8 @@
      "stop": 37591.44,
      "shares": 31,
      "bars_held": 9,
-     "last_close": 67000.0,
-     "unrealized_pct": 65.76
+     "last_close": 67500.0,
+     "unrealized_pct": 66.99
     },
     {
      "code": "192820",
@@ -888,8 +871,8 @@
      "stop": 305022.33,
      "shares": 3,
      "bars_held": 9,
-     "last_close": 319500.0,
-     "unrealized_pct": -2.59
+     "last_close": 319000.0,
+     "unrealized_pct": -2.74
     }
    ]
   },
@@ -903,8 +886,8 @@
    "avg_loss_pct": -7.29,
    "payoff": 3.04,
    "profit_factor": 0.47,
-   "total_return_pct": 4.41,
-   "equity_final": 10440863,
+   "total_return_pct": 4.73,
+   "equity_final": 10473363,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 5.13,
    "skipped": {
@@ -969,7 +952,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 4.41
+    "2026": 4.73
    },
    "open_positions": [
     {
@@ -995,8 +978,8 @@
      "stop": 37591.44,
      "shares": 65,
      "bars_held": 9,
-     "last_close": 67000.0,
-     "unrealized_pct": 65.76
+     "last_close": 67500.0,
+     "unrealized_pct": 66.99
     }
    ]
   },
@@ -1010,8 +993,8 @@
    "avg_loss_pct": -7.32,
    "payoff": 3.19,
    "profit_factor": 0.49,
-   "total_return_pct": -3.79,
-   "equity_final": 9621438,
+   "total_return_pct": -3.85,
+   "equity_final": 9615378,
    "max_drawdown_pct": 9.14,
    "avg_hold_days": 7.8,
    "skipped": {
@@ -1020,7 +1003,7 @@
     "cooldown": 3,
     "size": 0,
     "no_bar": 0,
-    "pattern": 13
+    "pattern": 11
    },
    "by_pattern": {
     "cup_handle": {
@@ -1071,7 +1054,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -3.79
+    "2026": -3.85
    },
    "open_positions": [
     {
@@ -1097,8 +1080,8 @@
      "stop": 15670.87,
      "shares": 81,
      "bars_held": 10,
-     "last_close": 19110.0,
-     "unrealized_pct": 13.41
+     "last_close": 19080.0,
+     "unrealized_pct": 13.23
     },
     {
      "code": "125490",
@@ -1110,8 +1093,8 @@
      "stop": 10456.58,
      "shares": 121,
      "bars_held": 10,
-     "last_close": 11960.0,
-     "unrealized_pct": 6.37
+     "last_close": 11930.0,
+     "unrealized_pct": 6.1
     }
    ]
   }
