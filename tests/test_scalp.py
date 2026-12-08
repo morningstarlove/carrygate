@@ -641,6 +641,30 @@ class RegimeRotate(unittest.TestCase):
         self.assertEqual(a["venues"], ["okx", "hyperliquid"])
         self.assertIn("aux_after_loss", out)                             # P35 그대로
 
+    def test_p45_rejudge_waits_then_judges_fixed_window(self):
+        """P45: 고정한 28일 창으로 P35 세 조건 재판정. 창 끝 기록 전 WAIT, 창 밖 날은 세지 않는다."""
+        import scalp_rotate as R
+        self.assertEqual(R.P45_WINDOWS["P35"]["from"], "2026-11-12")
+        self.assertEqual(R.P45_WINDOWS["P35"]["to"], "2026-12-09")
+        self.assertEqual(R.P45_WINDOWS["P39"]["to"], "2026-12-15")
+        def rec(day, nt):
+            return {"date": day, "eval_day_utc": day, "rows": {"okx:XRP:30m:vwap_fade_lim": {"nt": nt}}}
+        rows = [rec("2026-11-11", -1.0), rec("2026-12-08", 5.0), rec("2026-12-09", -3.0)]
+        # 11/11 −1 → 12/8 씀 +5, 12/8 +5 → 12/9 쉼(−3)
+        w = R.rejudge_p45(rows[:2])["windows"]["P35"]
+        self.assertEqual(w["verdict"], "WAIT")                      # 12/9 기록 전
+        w = R.rejudge_p45(rows)["windows"]["P35"]
+        self.assertEqual(w["verdict"], "PASS")
+        self.assertEqual(w["window"]["net_pct"], 5.0)
+        self.assertEqual(w["window"]["skipped_rev_pct"], -3.0)
+        rows2 = rows + [rec("2026-12-10", -50.0)]                    # 창 밖은 세지 않는다
+        self.assertEqual(R.rejudge_p45(rows2)["windows"]["P35"]["window"]["net_pct"], 5.0)
+        bad = [rec("2026-11-11", -1.0), rec("2026-12-08", -4.0), rec("2026-12-09", 2.0)]
+        w = R.rejudge_p45(bad)["windows"]["P35"]                     # 씀 −4, 씀 +2 → 합 −2
+        self.assertEqual(w["verdict"], "FAIL")
+        self.assertIn("쓴 날 합 > 0", w["failed"])
+        self.assertIn("rejudge_p45", R.build(rows))
+
     def test_late_start_uses_full_day_gate_and_late_result(self):
         """P41 보조: 판단은 전날 nt 합(그대로), 오늘 성적은 ntl. ntl 없는 옛 날은 빠진다."""
         import scalp_rotate as R
