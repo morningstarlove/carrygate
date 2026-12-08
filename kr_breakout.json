@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at_utc": "2026-12-07T20:23:04Z",
+ "generated_at_utc": "2026-12-08T07:13:33Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -74,16 +74,16 @@
   }
  },
  "forward": {
-  "days": 44,
+  "days": 45,
   "from": "2026-10-05",
-  "to": "2026-12-07",
-  "codes": 387,
+  "to": "2026-12-08",
+  "codes": 393,
   "bar_errors": 0,
   "stale_codes": 0,
   "by_source": {
-   "yahoo+naver_api+gapfill": 2,
-   "yahoo+naver_api": 384,
-   "naver_api": 1
+   "yahoo": 301,
+   "yahoo+naver_api": 90,
+   "yahoo+gapfill": 2
   },
   "skipped_days": [
    "2026-10-05"
@@ -94,7 +94,17 @@
     "2026-11-18",
     "2026-11-19",
     "2026-11-20",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07"
    ],
    "493410": [
     "2026-11-16",
@@ -102,7 +112,17 @@
     "2026-11-18",
     "2026-11-19",
     "2026-11-20",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07"
    ]
   },
   "gap_unfilled": 0,
@@ -111,48 +131,105 @@
  "signals_today": {
   "base": [
    {
-    "code": "041020",
-    "name": "Polaris Office Corp.",
-    "group": "Packaged Software",
+    "code": "316140",
+    "name": "Woori Financial Group, Inc.",
+    "group": "Major Banks",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 3245.0,
-    "pattern_low": 2277.0,
+    "signal_close": 33250.0,
+    "pattern_low": 28600.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 3505 이상이면 포기)",
-    "stop_plan": "max(2277, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 35910 이상이면 포기)",
+    "stop_plan": "max(28600, 진입가×0.93)"
+   },
+   {
+    "code": "090710",
+    "name": "Hyulim ROBOT Co., Ltd.",
+    "group": "Industrial Machinery",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 7700.0,
+    "pattern_low": 6550.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 8316 이상이면 포기)",
+    "stop_plan": "max(6550, 진입가×0.93)"
+   },
+   {
+    "code": "039980",
+    "name": "Polaris AI Corp.",
+    "group": "Information Technology Services",
+    "pattern": "cup_handle",
+    "patterns": [
+     "triangle",
+     "cup_handle"
+    ],
+    "signal_close": 5290.0,
+    "pattern_low": 4370.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 5713 이상이면 포기)",
+    "stop_plan": "max(4370, 진입가×0.93)"
+   },
+   {
+    "code": "310210",
+    "name": "Voronoi, Inc.",
+    "group": "Pharmaceuticals: Major",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 175200.0,
+    "pattern_low": 141000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 189216 이상이면 포기)",
+    "stop_plan": "max(141000, 진입가×0.93)"
    }
   ],
   "no_sector": [
    {
-    "code": "078930",
-    "name": "GS Holdings Corp.",
-    "group": "Food Retail",
+    "code": "005490",
+    "name": "POSCO Holdings Inc.",
+    "group": "Steel",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 89000.0,
-    "pattern_low": 66000.0,
+    "signal_close": 289500.0,
+    "pattern_low": 239500.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 96120 이상이면 포기)",
-    "stop_plan": "max(66000, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 312660 이상이면 포기)",
+    "stop_plan": "max(239500, 진입가×0.93)"
    },
    {
-    "code": "267250",
-    "name": "HD HYUNDAI CO.,LTD.",
-    "group": "Trucks/Construction/Farm Machinery",
+    "code": "316140",
+    "name": "Woori Financial Group, Inc.",
+    "group": "Major Banks",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 143400.0,
-    "pattern_low": 106500.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 154872 이상이면 포기)",
-    "stop_plan": "max(106500, 진입가×0.93)"
+    "signal_close": 33250.0,
+    "pattern_low": 28600.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 35910 이상이면 포기)",
+    "stop_plan": "max(28600, 진입가×0.93)"
+   },
+   {
+    "code": "090710",
+    "name": "Hyulim ROBOT Co., Ltd.",
+    "group": "Industrial Machinery",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 7700.0,
+    "pattern_low": 6550.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 8316 이상이면 포기)",
+    "stop_plan": "max(6550, 진입가×0.93)"
    },
    {
     "code": "003550",
@@ -162,123 +239,210 @@
     "patterns": [
      "box"
     ],
-    "signal_close": 103200.0,
+    "signal_close": 108000.0,
     "pattern_low": 82800.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 111456 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 116640 이상이면 포기)",
     "stop_plan": "max(82800, 진입가×0.93)"
    },
    {
-    "code": "011200",
-    "name": "HMM CO.,LTD",
-    "group": "Marine Shipping",
-    "pattern": "cup_handle",
+    "code": "004020",
+    "name": "Hyundai Steel Company",
+    "group": "Steel",
+    "pattern": "triangle",
     "patterns": [
      "box",
+     "triangle",
      "cup_handle"
     ],
-    "signal_close": 24500.0,
-    "pattern_low": 22350.0,
+    "signal_close": 31600.0,
+    "pattern_low": 26865.67,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 26460 이상이면 포기)",
-    "stop_plan": "max(22350, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 34128 이상이면 포기)",
+    "stop_plan": "max(26866, 진입가×0.93)"
    },
    {
-    "code": "025770",
-    "name": "Korea Information & Communication Co., Ltd.",
-    "group": "Finance/Rental/Leasing",
+    "code": "039980",
+    "name": "Polaris AI Corp.",
+    "group": "Information Technology Services",
     "pattern": "cup_handle",
     "patterns": [
-     "box",
+     "triangle",
      "cup_handle"
     ],
-    "signal_close": 9590.0,
-    "pattern_low": 7580.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 10357 이상이면 포기)",
-    "stop_plan": "max(7580, 진입가×0.93)"
-   },
-   {
-    "code": "041020",
-    "name": "Polaris Office Corp.",
-    "group": "Packaged Software",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 3245.0,
-    "pattern_low": 2277.0,
+    "signal_close": 5290.0,
+    "pattern_low": 4370.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 3505 이상이면 포기)",
-    "stop_plan": "max(2277, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 5713 이상이면 포기)",
+    "stop_plan": "max(4370, 진입가×0.93)"
    },
    {
-    "code": "001040",
-    "name": "CJ Corporation",
-    "group": "Food: Specialty/Candy",
+    "code": "310210",
+    "name": "Voronoi, Inc.",
+    "group": "Pharmaceuticals: Major",
     "pattern": "flag",
     "patterns": [
-     "flag",
-     "cup_handle"
+     "flag"
     ],
-    "signal_close": 139900.0,
-    "pattern_low": 126300.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 151092 이상이면 포기)",
-    "stop_plan": "max(126300, 진입가×0.93)"
+    "signal_close": 175200.0,
+    "pattern_low": 141000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 189216 이상이면 포기)",
+    "stop_plan": "max(141000, 진입가×0.93)"
    }
   ],
   "hold_10": [
    {
-    "code": "041020",
-    "name": "Polaris Office Corp.",
-    "group": "Packaged Software",
+    "code": "316140",
+    "name": "Woori Financial Group, Inc.",
+    "group": "Major Banks",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 3245.0,
-    "pattern_low": 2277.0,
+    "signal_close": 33250.0,
+    "pattern_low": 28600.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 3505 이상이면 포기)",
-    "stop_plan": "max(2277, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 35910 이상이면 포기)",
+    "stop_plan": "max(28600, 진입가×0.93)"
+   },
+   {
+    "code": "090710",
+    "name": "Hyulim ROBOT Co., Ltd.",
+    "group": "Industrial Machinery",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 7700.0,
+    "pattern_low": 6550.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 8316 이상이면 포기)",
+    "stop_plan": "max(6550, 진입가×0.93)"
+   },
+   {
+    "code": "039980",
+    "name": "Polaris AI Corp.",
+    "group": "Information Technology Services",
+    "pattern": "cup_handle",
+    "patterns": [
+     "triangle",
+     "cup_handle"
+    ],
+    "signal_close": 5290.0,
+    "pattern_low": 4370.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 5713 이상이면 포기)",
+    "stop_plan": "max(4370, 진입가×0.93)"
+   },
+   {
+    "code": "310210",
+    "name": "Voronoi, Inc.",
+    "group": "Pharmaceuticals: Major",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 175200.0,
+    "pattern_low": 141000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 189216 이상이면 포기)",
+    "stop_plan": "max(141000, 진입가×0.93)"
    }
   ],
   "risk_2": [
    {
-    "code": "041020",
-    "name": "Polaris Office Corp.",
-    "group": "Packaged Software",
+    "code": "316140",
+    "name": "Woori Financial Group, Inc.",
+    "group": "Major Banks",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 3245.0,
-    "pattern_low": 2277.0,
+    "signal_close": 33250.0,
+    "pattern_low": 28600.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 3505 이상이면 포기)",
-    "stop_plan": "max(2277, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 35910 이상이면 포기)",
+    "stop_plan": "max(28600, 진입가×0.93)"
+   },
+   {
+    "code": "090710",
+    "name": "Hyulim ROBOT Co., Ltd.",
+    "group": "Industrial Machinery",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 7700.0,
+    "pattern_low": 6550.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 8316 이상이면 포기)",
+    "stop_plan": "max(6550, 진입가×0.93)"
+   },
+   {
+    "code": "039980",
+    "name": "Polaris AI Corp.",
+    "group": "Information Technology Services",
+    "pattern": "cup_handle",
+    "patterns": [
+     "triangle",
+     "cup_handle"
+    ],
+    "signal_close": 5290.0,
+    "pattern_low": 4370.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 5713 이상이면 포기)",
+    "stop_plan": "max(4370, 진입가×0.93)"
+   },
+   {
+    "code": "310210",
+    "name": "Voronoi, Inc.",
+    "group": "Pharmaceuticals: Major",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 175200.0,
+    "pattern_low": 141000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 189216 이상이면 포기)",
+    "stop_plan": "max(141000, 진입가×0.93)"
    }
   ],
   "no_flag": [
    {
-    "code": "041020",
-    "name": "Polaris Office Corp.",
-    "group": "Packaged Software",
+    "code": "316140",
+    "name": "Woori Financial Group, Inc.",
+    "group": "Major Banks",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 3245.0,
-    "pattern_low": 2277.0,
+    "signal_close": 33250.0,
+    "pattern_low": 28600.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 3505 이상이면 포기)",
-    "stop_plan": "max(2277, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 35910 이상이면 포기)",
+    "stop_plan": "max(28600, 진입가×0.93)"
+   },
+   {
+    "code": "039980",
+    "name": "Polaris AI Corp.",
+    "group": "Information Technology Services",
+    "pattern": "cup_handle",
+    "patterns": [
+     "triangle",
+     "cup_handle"
+    ],
+    "signal_close": 5290.0,
+    "pattern_low": 4370.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 5713 이상이면 포기)",
+    "stop_plan": "max(4370, 진입가×0.93)"
    }
   ]
  },
- "signal_date": "2026-12-07",
- "signals_frozen": true,
+ "signal_date": "2026-12-08",
+ "signals_frozen": false,
  "frozen_dates": [
   "2026-10-06",
   "2026-10-07",
@@ -319,18 +483,18 @@
  "variants": {
   "base": {
    "label": "동조 업종 + 패턴 돌파 (기본)",
-   "signals": 60,
-   "trades": 18,
+   "signals": 64,
+   "trades": 19,
    "wins": 2,
-   "win_rate": 11.11,
+   "win_rate": 10.53,
    "avg_win_pct": 23.1,
    "avg_loss_pct": -7.35,
-   "payoff": 3.08,
-   "profit_factor": 0.38,
-   "total_return_pct": 2.74,
-   "equity_final": 10273666,
+   "payoff": 3.05,
+   "profit_factor": 0.36,
+   "total_return_pct": 0.7,
+   "equity_final": 10070002,
    "max_drawdown_pct": 10.79,
-   "avg_hold_days": 6.5,
+   "avg_hold_days": 6.21,
    "skipped": {
     "gap": 1,
     "limit": 35,
@@ -351,9 +515,9 @@
      "pnl_krw": -177810
     },
     "box": {
-     "n": 7,
+     "n": 8,
      "wins": 1,
-     "pnl_krw": -107876
+     "pnl_krw": -215479
     },
     "triangle": {
      "n": 2,
@@ -363,9 +527,9 @@
    },
    "by_sync": {
     "day": {
-     "n": 17,
+     "n": 18,
      "wins": 2,
-     "pnl_krw": -822661
+     "pnl_krw": -930264
     },
     "week": {
      "n": 1,
@@ -375,9 +539,9 @@
    },
    "by_exit": {
     "stop": {
-     "n": 16,
+     "n": 17,
      "wins": 0,
-     "pnl_krw": -1499990
+     "pnl_krw": -1607593
     },
     "hold20": {
      "n": 2,
@@ -387,13 +551,13 @@
    },
    "by_year": {
     "2026": {
-     "n": 18,
+     "n": 19,
      "wins": 2,
-     "pnl_krw": -923168
+     "pnl_krw": -1030771
     }
    },
    "yearly_return_pct": {
-    "2026": 2.74
+    "2026": 0.7
    },
    "open_positions": [
     {
@@ -405,9 +569,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 12,
-     "last_close": 142400.0,
-     "unrealized_pct": 0.19
+     "bars_held": 13,
+     "last_close": 141200.0,
+     "unrealized_pct": -0.65
     },
     {
      "code": "319400",
@@ -418,9 +582,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 78,
-     "bars_held": 9,
-     "last_close": 18700.0,
-     "unrealized_pct": 10.98
+     "bars_held": 10,
+     "last_close": 19110.0,
+     "unrealized_pct": 13.41
     },
     {
      "code": "125490",
@@ -431,9 +595,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 116,
-     "bars_held": 9,
-     "last_close": 11950.0,
-     "unrealized_pct": 6.28
+     "bars_held": 10,
+     "last_close": 11960.0,
+     "unrealized_pct": 6.37
     },
     {
      "code": "263860",
@@ -444,15 +608,15 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 32,
-     "bars_held": 8,
-     "last_close": 70700.0,
-     "unrealized_pct": 74.91
+     "bars_held": 9,
+     "last_close": 67000.0,
+     "unrealized_pct": 65.76
     }
    ]
   },
   "no_sector": {
    "label": "패턴 돌파만 (업종 동조 없음, 대조군)",
-   "signals": 157,
+   "signals": 164,
    "trades": 32,
    "wins": 2,
    "win_rate": 6.25,
@@ -460,13 +624,13 @@
    "avg_loss_pct": -7.25,
    "payoff": 2.84,
    "profit_factor": 0.19,
-   "total_return_pct": -9.54,
-   "equity_final": 9046239,
+   "total_return_pct": -10.2,
+   "equity_final": 8980039,
    "max_drawdown_pct": 20.82,
    "avg_hold_days": 4.53,
    "skipped": {
     "gap": 1,
-    "limit": 111,
+    "limit": 118,
     "cooldown": 30,
     "size": 1,
     "no_bar": 0,
@@ -531,7 +695,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -9.54
+    "2026": -10.2
    },
    "open_positions": [
     {
@@ -543,9 +707,9 @@
      "entry": 44332.6,
      "stop": 41229.32,
      "shares": 26,
-     "bars_held": 17,
-     "last_close": 48050.0,
-     "unrealized_pct": 8.39
+     "bars_held": 18,
+     "last_close": 47500.0,
+     "unrealized_pct": 7.14
     },
     {
      "code": "437730",
@@ -556,9 +720,9 @@
      "entry": 52858.1,
      "stop": 49158.03,
      "shares": 22,
-     "bars_held": 13,
-     "last_close": 61400.0,
-     "unrealized_pct": 16.16
+     "bars_held": 14,
+     "last_close": 61200.0,
+     "unrealized_pct": 15.78
     },
     {
      "code": "319400",
@@ -569,9 +733,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 68,
-     "bars_held": 9,
-     "last_close": 18700.0,
-     "unrealized_pct": 10.98
+     "bars_held": 10,
+     "last_close": 19110.0,
+     "unrealized_pct": 13.41
     },
     {
      "code": "263860",
@@ -582,9 +746,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 28,
-     "bars_held": 8,
-     "last_close": 70700.0,
-     "unrealized_pct": 74.91
+     "bars_held": 9,
+     "last_close": 67000.0,
+     "unrealized_pct": 65.76
     },
     {
      "code": "069540",
@@ -595,26 +759,26 @@
      "entry": 3756.23,
      "stop": 3493.3,
      "shares": 332,
-     "bars_held": 4,
-     "last_close": 3710.0,
-     "unrealized_pct": -1.23
+     "bars_held": 5,
+     "last_close": 3795.0,
+     "unrealized_pct": 1.03
     }
    ]
   },
   "hold_10": {
    "label": "동조 + 패턴, 보유 10일",
-   "signals": 60,
-   "trades": 20,
+   "signals": 64,
+   "trades": 21,
    "wins": 2,
-   "win_rate": 10.0,
+   "win_rate": 9.52,
    "avg_win_pct": 12.59,
-   "avg_loss_pct": -6.44,
-   "payoff": 1.91,
-   "profit_factor": 0.21,
-   "total_return_pct": -0.18,
-   "equity_final": 9982002,
+   "avg_loss_pct": -6.5,
+   "payoff": 1.89,
+   "profit_factor": 0.2,
+   "total_return_pct": -2.35,
+   "equity_final": 9765074,
    "max_drawdown_pct": 12.95,
-   "avg_hold_days": 5.1,
+   "avg_hold_days": 4.9,
    "skipped": {
     "gap": 0,
     "limit": 34,
@@ -635,9 +799,9 @@
      "pnl_krw": -118373
     },
     "box": {
-     "n": 7,
+     "n": 8,
      "wins": 1,
-     "pnl_krw": -306461
+     "pnl_krw": -410990
     },
     "triangle": {
      "n": 3,
@@ -647,16 +811,16 @@
    },
    "by_sync": {
     "day": {
-     "n": 20,
+     "n": 21,
      "wins": 2,
-     "pnl_krw": -1181581
+     "pnl_krw": -1286110
     }
    },
    "by_exit": {
     "stop": {
-     "n": 15,
+     "n": 16,
      "wins": 0,
-     "pnl_krw": -1427589
+     "pnl_krw": -1532118
     },
     "hold10": {
      "n": 5,
@@ -666,13 +830,13 @@
    },
    "by_year": {
     "2026": {
-     "n": 20,
+     "n": 21,
      "wins": 2,
-     "pnl_krw": -1181581
+     "pnl_krw": -1286110
     }
    },
    "yearly_return_pct": {
-    "2026": -0.18
+    "2026": -2.35
    },
    "open_positions": [
     {
@@ -684,9 +848,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 76,
-     "bars_held": 9,
-     "last_close": 18700.0,
-     "unrealized_pct": 10.98
+     "bars_held": 10,
+     "last_close": 19110.0,
+     "unrealized_pct": 13.41
     },
     {
      "code": "125490",
@@ -697,9 +861,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 114,
-     "bars_held": 9,
-     "last_close": 11950.0,
-     "unrealized_pct": 6.28
+     "bars_held": 10,
+     "last_close": 11960.0,
+     "unrealized_pct": 6.37
     },
     {
      "code": "263860",
@@ -710,9 +874,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 31,
-     "bars_held": 8,
-     "last_close": 70700.0,
-     "unrealized_pct": 74.91
+     "bars_held": 9,
+     "last_close": 67000.0,
+     "unrealized_pct": 65.76
     },
     {
      "code": "192820",
@@ -723,26 +887,26 @@
      "entry": 327981.0,
      "stop": 305022.33,
      "shares": 3,
-     "bars_held": 8,
-     "last_close": 329500.0,
-     "unrealized_pct": 0.46
+     "bars_held": 9,
+     "last_close": 319500.0,
+     "unrealized_pct": -2.59
     }
    ]
   },
   "risk_2": {
    "label": "동조 + 패턴, 위험 2% (명목 상한 30%)",
-   "signals": 63,
-   "trades": 14,
+   "signals": 67,
+   "trades": 15,
    "wins": 2,
-   "win_rate": 14.29,
+   "win_rate": 13.33,
    "avg_win_pct": 23.1,
-   "avg_loss_pct": -7.28,
-   "payoff": 3.1,
-   "profit_factor": 0.52,
-   "total_return_pct": 9.31,
-   "equity_final": 10930723,
+   "avg_loss_pct": -7.29,
+   "payoff": 3.04,
+   "profit_factor": 0.47,
+   "total_return_pct": 4.41,
+   "equity_final": 10440863,
    "max_drawdown_pct": 16.49,
-   "avg_hold_days": 5.43,
+   "avg_hold_days": 5.13,
    "skipped": {
     "gap": 1,
     "limit": 0,
@@ -763,9 +927,9 @@
      "pnl_krw": -152873
     },
     "box": {
-     "n": 7,
+     "n": 8,
      "wins": 1,
-     "pnl_krw": -252371
+     "pnl_krw": -480131
     },
     "triangle": {
      "n": 1,
@@ -775,9 +939,9 @@
    },
    "by_sync": {
     "day": {
-     "n": 12,
+     "n": 13,
      "wins": 2,
-     "pnl_krw": -738725
+     "pnl_krw": -966485
     },
     "week": {
      "n": 2,
@@ -787,9 +951,9 @@
    },
    "by_exit": {
     "stop": {
-     "n": 12,
+     "n": 13,
      "wins": 0,
-     "pnl_krw": -2157261
+     "pnl_krw": -2385021
     },
     "hold20": {
      "n": 2,
@@ -799,13 +963,13 @@
    },
    "by_year": {
     "2026": {
-     "n": 14,
+     "n": 15,
      "wins": 2,
-     "pnl_krw": -1041590
+     "pnl_krw": -1269350
     }
    },
    "yearly_return_pct": {
-    "2026": 9.31
+    "2026": 4.41
    },
    "open_positions": [
     {
@@ -817,9 +981,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 18,
-     "bars_held": 12,
-     "last_close": 142400.0,
-     "unrealized_pct": 0.19
+     "bars_held": 13,
+     "last_close": 141200.0,
+     "unrealized_pct": -0.65
     },
     {
      "code": "263860",
@@ -830,33 +994,33 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 65,
-     "bars_held": 8,
-     "last_close": 70700.0,
-     "unrealized_pct": 74.91
+     "bars_held": 9,
+     "last_close": 67000.0,
+     "unrealized_pct": 65.76
     }
    ]
   },
   "no_flag": {
    "label": "동조 + 패턴, 깃발형 제외",
-   "signals": 36,
-   "trades": 13,
+   "signals": 38,
+   "trades": 15,
    "wins": 2,
-   "win_rate": 15.38,
+   "win_rate": 13.33,
    "avg_win_pct": 23.1,
-   "avg_loss_pct": -7.3,
-   "payoff": 3.21,
-   "profit_factor": 0.58,
-   "total_return_pct": -2.79,
-   "equity_final": 9721417,
+   "avg_loss_pct": -7.32,
+   "payoff": 3.19,
+   "profit_factor": 0.49,
+   "total_return_pct": -3.79,
+   "equity_final": 9621438,
    "max_drawdown_pct": 9.14,
-   "avg_hold_days": 8.23,
+   "avg_hold_days": 7.8,
    "skipped": {
     "gap": 1,
     "limit": 17,
     "cooldown": 3,
     "size": 0,
     "no_bar": 0,
-    "pattern": 11
+    "pattern": 13
    },
    "by_pattern": {
     "cup_handle": {
@@ -865,21 +1029,21 @@
      "pnl_krw": -206110
     },
     "box": {
-     "n": 8,
+     "n": 9,
      "wins": 1,
-     "pnl_krw": -212045
+     "pnl_krw": -315037
     },
     "triangle": {
-     "n": 3,
+     "n": 4,
      "wins": 1,
-     "pnl_krw": -19841
+     "pnl_krw": -118197
     }
    },
    "by_sync": {
     "day": {
-     "n": 12,
+     "n": 14,
      "wins": 2,
-     "pnl_krw": -331207
+     "pnl_krw": -532555
     },
     "week": {
      "n": 1,
@@ -889,9 +1053,9 @@
    },
    "by_exit": {
     "stop": {
-     "n": 11,
+     "n": 13,
      "wins": 0,
-     "pnl_krw": -1052497
+     "pnl_krw": -1253845
     },
     "hold20": {
      "n": 2,
@@ -901,13 +1065,13 @@
    },
    "by_year": {
     "2026": {
-     "n": 13,
+     "n": 15,
      "wins": 2,
-     "pnl_krw": -437996
+     "pnl_krw": -639344
     }
    },
    "yearly_return_pct": {
-    "2026": -2.79
+    "2026": -3.79
    },
    "open_positions": [
     {
@@ -919,9 +1083,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 12,
-     "last_close": 142400.0,
-     "unrealized_pct": 0.19
+     "bars_held": 13,
+     "last_close": 141200.0,
+     "unrealized_pct": -0.65
     },
     {
      "code": "319400",
@@ -932,9 +1096,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 81,
-     "bars_held": 9,
-     "last_close": 18700.0,
-     "unrealized_pct": 10.98
+     "bars_held": 10,
+     "last_close": 19110.0,
+     "unrealized_pct": 13.41
     },
     {
      "code": "125490",
@@ -945,22 +1109,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 121,
-     "bars_held": 9,
-     "last_close": 11950.0,
-     "unrealized_pct": 6.28
-    },
-    {
-     "code": "000100",
-     "name": null,
-     "group": "Pharmaceuticals: Major",
-     "pattern": "triangle",
-     "entry_date": "2026-11-26",
-     "entry": 82546.9,
-     "stop": 76768.62,
-     "shares": 16,
-     "bars_held": 8,
-     "last_close": 77700.0,
-     "unrealized_pct": -5.87
+     "bars_held": 10,
+     "last_close": 11960.0,
+     "unrealized_pct": 6.37
     }
    ]
   }
@@ -1368,6 +1519,28 @@
     "pnl_krw": -100507,
     "pnl_pct": -7.45,
     "hold_days": 3,
+    "gap": false
+   },
+   {
+    "code": "041020",
+    "name": "Polaris Office Corp.",
+    "group": "Packaged Software",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-12-07",
+    "entry_date": "2026-12-08",
+    "entry": 3440.29,
+    "stop": 3199.47,
+    "exit_date": "2026-12-08",
+    "exit": 3189.87,
+    "why": "stop",
+    "shares": 420,
+    "pnl_krw": -107603,
+    "pnl_pct": -7.45,
+    "hold_days": 1,
     "gap": false
    }
   ],
@@ -2534,6 +2707,28 @@
     "pnl_pct": -7.45,
     "hold_days": 1,
     "gap": false
+   },
+   {
+    "code": "041020",
+    "name": "Polaris Office Corp.",
+    "group": "Packaged Software",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-12-07",
+    "entry_date": "2026-12-08",
+    "entry": 3440.29,
+    "stop": 3199.47,
+    "exit_date": "2026-12-08",
+    "exit": 3189.87,
+    "why": "stop",
+    "shares": 408,
+    "pnl_krw": -104529,
+    "pnl_pct": -7.45,
+    "hold_days": 1,
+    "gap": false
    }
   ],
   "risk_2": [
@@ -2848,6 +3043,28 @@
     "pnl_pct": -7.45,
     "hold_days": 3,
     "gap": false
+   },
+   {
+    "code": "041020",
+    "name": "Polaris Office Corp.",
+    "group": "Packaged Software",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-12-07",
+    "entry_date": "2026-12-08",
+    "entry": 3440.29,
+    "stop": 3199.47,
+    "exit_date": "2026-12-08",
+    "exit": 3189.87,
+    "why": "stop",
+    "shares": 889,
+    "pnl_krw": -227760,
+    "pnl_pct": -7.45,
+    "hold_days": 1,
+    "gap": false
    }
   ],
   "no_flag": [
@@ -3141,6 +3358,50 @@
     "pnl_krw": -106789,
     "pnl_pct": -7.45,
     "hold_days": 3,
+    "gap": false
+   },
+   {
+    "code": "000100",
+    "name": null,
+    "group": "Pharmaceuticals: Major",
+    "pattern": "triangle",
+    "patterns": [
+     "triangle"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-25",
+    "entry_date": "2026-11-26",
+    "entry": 82546.9,
+    "stop": 76768.62,
+    "exit_date": "2026-12-08",
+    "exit": 76538.31,
+    "why": "stop",
+    "shares": 16,
+    "pnl_krw": -98356,
+    "pnl_pct": -7.45,
+    "hold_days": 9,
+    "gap": false
+   },
+   {
+    "code": "041020",
+    "name": "Polaris Office Corp.",
+    "group": "Packaged Software",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-12-07",
+    "entry_date": "2026-12-08",
+    "entry": 3440.29,
+    "stop": 3199.47,
+    "exit_date": "2026-12-08",
+    "exit": 3189.87,
+    "why": "stop",
+    "shares": 402,
+    "pnl_krw": -102992,
+    "pnl_pct": -7.45,
+    "hold_days": 1,
     "gap": false
    }
   ]
