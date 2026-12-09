@@ -1,7 +1,7 @@
 {
  "schema": "carrygate-funding-signal/1",
  "date": "2026-12-09",
- "generated_at_kst": "2026-12-09 17:14:42",
+ "generated_at_kst": "2026-12-09 20:35:57",
  "lookback_days": 180,
  "method": {
   "signal": "최근 3일 평균 일간 펀딩(%)의 과거 대비 백분위. ≥90 과열, ≤10 냉각",
@@ -522,33 +522,33 @@
      "fwd7_pos_pct": 0.0
     },
     "low": {
-     "n": 9,
-     "fwd1_pct": -0.305,
-     "fwd1_pos_pct": 55.6,
-     "fwd3_pct": -2.5603,
-     "fwd3_pos_pct": 22.2,
-     "fwd7_pct": -4.0127,
-     "fwd7_pos_pct": 22.2
+     "n": 8,
+     "fwd1_pct": -0.5394,
+     "fwd1_pos_pct": 50.0,
+     "fwd3_pct": -2.6988,
+     "fwd3_pos_pct": 25.0,
+     "fwd7_pct": -4.0641,
+     "fwd7_pos_pct": 25.0
     },
     "mid": {
-     "n": 49,
-     "fwd1_pct": -0.9218,
-     "fwd1_pos_pct": 40.8,
-     "fwd3_pct": -2.6175,
-     "fwd3_pos_pct": 21.3,
-     "fwd7_pct": -5.9644,
-     "fwd7_pos_pct": 16.3
+     "n": 50,
+     "fwd1_pct": -0.872,
+     "fwd1_pos_pct": 42.0,
+     "fwd3_pct": -2.5932,
+     "fwd3_pos_pct": 20.8,
+     "fwd7_pct": -5.9107,
+     "fwd7_pos_pct": 15.9
     }
    },
    "rule": {
-    "n": 12,
-    "net_sum_pct": -15.1436,
-    "net_avg_pct": -1.262,
-    "gross_avg_pct": -1.1501,
-    "funding_avg_pct": -0.0118,
-    "win_rate_pct": 41.7,
+    "n": 11,
+    "net_sum_pct": -13.5755,
+    "net_avg_pct": -1.2341,
+    "gross_avg_pct": -1.1226,
+    "funding_avg_pct": -0.0115,
+    "win_rate_pct": 45.5,
     "shorts": 3,
-    "longs": 9
+    "longs": 8
    },
    "signal_today": {
     "date": "2026-12-08",
@@ -618,21 +618,21 @@
    "fwd7_pct": -0.4842
   },
   "low": {
-   "n": 165,
-   "fwd1_pct": -0.1625,
-   "fwd3_pct": -1.1466,
-   "fwd7_pct": -3.0606
+   "n": 164,
+   "fwd1_pct": -0.1731,
+   "fwd3_pct": -1.1447,
+   "fwd7_pct": -3.0573
   },
   "mid": {
-   "n": 899,
-   "fwd1_pct": -0.4126,
-   "fwd3_pct": -1.1041,
-   "fwd7_pct": -2.4531
+   "n": 900,
+   "fwd1_pct": -0.4104,
+   "fwd3_pct": -1.1044,
+   "fwd7_pct": -2.4541
   },
   "rule": {
-   "n": 352,
-   "net_avg_pct": -0.4852,
-   "net_sum_pct": -170.7993
+   "n": 351,
+   "net_avg_pct": -0.4821,
+   "net_sum_pct": -169.2312
   }
  },
  "signals": {
@@ -721,6 +721,6 @@
    "okx:XRP",
    "okx:DOGE"
   ],
-  "verdict": "과열 뒤 3일 -0.1596% (n=196) vs 냉각 뒤 -1.1466% (n=165) vs 중립 -1.1041%. 규칙 건당 순 -0.4852% (n=352). 오늘 과열 okx:TRX / 냉각 hyperliquid:XRP, hyperliquid:DOGE, okx:BTC, okx:XRP, okx:DOGE"
+  "verdict": "과열 뒤 3일 -0.1596% (n=196) vs 냉각 뒤 -1.1447% (n=164) vs 중립 -1.1044%. 규칙 건당 순 -0.4821% (n=351). 오늘 과열 okx:TRX / 냉각 hyperliquid:XRP, hyperliquid:DOGE, okx:BTC, okx:XRP, okx:DOGE"
  }
 }
