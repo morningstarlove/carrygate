@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at_utc": "2026-12-08T19:15:35Z",
+ "generated_at_utc": "2026-12-09T07:14:28Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -74,16 +74,16 @@
   }
  },
  "forward": {
-  "days": 45,
+  "days": 46,
   "from": "2026-10-05",
-  "to": "2026-12-08",
-  "codes": 393,
+  "to": "2026-12-09",
+  "codes": 398,
   "bar_errors": 0,
   "stale_codes": 0,
   "by_source": {
-   "yahoo+naver_api+gapfill": 2,
-   "naver_api": 1,
-   "yahoo+naver_api": 390
+   "yahoo": 306,
+   "yahoo+naver_api": 90,
+   "yahoo+gapfill": 2
   },
   "skipped_days": [
    "2026-10-05"
@@ -95,7 +95,17 @@
     "2026-11-19",
     "2026-11-20",
     "2026-11-23",
-    "2026-11-24"
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08"
    ],
    "493410": [
     "2026-11-16",
@@ -104,7 +114,17 @@
     "2026-11-19",
     "2026-11-20",
     "2026-11-23",
-    "2026-11-24"
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08"
    ]
   },
   "gap_unfilled": 0,
@@ -113,318 +133,129 @@
  "signals_today": {
   "base": [
    {
-    "code": "316140",
-    "name": "Woori Financial Group, Inc.",
-    "group": "Major Banks",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 33250.0,
-    "pattern_low": 28600.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 35910 이상이면 포기)",
-    "stop_plan": "max(28600, 진입가×0.93)"
-   },
-   {
-    "code": "090710",
-    "name": "Hyulim ROBOT Co., Ltd.",
+    "code": "466100",
+    "name": "CLOBOT Co., Ltd.",
     "group": "Industrial Machinery",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 7700.0,
-    "pattern_low": 6550.0,
+    "signal_close": 25700.0,
+    "pattern_low": 22650.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 8316 이상이면 포기)",
-    "stop_plan": "max(6550, 진입가×0.93)"
-   },
-   {
-    "code": "039980",
-    "name": "Polaris AI Corp.",
-    "group": "Information Technology Services",
-    "pattern": "cup_handle",
-    "patterns": [
-     "triangle",
-     "cup_handle"
-    ],
-    "signal_close": 5290.0,
-    "pattern_low": 4370.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 5713 이상이면 포기)",
-    "stop_plan": "max(4370, 진입가×0.93)"
-   },
-   {
-    "code": "310210",
-    "name": "Voronoi, Inc.",
-    "group": "Pharmaceuticals: Major",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 175200.0,
-    "pattern_low": 141000.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 189216 이상이면 포기)",
-    "stop_plan": "max(141000, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 27756 이상이면 포기)",
+    "stop_plan": "max(22650, 진입가×0.93)"
    }
   ],
   "no_sector": [
    {
-    "code": "005490",
-    "name": "POSCO Holdings Inc.",
-    "group": "Steel",
-    "pattern": "box",
+    "code": "264850",
+    "name": "Elensys Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
     "patterns": [
-     "box"
+     "flag"
     ],
-    "signal_close": 289500.0,
-    "pattern_low": 239500.0,
+    "signal_close": 7190.0,
+    "pattern_low": 5460.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 312660 이상이면 포기)",
-    "stop_plan": "max(239500, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 7765 이상이면 포기)",
+    "stop_plan": "max(5460, 진입가×0.93)"
    },
    {
-    "code": "316140",
-    "name": "Woori Financial Group, Inc.",
-    "group": "Major Banks",
+    "code": "086280",
+    "name": "HYUNDAI GLOVIS Co., Ltd.",
+    "group": "Air Freight/Couriers",
+    "pattern": "cup_handle",
+    "patterns": [
+     "box",
+     "cup_handle"
+    ],
+    "signal_close": 222000.0,
+    "pattern_low": 203000.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 239760 이상이면 포기)",
+    "stop_plan": "max(203000, 진입가×0.93)"
+   },
+   {
+    "code": "011200",
+    "name": "HMM CO.,LTD",
+    "group": "Marine Shipping",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 33250.0,
-    "pattern_low": 28600.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 35910 이상이면 포기)",
-    "stop_plan": "max(28600, 진입가×0.93)"
+    "signal_close": 24850.0,
+    "pattern_low": 19840.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 26838 이상이면 포기)",
+    "stop_plan": "max(19840, 진입가×0.93)"
    },
    {
-    "code": "090710",
-    "name": "Hyulim ROBOT Co., Ltd.",
+    "code": "466100",
+    "name": "CLOBOT Co., Ltd.",
     "group": "Industrial Machinery",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 7700.0,
-    "pattern_low": 6550.0,
+    "signal_close": 25700.0,
+    "pattern_low": 22650.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 8316 이상이면 포기)",
-    "stop_plan": "max(6550, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 27756 이상이면 포기)",
+    "stop_plan": "max(22650, 진입가×0.93)"
    },
    {
-    "code": "003550",
-    "name": "LG Corp",
-    "group": "Electronics/Appliances",
+    "code": "006660",
+    "name": "Samsung Climate Control Co., Ltd",
+    "group": "Auto Parts: OEM",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 108000.0,
-    "pattern_low": 82800.0,
+    "signal_close": 11810.0,
+    "pattern_low": 9050.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 116640 이상이면 포기)",
-    "stop_plan": "max(82800, 진입가×0.93)"
-   },
-   {
-    "code": "004020",
-    "name": "Hyundai Steel Company",
-    "group": "Steel",
-    "pattern": "triangle",
-    "patterns": [
-     "box",
-     "triangle",
-     "cup_handle"
-    ],
-    "signal_close": 31600.0,
-    "pattern_low": 26865.67,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 34128 이상이면 포기)",
-    "stop_plan": "max(26866, 진입가×0.93)"
-   },
-   {
-    "code": "039980",
-    "name": "Polaris AI Corp.",
-    "group": "Information Technology Services",
-    "pattern": "cup_handle",
-    "patterns": [
-     "triangle",
-     "cup_handle"
-    ],
-    "signal_close": 5290.0,
-    "pattern_low": 4370.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 5713 이상이면 포기)",
-    "stop_plan": "max(4370, 진입가×0.93)"
-   },
-   {
-    "code": "310210",
-    "name": "Voronoi, Inc.",
-    "group": "Pharmaceuticals: Major",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 175200.0,
-    "pattern_low": 141000.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 189216 이상이면 포기)",
-    "stop_plan": "max(141000, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 12755 이상이면 포기)",
+    "stop_plan": "max(9050, 진입가×0.93)"
    }
   ],
   "hold_10": [
    {
-    "code": "316140",
-    "name": "Woori Financial Group, Inc.",
-    "group": "Major Banks",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 33250.0,
-    "pattern_low": 28600.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 35910 이상이면 포기)",
-    "stop_plan": "max(28600, 진입가×0.93)"
-   },
-   {
-    "code": "090710",
-    "name": "Hyulim ROBOT Co., Ltd.",
+    "code": "466100",
+    "name": "CLOBOT Co., Ltd.",
     "group": "Industrial Machinery",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 7700.0,
-    "pattern_low": 6550.0,
+    "signal_close": 25700.0,
+    "pattern_low": 22650.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 8316 이상이면 포기)",
-    "stop_plan": "max(6550, 진입가×0.93)"
-   },
-   {
-    "code": "039980",
-    "name": "Polaris AI Corp.",
-    "group": "Information Technology Services",
-    "pattern": "cup_handle",
-    "patterns": [
-     "triangle",
-     "cup_handle"
-    ],
-    "signal_close": 5290.0,
-    "pattern_low": 4370.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 5713 이상이면 포기)",
-    "stop_plan": "max(4370, 진입가×0.93)"
-   },
-   {
-    "code": "310210",
-    "name": "Voronoi, Inc.",
-    "group": "Pharmaceuticals: Major",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 175200.0,
-    "pattern_low": 141000.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 189216 이상이면 포기)",
-    "stop_plan": "max(141000, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 27756 이상이면 포기)",
+    "stop_plan": "max(22650, 진입가×0.93)"
    }
   ],
   "risk_2": [
    {
-    "code": "316140",
-    "name": "Woori Financial Group, Inc.",
-    "group": "Major Banks",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 33250.0,
-    "pattern_low": 28600.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 35910 이상이면 포기)",
-    "stop_plan": "max(28600, 진입가×0.93)"
-   },
-   {
-    "code": "090710",
-    "name": "Hyulim ROBOT Co., Ltd.",
+    "code": "466100",
+    "name": "CLOBOT Co., Ltd.",
     "group": "Industrial Machinery",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 7700.0,
-    "pattern_low": 6550.0,
+    "signal_close": 25700.0,
+    "pattern_low": 22650.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 8316 이상이면 포기)",
-    "stop_plan": "max(6550, 진입가×0.93)"
-   },
-   {
-    "code": "039980",
-    "name": "Polaris AI Corp.",
-    "group": "Information Technology Services",
-    "pattern": "cup_handle",
-    "patterns": [
-     "triangle",
-     "cup_handle"
-    ],
-    "signal_close": 5290.0,
-    "pattern_low": 4370.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 5713 이상이면 포기)",
-    "stop_plan": "max(4370, 진입가×0.93)"
-   },
-   {
-    "code": "310210",
-    "name": "Voronoi, Inc.",
-    "group": "Pharmaceuticals: Major",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 175200.0,
-    "pattern_low": 141000.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 189216 이상이면 포기)",
-    "stop_plan": "max(141000, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 27756 이상이면 포기)",
+    "stop_plan": "max(22650, 진입가×0.93)"
    }
   ],
-  "no_flag": [
-   {
-    "code": "316140",
-    "name": "Woori Financial Group, Inc.",
-    "group": "Major Banks",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 33250.0,
-    "pattern_low": 28600.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 35910 이상이면 포기)",
-    "stop_plan": "max(28600, 진입가×0.93)"
-   },
-   {
-    "code": "039980",
-    "name": "Polaris AI Corp.",
-    "group": "Information Technology Services",
-    "pattern": "cup_handle",
-    "patterns": [
-     "triangle",
-     "cup_handle"
-    ],
-    "signal_close": 5290.0,
-    "pattern_low": 4370.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 5713 이상이면 포기)",
-    "stop_plan": "max(4370, 진입가×0.93)"
-   }
-  ]
+  "no_flag": []
  },
- "signal_date": "2026-12-08",
- "signals_frozen": true,
+ "signal_date": "2026-12-09",
+ "signals_frozen": false,
  "frozen_dates": [
   "2026-10-06",
   "2026-10-07",
@@ -466,7 +297,7 @@
  "variants": {
   "base": {
    "label": "동조 업종 + 패턴 돌파 (기본)",
-   "signals": 64,
+   "signals": 65,
    "trades": 19,
    "wins": 2,
    "win_rate": 10.53,
@@ -474,13 +305,13 @@
    "avg_loss_pct": -7.35,
    "payoff": 3.05,
    "profit_factor": 0.36,
-   "total_return_pct": 0.8,
-   "equity_final": 10080182,
+   "total_return_pct": 1.86,
+   "equity_final": 10185879,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 6.21,
    "skipped": {
     "gap": 1,
-    "limit": 35,
+    "limit": 38,
     "cooldown": 5,
     "size": 1,
     "no_bar": 0,
@@ -540,7 +371,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 0.8
+    "2026": 1.86
    },
    "open_positions": [
     {
@@ -552,22 +383,22 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 13,
-     "last_close": 141200.0,
-     "unrealized_pct": -0.65
+     "bars_held": 14,
+     "last_close": 144000.0,
+     "unrealized_pct": 1.32
     },
     {
      "code": "319400",
-     "name": null,
+     "name": "HUYNDAI MOVEX Co. Ltd.",
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 78,
-     "bars_held": 10,
-     "last_close": 19080.0,
-     "unrealized_pct": 13.23
+     "bars_held": 11,
+     "last_close": 19630.0,
+     "unrealized_pct": 16.5
     },
     {
      "code": "125490",
@@ -578,9 +409,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 116,
-     "bars_held": 10,
-     "last_close": 11930.0,
-     "unrealized_pct": 6.1
+     "bars_held": 11,
+     "last_close": 12190.0,
+     "unrealized_pct": 8.42
     },
     {
      "code": "263860",
@@ -591,15 +422,28 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 32,
-     "bars_held": 9,
-     "last_close": 67500.0,
-     "unrealized_pct": 66.99
+     "bars_held": 10,
+     "last_close": 67200.0,
+     "unrealized_pct": 66.25
+    },
+    {
+     "code": "316140",
+     "name": "Woori Financial Group, Inc.",
+     "group": "Major Banks",
+     "pattern": "box",
+     "entry_date": "2026-12-09",
+     "entry": 33048.85,
+     "stop": 30735.43,
+     "shares": 43,
+     "bars_held": 1,
+     "last_close": 33450.0,
+     "unrealized_pct": 1.21
     }
    ]
   },
   "no_sector": {
    "label": "패턴 돌파만 (업종 동조 없음, 대조군)",
-   "signals": 164,
+   "signals": 169,
    "trades": 32,
    "wins": 2,
    "win_rate": 6.25,
@@ -607,13 +451,13 @@
    "avg_loss_pct": -7.25,
    "payoff": 2.84,
    "profit_factor": 0.19,
-   "total_return_pct": -10.04,
-   "equity_final": 8995939,
+   "total_return_pct": -9.13,
+   "equity_final": 9086999,
    "max_drawdown_pct": 20.82,
    "avg_hold_days": 4.53,
    "skipped": {
     "gap": 1,
-    "limit": 118,
+    "limit": 125,
     "cooldown": 30,
     "size": 1,
     "no_bar": 0,
@@ -678,7 +522,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -10.04
+    "2026": -9.13
    },
    "open_positions": [
     {
@@ -690,9 +534,9 @@
      "entry": 44332.6,
      "stop": 41229.32,
      "shares": 26,
-     "bars_held": 18,
-     "last_close": 47500.0,
-     "unrealized_pct": 7.14
+     "bars_held": 19,
+     "last_close": 47300.0,
+     "unrealized_pct": 6.69
     },
     {
      "code": "437730",
@@ -703,22 +547,22 @@
      "entry": 52858.1,
      "stop": 49158.03,
      "shares": 22,
-     "bars_held": 14,
-     "last_close": 60700.0,
-     "unrealized_pct": 14.84
+     "bars_held": 15,
+     "last_close": 66700.0,
+     "unrealized_pct": 26.19
     },
     {
      "code": "319400",
-     "name": null,
+     "name": "HUYNDAI MOVEX Co. Ltd.",
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 68,
-     "bars_held": 10,
-     "last_close": 19080.0,
-     "unrealized_pct": 13.23
+     "bars_held": 11,
+     "last_close": 19630.0,
+     "unrealized_pct": 16.5
     },
     {
      "code": "263860",
@@ -729,9 +573,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 28,
-     "bars_held": 9,
-     "last_close": 67500.0,
-     "unrealized_pct": 66.99
+     "bars_held": 10,
+     "last_close": 67200.0,
+     "unrealized_pct": 66.25
     },
     {
      "code": "069540",
@@ -742,30 +586,30 @@
      "entry": 3756.23,
      "stop": 3493.3,
      "shares": 332,
-     "bars_held": 5,
-     "last_close": 3840.0,
-     "unrealized_pct": 2.23
+     "bars_held": 6,
+     "last_close": 3645.0,
+     "unrealized_pct": -2.96
     }
    ]
   },
   "hold_10": {
    "label": "동조 + 패턴, 보유 10일",
-   "signals": 64,
-   "trades": 21,
-   "wins": 2,
-   "win_rate": 9.52,
-   "avg_win_pct": 12.59,
-   "avg_loss_pct": -6.5,
-   "payoff": 1.89,
-   "profit_factor": 0.2,
-   "total_return_pct": -2.27,
-   "equity_final": 9773374,
+   "signals": 65,
+   "trades": 24,
+   "wins": 4,
+   "win_rate": 16.67,
+   "avg_win_pct": 11.14,
+   "avg_loss_pct": -6.54,
+   "payoff": 1.66,
+   "profit_factor": 0.33,
+   "total_return_pct": -2.72,
+   "equity_final": 9728254,
    "max_drawdown_pct": 12.95,
-   "avg_hold_days": 4.9,
+   "avg_hold_days": 5.17,
    "skipped": {
     "gap": 0,
-    "limit": 34,
-    "cooldown": 8,
+    "limit": 35,
+    "cooldown": 9,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
@@ -777,14 +621,14 @@
      "pnl_krw": -771720
     },
     "cup_handle": {
-     "n": 2,
+     "n": 3,
      "wins": 0,
-     "pnl_krw": -118373
+     "pnl_krw": -222585
     },
     "box": {
-     "n": 8,
-     "wins": 1,
-     "pnl_krw": -410990
+     "n": 10,
+     "wins": 3,
+     "pnl_krw": -162737
     },
     "triangle": {
      "n": 3,
@@ -794,60 +638,34 @@
    },
    "by_sync": {
     "day": {
-     "n": 21,
-     "wins": 2,
-     "pnl_krw": -1286110
+     "n": 24,
+     "wins": 4,
+     "pnl_krw": -1142069
     }
    },
    "by_exit": {
     "stop": {
-     "n": 16,
+     "n": 17,
      "wins": 0,
-     "pnl_krw": -1532118
+     "pnl_krw": -1636330
     },
     "hold10": {
-     "n": 5,
-     "wins": 2,
-     "pnl_krw": 246008
+     "n": 7,
+     "wins": 4,
+     "pnl_krw": 494261
     }
    },
    "by_year": {
     "2026": {
-     "n": 21,
-     "wins": 2,
-     "pnl_krw": -1286110
+     "n": 24,
+     "wins": 4,
+     "pnl_krw": -1142069
     }
    },
    "yearly_return_pct": {
-    "2026": -2.27
+    "2026": -2.72
    },
    "open_positions": [
-    {
-     "code": "319400",
-     "name": null,
-     "group": "Industrial Machinery",
-     "pattern": "box",
-     "entry_date": "2026-11-25",
-     "entry": 16850.4,
-     "stop": 15670.87,
-     "shares": 76,
-     "bars_held": 10,
-     "last_close": 19080.0,
-     "unrealized_pct": 13.23
-    },
-    {
-     "code": "125490",
-     "name": null,
-     "group": "Industrial Machinery",
-     "pattern": "box",
-     "entry_date": "2026-11-25",
-     "entry": 11243.63,
-     "stop": 10456.58,
-     "shares": 114,
-     "bars_held": 10,
-     "last_close": 11930.0,
-     "unrealized_pct": 6.1
-    },
     {
      "code": "263860",
      "name": "GENIANS, INC.",
@@ -857,9 +675,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 31,
-     "bars_held": 9,
-     "last_close": 67500.0,
-     "unrealized_pct": 66.99
+     "bars_held": 10,
+     "last_close": 67200.0,
+     "unrealized_pct": 66.25
     },
     {
      "code": "192820",
@@ -870,15 +688,41 @@
      "entry": 327981.0,
      "stop": 305022.33,
      "shares": 3,
-     "bars_held": 9,
-     "last_close": 319000.0,
-     "unrealized_pct": -2.74
+     "bars_held": 10,
+     "last_close": 332000.0,
+     "unrealized_pct": 1.23
+    },
+    {
+     "code": "316140",
+     "name": "Woori Financial Group, Inc.",
+     "group": "Major Banks",
+     "pattern": "box",
+     "entry_date": "2026-12-09",
+     "entry": 33048.85,
+     "stop": 30735.43,
+     "shares": 42,
+     "bars_held": 1,
+     "last_close": 33450.0,
+     "unrealized_pct": 1.21
+    },
+    {
+     "code": "090710",
+     "name": "Hyulim ROBOT Co., Ltd.",
+     "group": "Industrial Machinery",
+     "pattern": "flag",
+     "entry_date": "2026-12-09",
+     "entry": 7763.22,
+     "stop": 7219.79,
+     "shares": 180,
+     "bars_held": 1,
+     "last_close": 7830.0,
+     "unrealized_pct": 0.86
     }
    ]
   },
   "risk_2": {
    "label": "동조 + 패턴, 위험 2% (명목 상한 30%)",
-   "signals": 67,
+   "signals": 68,
    "trades": 15,
    "wins": 2,
    "win_rate": 13.33,
@@ -886,15 +730,15 @@
    "avg_loss_pct": -7.29,
    "payoff": 3.04,
    "profit_factor": 0.47,
-   "total_return_pct": 4.73,
-   "equity_final": 10473363,
+   "total_return_pct": 5.4,
+   "equity_final": 10540317,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 5.13,
    "skipped": {
     "gap": 1,
     "limit": 0,
     "cooldown": 1,
-    "size": 45,
+    "size": 48,
     "no_bar": 0,
     "pattern": 0
    },
@@ -952,7 +796,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 4.73
+    "2026": 5.4
    },
    "open_positions": [
     {
@@ -964,9 +808,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 18,
-     "bars_held": 13,
-     "last_close": 141200.0,
-     "unrealized_pct": -0.65
+     "bars_held": 14,
+     "last_close": 144000.0,
+     "unrealized_pct": 1.32
     },
     {
      "code": "263860",
@@ -977,39 +821,52 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 65,
-     "bars_held": 9,
-     "last_close": 67500.0,
-     "unrealized_pct": 66.99
+     "bars_held": 10,
+     "last_close": 67200.0,
+     "unrealized_pct": 66.25
+    },
+    {
+     "code": "316140",
+     "name": "Woori Financial Group, Inc.",
+     "group": "Major Banks",
+     "pattern": "box",
+     "entry_date": "2026-12-09",
+     "entry": 33048.85,
+     "stop": 30735.43,
+     "shares": 91,
+     "bars_held": 1,
+     "last_close": 33450.0,
+     "unrealized_pct": 1.21
     }
    ]
   },
   "no_flag": {
    "label": "동조 + 패턴, 깃발형 제외",
    "signals": 38,
-   "trades": 15,
+   "trades": 16,
    "wins": 2,
-   "win_rate": 13.33,
+   "win_rate": 12.5,
    "avg_win_pct": 23.1,
-   "avg_loss_pct": -7.32,
-   "payoff": 3.19,
-   "profit_factor": 0.49,
-   "total_return_pct": -3.85,
-   "equity_final": 9615378,
+   "avg_loss_pct": -7.33,
+   "payoff": 3.17,
+   "profit_factor": 0.45,
+   "total_return_pct": -3.69,
+   "equity_final": 9630655,
    "max_drawdown_pct": 9.14,
-   "avg_hold_days": 7.8,
+   "avg_hold_days": 7.38,
    "skipped": {
     "gap": 1,
     "limit": 17,
     "cooldown": 3,
     "size": 0,
     "no_bar": 0,
-    "pattern": 11
+    "pattern": 12
    },
    "by_pattern": {
     "cup_handle": {
-     "n": 2,
+     "n": 3,
      "wins": 0,
-     "pnl_krw": -206110
+     "pnl_krw": -308287
     },
     "box": {
      "n": 9,
@@ -1024,9 +881,9 @@
    },
    "by_sync": {
     "day": {
-     "n": 14,
+     "n": 15,
      "wins": 2,
-     "pnl_krw": -532555
+     "pnl_krw": -634732
     },
     "week": {
      "n": 1,
@@ -1036,9 +893,9 @@
    },
    "by_exit": {
     "stop": {
-     "n": 13,
+     "n": 14,
      "wins": 0,
-     "pnl_krw": -1253845
+     "pnl_krw": -1356022
     },
     "hold20": {
      "n": 2,
@@ -1048,13 +905,13 @@
    },
    "by_year": {
     "2026": {
-     "n": 15,
+     "n": 16,
      "wins": 2,
-     "pnl_krw": -639344
+     "pnl_krw": -741521
     }
    },
    "yearly_return_pct": {
-    "2026": -3.85
+    "2026": -3.69
    },
    "open_positions": [
     {
@@ -1066,22 +923,22 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 13,
-     "last_close": 141200.0,
-     "unrealized_pct": -0.65
+     "bars_held": 14,
+     "last_close": 144000.0,
+     "unrealized_pct": 1.32
     },
     {
      "code": "319400",
-     "name": null,
+     "name": "HUYNDAI MOVEX Co. Ltd.",
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 81,
-     "bars_held": 10,
-     "last_close": 19080.0,
-     "unrealized_pct": 13.23
+     "bars_held": 11,
+     "last_close": 19630.0,
+     "unrealized_pct": 16.5
     },
     {
      "code": "125490",
@@ -1092,9 +949,22 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 121,
-     "bars_held": 10,
-     "last_close": 11930.0,
-     "unrealized_pct": 6.1
+     "bars_held": 11,
+     "last_close": 12190.0,
+     "unrealized_pct": 8.42
+    },
+    {
+     "code": "316140",
+     "name": "Woori Financial Group, Inc.",
+     "group": "Major Banks",
+     "pattern": "box",
+     "entry_date": "2026-12-09",
+     "entry": 33048.85,
+     "stop": 30735.43,
+     "shares": 41,
+     "bars_held": 1,
+     "last_close": 33450.0,
+     "unrealized_pct": 1.21
     }
    ]
   }
@@ -2712,6 +2582,73 @@
     "pnl_pct": -7.45,
     "hold_days": 1,
     "gap": false
+   },
+   {
+    "code": "125490",
+    "name": null,
+    "group": "Industrial Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-24",
+    "entry_date": "2026-11-25",
+    "entry": 11243.63,
+    "stop": 10456.58,
+    "exit_date": "2026-12-09",
+    "exit": 11964.0,
+    "why": "hold10",
+    "shares": 114,
+    "pnl_krw": 79679,
+    "pnl_pct": 6.22,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
+    "code": "319400",
+    "name": "HUYNDAI MOVEX Co. Ltd.",
+    "group": "Industrial Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-24",
+    "entry_date": "2026-11-25",
+    "entry": 16850.4,
+    "stop": 15670.87,
+    "exit_date": "2026-12-09",
+    "exit": 19102.52,
+    "why": "hold10",
+    "shares": 76,
+    "pnl_krw": 168574,
+    "pnl_pct": 13.16,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
+    "code": "039980",
+    "name": "Polaris AI Corp.",
+    "group": "Information Technology Services",
+    "pattern": "cup_handle",
+    "patterns": [
+     "triangle",
+     "cup_handle"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-12-08",
+    "entry_date": "2026-12-09",
+    "entry": 5466.35,
+    "stop": 5083.71,
+    "exit_date": "2026-12-09",
+    "exit": 5068.45,
+    "why": "stop",
+    "shares": 256,
+    "pnl_krw": -104212,
+    "pnl_pct": -7.45,
+    "hold_days": 1,
+    "gap": false
    }
   ],
   "risk_2": [
@@ -3383,6 +3320,29 @@
     "why": "stop",
     "shares": 402,
     "pnl_krw": -102992,
+    "pnl_pct": -7.45,
+    "hold_days": 1,
+    "gap": false
+   },
+   {
+    "code": "039980",
+    "name": "Polaris AI Corp.",
+    "group": "Information Technology Services",
+    "pattern": "cup_handle",
+    "patterns": [
+     "triangle",
+     "cup_handle"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-12-08",
+    "entry_date": "2026-12-09",
+    "entry": 5466.35,
+    "stop": 5083.71,
+    "exit_date": "2026-12-09",
+    "exit": 5068.45,
+    "why": "stop",
+    "shares": 251,
+    "pnl_krw": -102177,
     "pnl_pct": -7.45,
     "hold_days": 1,
     "gap": false
