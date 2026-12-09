@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "cost_pct": 0.25,
  "method": "월말(달의 마지막 거래일) 종가로 판단하고 다음 달에 보유. 순위용 수익률은 close[m]/close[m-L]-1 만 사용(미래 자료 없음). GEM: 공격 자산 중 점수 1등이 현금(BIL) 점수보다 높으면 그 자산, 아니면 AGG. DM 4자산: 공격 4개 중 12개월 1등이 현금보다 높으면 그 자산, 아니면 TLT(12개월>0) 또는 현금. 복합 점수는 1·3·6·12개월 수익률 평균. BIL 이 없던 달은 현금 수익률 0. 교체 때마다 COST_PCT 를 포트폴리오에서 차감(첫 매수·벤치마크 제외). 모든 전략과 벤치마크를 같은 기간(모든 전략이 판단 가능한 첫 달 ~ 마지막 달)에서 비교. CAGR/변동성은 무위험 수익률 없이 계산.",
  "window": {
@@ -10,56 +10,56 @@
  "data_ranges": {
   "AGG": {
    "first_date": "2006-11-13",
-   "last_date": "2026-12-07",
-   "bars": 5047,
+   "last_date": "2026-12-08",
+   "bars": 5048,
    "first_month": "2006-11",
    "last_month": "2026-12",
    "months": 242
   },
   "BIL": {
    "first_date": "2007-05-30",
-   "last_date": "2026-12-07",
-   "bars": 4913,
+   "last_date": "2026-12-08",
+   "bars": 4914,
    "first_month": "2007-05",
    "last_month": "2026-12",
    "months": 236
   },
   "EFA": {
    "first_date": "2006-11-13",
-   "last_date": "2026-12-07",
-   "bars": 5047,
+   "last_date": "2026-12-08",
+   "bars": 5048,
    "first_month": "2006-11",
    "last_month": "2026-12",
    "months": 242
   },
   "GLD": {
    "first_date": "2006-11-13",
-   "last_date": "2026-12-07",
-   "bars": 5047,
+   "last_date": "2026-12-08",
+   "bars": 5048,
    "first_month": "2006-11",
    "last_month": "2026-12",
    "months": 242
   },
   "QQQ": {
    "first_date": "2006-11-13",
-   "last_date": "2026-12-07",
-   "bars": 5047,
+   "last_date": "2026-12-08",
+   "bars": 5048,
    "first_month": "2006-11",
    "last_month": "2026-12",
    "months": 242
   },
   "SPY": {
    "first_date": "2006-11-13",
-   "last_date": "2026-12-07",
-   "bars": 5047,
+   "last_date": "2026-12-08",
+   "bars": 5048,
    "first_month": "2006-11",
    "last_month": "2026-12",
    "months": 242
   },
   "TLT": {
    "first_date": "2006-11-13",
-   "last_date": "2026-12-07",
-   "bars": 5047,
+   "last_date": "2026-12-08",
+   "bars": 5048,
    "first_month": "2006-11",
    "last_month": "2026-12",
    "months": 242
@@ -73,11 +73,11 @@
     "start": "2007-11",
     "end": "2026-12",
     "months": 229,
-    "cagr_pct": 4.8563,
-    "total_return_pct": 147.178,
+    "cagr_pct": 4.8808,
+    "total_return_pct": 148.2817,
     "max_drawdown_pct": -21.5234,
-    "volatility_pct": 12.3255,
-    "cagr_over_vol": 0.394,
+    "volatility_pct": 12.322,
+    "cagr_over_vol": 0.3961,
     "worst_12m_pct": -18.4186,
     "switches": 44,
     "defensive_pct": 20.9607,
@@ -101,7 +101,7 @@
      "2023": 8.6933,
      "2024": 23.3048,
      "2025": 11.7366,
-     "2026": 5.1786
+     "2026": 5.6483
     }
    },
    "last_holdings": [
@@ -126,11 +126,11 @@
     "start": "2007-11",
     "end": "2026-12",
     "months": 229,
-    "cagr_pct": 4.1708,
-    "total_return_pct": 118.0981,
+    "cagr_pct": 4.1674,
+    "total_return_pct": 117.9612,
     "max_drawdown_pct": -26.0673,
-    "volatility_pct": 12.0018,
-    "cagr_over_vol": 0.3475,
+    "volatility_pct": 12.0021,
+    "cagr_over_vol": 0.3472,
     "worst_12m_pct": -23.8419,
     "switches": 48,
     "defensive_pct": 23.5808,
@@ -154,7 +154,7 @@
      "2023": 17.8404,
      "2024": 23.3048,
      "2025": 6.9411,
-     "2026": 0.8985
+     "2026": 0.8352
     }
    },
    "last_holdings": [
@@ -179,11 +179,11 @@
     "start": "2007-11",
     "end": "2026-12",
     "months": 229,
-    "cagr_pct": 5.5708,
-    "total_return_pct": 181.3787,
+    "cagr_pct": 5.5673,
+    "total_return_pct": 181.2021,
     "max_drawdown_pct": -20.1765,
-    "volatility_pct": 11.5269,
-    "cagr_over_vol": 0.4833,
+    "volatility_pct": 11.5273,
+    "cagr_over_vol": 0.483,
     "worst_12m_pct": -19.3502,
     "switches": 52,
     "defensive_pct": 18.7773,
@@ -207,7 +207,7 @@
      "2023": 16.1441,
      "2024": 23.3048,
      "2025": 9.7162,
-     "2026": 5.7217
+     "2026": 5.6553
     }
    },
    "last_holdings": [
@@ -232,11 +232,11 @@
     "start": "2007-11",
     "end": "2026-12",
     "months": 229,
-    "cagr_pct": 12.2096,
-    "total_return_pct": 801.0303,
+    "cagr_pct": 12.2358,
+    "total_return_pct": 805.0535,
     "max_drawdown_pct": -26.4439,
-    "volatility_pct": 17.7599,
-    "cagr_over_vol": 0.6875,
+    "volatility_pct": 17.7567,
+    "cagr_over_vol": 0.6891,
     "worst_12m_pct": -19.5036,
     "switches": 54,
     "defensive_pct": 5.6769,
@@ -260,7 +260,7 @@
      "2023": 6.914,
      "2024": 30.9127,
      "2025": 63.2673,
-     "2026": -0.4445
+     "2026": -0.0
     }
    },
    "last_holdings": [
@@ -285,11 +285,11 @@
     "start": "2007-11",
     "end": "2026-12",
     "months": 229,
-    "cagr_pct": 8.6272,
-    "total_return_pct": 385.0935,
+    "cagr_pct": 8.6525,
+    "total_return_pct": 387.2595,
     "max_drawdown_pct": -50.2691,
-    "volatility_pct": 15.618,
-    "cagr_over_vol": 0.5524,
+    "volatility_pct": 15.6147,
+    "cagr_over_vol": 0.5541,
     "worst_12m_pct": -44.7542,
     "switches": 0,
     "defensive_pct": 0.0,
@@ -313,7 +313,7 @@
      "2023": 24.2868,
      "2024": 23.3048,
      "2025": 16.3527,
-     "2026": 5.7514
+     "2026": 6.2236
     }
    },
    "last_holdings": []
@@ -325,11 +325,11 @@
     "start": "2007-11",
     "end": "2026-12",
     "months": 229,
-    "cagr_pct": 5.2456,
-    "total_return_pct": 165.2933,
+    "cagr_pct": 5.2589,
+    "total_return_pct": 165.9341,
     "max_drawdown_pct": -33.9709,
-    "volatility_pct": 10.0157,
-    "cagr_over_vol": 0.5237,
+    "volatility_pct": 10.0137,
+    "cagr_over_vol": 0.5252,
     "worst_12m_pct": -29.9934,
     "switches": 0,
     "defensive_pct": 0.0,
@@ -353,7 +353,7 @@
      "2023": 15.1222,
      "2024": 12.4576,
      "2025": 11.0217,
-     "2026": 1.8442
+     "2026": 2.0902
     }
    },
    "last_holdings": []
@@ -362,27 +362,27 @@
  "signals": {
   "gem_12": {
    "as_of_month": "2026-12",
-   "as_of_date": "2026-12-07",
+   "as_of_date": "2026-12-08",
    "asset": "SPY",
    "scores": {
-    "SPY": 0.0575,
-    "EFA": 0.0572
+    "SPY": 0.0622,
+    "EFA": 0.0575
    },
-   "cash_score": 0.0008,
+   "cash_score": 0.0009,
    "best_risky": "SPY",
    "tlt_12m": null,
    "returns": {
     "SPY": {
-     "12m": 0.0575
+     "12m": 0.0622
     },
     "EFA": {
-     "12m": 0.0572
+     "12m": 0.0575
     },
     "AGG": {
-     "12m": -0.0427
+     "12m": -0.0433
     },
     "BIL": {
-     "12m": 0.0008
+     "12m": 0.0009
     }
    },
    "lookbacks": [
@@ -391,31 +391,31 @@
   },
   "gem_6": {
    "as_of_month": "2026-12",
-   "as_of_date": "2026-12-07",
+   "as_of_date": "2026-12-08",
    "asset": "AGG",
    "scores": {
-    "SPY": -0.0343,
-    "EFA": -0.0227
+    "SPY": -0.03,
+    "EFA": -0.0224
    },
-   "cash_score": -0.0021,
+   "cash_score": -0.002,
    "best_risky": "EFA",
    "tlt_12m": null,
    "returns": {
     "SPY": {
-     "6m": -0.0343,
-     "12m": 0.0575
+     "6m": -0.03,
+     "12m": 0.0622
     },
     "EFA": {
-     "6m": -0.0227,
-     "12m": 0.0572
+     "6m": -0.0224,
+     "12m": 0.0575
     },
     "AGG": {
-     "6m": -0.0339,
-     "12m": -0.0427
+     "6m": -0.0346,
+     "12m": -0.0433
     },
     "BIL": {
-     "6m": -0.0021,
-     "12m": 0.0008
+     "6m": -0.002,
+     "12m": 0.0009
     }
    },
    "lookbacks": [
@@ -424,39 +424,39 @@
   },
   "gem_comp": {
    "as_of_month": "2026-12",
-   "as_of_date": "2026-12-07",
+   "as_of_date": "2026-12-08",
    "asset": "EFA",
    "scores": {
-    "SPY": -0.0118,
-    "EFA": 0.0056
+    "SPY": -0.0074,
+    "EFA": 0.0059
    },
-   "cash_score": -0.0014,
+   "cash_score": -0.0013,
    "best_risky": "EFA",
    "tlt_12m": null,
    "returns": {
     "SPY": {
-     "1m": -0.0161,
-     "3m": -0.0544,
-     "6m": -0.0343,
-     "12m": 0.0575
+     "1m": -0.0117,
+     "3m": -0.0502,
+     "6m": -0.03,
+     "12m": 0.0622
     },
     "EFA": {
-     "1m": 0.0109,
-     "3m": -0.0228,
-     "6m": -0.0227,
-     "12m": 0.0572
+     "1m": 0.0112,
+     "3m": -0.0225,
+     "6m": -0.0224,
+     "12m": 0.0575
     },
     "AGG": {
-     "1m": -0.006,
-     "3m": 0.0114,
-     "6m": -0.0339,
-     "12m": -0.0427
+     "1m": -0.0067,
+     "3m": 0.0108,
+     "6m": -0.0346,
+     "12m": -0.0433
     },
     "BIL": {
-     "1m": -0.0024,
-     "3m": -0.0021,
-     "6m": -0.0021,
-     "12m": 0.0008
+     "1m": -0.0023,
+     "3m": -0.002,
+     "6m": -0.002,
+     "12m": 0.0009
     }
    },
    "lookbacks": [
@@ -468,35 +468,35 @@
   },
   "dm_4": {
    "as_of_month": "2026-12",
-   "as_of_date": "2026-12-07",
+   "as_of_date": "2026-12-08",
    "asset": "SPY",
    "scores": {
-    "SPY": 0.0575,
-    "QQQ": 0.0486,
-    "EFA": 0.0572,
-    "GLD": -0.126
+    "SPY": 0.0622,
+    "QQQ": 0.0577,
+    "EFA": 0.0575,
+    "GLD": -0.1305
    },
-   "cash_score": 0.0008,
+   "cash_score": 0.0009,
    "best_risky": "SPY",
    "tlt_12m": null,
    "returns": {
     "SPY": {
-     "12m": 0.0575
+     "12m": 0.0622
     },
     "QQQ": {
-     "12m": 0.0486
+     "12m": 0.0577
     },
     "EFA": {
-     "12m": 0.0572
+     "12m": 0.0575
     },
     "GLD": {
-     "12m": -0.126
+     "12m": -0.1305
     },
     "TLT": {
-     "12m": -0.0749
+     "12m": -0.0778
     },
     "BIL": {
-     "12m": 0.0008
+     "12m": 0.0009
     }
    },
    "lookbacks": [

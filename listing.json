@@ -1,7 +1,7 @@
 {
  "schema": "carrygate-listing/1",
- "date": "2026-12-08",
- "generated_at_kst": "2026-12-08 20:03:11",
+ "date": "2026-12-09",
+ "generated_at_kst": "2026-12-09 17:15:40",
  "method": {
   "notice": "업비트 공지(category=trade) 중 제목에 ('신규 거래지원', '거래지원 안내', '디지털 자산 추가', '원화 마켓 추가', '마켓 추가') 가 있고 ('종료', '유의', '해제', '변경', '이벤트', '입출금', '지연') 가 없는 것. 괄호 안 티커 추출",
   "reaction": "공지 시각(분)의 해외 선물 시가 대비 (5, 15, 60, 240)분 뒤 시가 수익률(%), 60분 내 최고가 상승폭"
@@ -9,8 +9,8 @@
  "notices_seen": 0,
  "markets_krw": 305,
  "market_snapshot_existed": true,
- "listings_seen": 0,
- "new_today": 0,
+ "listings_seen": 1,
+ "new_today": 3,
  "events": [
   {
    "id": 6618,
@@ -602,6 +602,36 @@
    "listed_abroad": false
   },
   {
+   "id": "mkt:KRW-CLEAR:1794933120",
+   "title": "업비트 마켓 목록에 새로 등장: KRW-CLEAR",
+   "time_utc": "2026-11-17T16:32:00Z",
+   "ts": 1794933120,
+   "ticker": "CLEAR",
+   "venue": "hyperliquid",
+   "listed_abroad": false
+  },
+  {
+   "id": "mkt:KRW-CLEAR:1794933120",
+   "title": "업비트 마켓 목록에 새로 등장: KRW-CLEAR",
+   "time_utc": "2026-11-17T16:32:00Z",
+   "ts": 1794933120,
+   "ticker": "CLEAR",
+   "venue": "okx",
+   "listed_abroad": false
+  },
+  {
+   "id": "mkt:KRW-CLEAR:1794933120",
+   "title": "업비트 마켓 목록에 새로 등장: KRW-CLEAR",
+   "time_utc": "2026-11-17T16:32:00Z",
+   "ts": 1794933120,
+   "ticker": "CLEAR",
+   "venue": "upbit",
+   "listed_abroad": true,
+   "post5_pct": -0.58,
+   "post15_pct": -2.319,
+   "maxup60_pct": 0.0
+  },
+  {
    "id": "mkt:KRW-ON:1795496700",
    "title": "업비트 마켓 목록에 새로 등장: KRW-ON",
    "time_utc": "2026-11-24T05:05:00Z",
@@ -785,9 +815,9 @@
   "notices": "fetch failed https://api-manager.upbit.com/api/v1/announcements?os=web&page=1&per_page=20&category=trade : HTTP Error 403: Forbidden"
  },
  "summary": {
-  "notices": 30,
-  "pairs": 72,
-  "with_price": 24,
+  "notices": 31,
+  "pairs": 75,
+  "with_price": 25,
   "by_venue": {
    "hyperliquid": {
     "n": 2,
@@ -814,16 +844,16 @@
     "maxup60_pct": 19.85
    },
    "upbit": {
-    "n": 12,
-    "post5_pct": 74.5,
-    "post5_pos_pct": 66.7,
-    "post15_pct": 41.58,
-    "post15_pos_pct": 75.0,
+    "n": 13,
+    "post5_pct": 68.73,
+    "post5_pos_pct": 61.5,
+    "post15_pct": 38.2,
+    "post15_pos_pct": 69.2,
     "post60_pct": 29.7,
     "post60_pos_pct": 58.3,
     "post240_pct": 21.01,
     "post240_pos_pct": 41.7,
-    "maxup60_pct": 94.96
+    "maxup60_pct": 87.65
    }
   }
  }

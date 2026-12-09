@@ -1,7 +1,7 @@
 {
  "schema": "carrygate-trendline/1",
- "date": "2026-12-08",
- "generated_at_kst": "2026-12-08 20:16",
+ "date": "2026-12-09",
+ "generated_at_kst": "2026-12-09 17:26",
  "rules": {
   "forward_from": "2026-11-19",
   "primary": [
@@ -121,9 +121,9 @@
     "stats": {
      "trades": 35,
      "win_rate_pct": 25.71,
-     "profit_factor": 0.52,
-     "net_pct": -81.72,
-     "avg_pct": -2.33,
+     "profit_factor": 0.51,
+     "net_pct": -82.0,
+     "avg_pct": -2.34,
      "forward": {
       "trades": 0,
       "wins": 0,
@@ -142,8 +142,8 @@
        "trades": 46,
        "win_rate_pct": 43.48,
        "profit_factor": 1.37,
-       "net_pct": 43.41,
-       "avg_pct": 0.94,
+       "net_pct": 44.22,
+       "avg_pct": 0.96,
        "forward": {
         "trades": 0,
         "wins": 0,
@@ -157,39 +157,34 @@
     },
     "대_base": {
      "portfolio": {
-      "forward_trades": [],
-      "stats": {
-       "trades": 18,
-       "win_rate_pct": 22.22,
-       "profit_factor": 1.23,
-       "net_pct": 18.73,
-       "avg_pct": 1.04,
-       "forward": {
-        "trades": 0,
-        "wins": 0,
-        "net_pct": 0,
-        "avg_pct": null,
-        "profit_factor": null
-       }
-      },
-      "open": [
+      "forward_trades": [
        {
         "market": "LINK",
         "entry_date": "2026-12-02",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 12000.0,
-        "why": "open",
-        "days": 6,
-        "r_multiple": -0.98,
-        "mark": 10060.0,
-        "pnl_now": -16.3667,
-        "forward": true,
-        "lower": 11057.8378,
-        "mid": 16320.5068,
-        "upper": 21583.1757,
-        "bars_left": 132
+        "exit": 9810.0,
+        "why": "stop",
+        "days": 7,
+        "pnl": -18.45,
+        "r_multiple": -1.1
        }
-      ]
+      ],
+      "stats": {
+       "trades": 18,
+       "win_rate_pct": 22.22,
+       "profit_factor": 1.31,
+       "net_pct": 23.98,
+       "avg_pct": 1.33,
+       "forward": {
+        "trades": 1,
+        "wins": 0,
+        "net_pct": -18.45,
+        "avg_pct": -18.45,
+        "profit_factor": 0.0
+       }
+      },
+      "open": []
      }
     },
     "중_mid": {
@@ -199,8 +194,8 @@
        "trades": 36,
        "win_rate_pct": 30.56,
        "profit_factor": 0.57,
-       "net_pct": -71.69,
-       "avg_pct": -1.99,
+       "net_pct": -71.97,
+       "avg_pct": -2.0,
        "forward": {
         "trades": 0,
         "wins": 0,
@@ -216,11 +211,11 @@
      "portfolio": {
       "forward_trades": [],
       "stats": {
-       "trades": 18,
-       "win_rate_pct": 16.67,
-       "profit_factor": 0.27,
-       "net_pct": -41.24,
-       "avg_pct": -2.29,
+       "trades": 17,
+       "win_rate_pct": 17.65,
+       "profit_factor": 0.28,
+       "net_pct": -39.45,
+       "avg_pct": -2.32,
        "forward": {
         "trades": 0,
         "wins": 0,
@@ -235,65 +230,65 @@
    },
    "markets": {
     "BTC": {
-     "bar_date": "2026-12-07",
-     "close": 64209000.0,
+     "bar_date": "2026-12-08",
+     "close": 63791000.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-10-02",
       "p2": "2026-11-04",
-      "roof": 100354000.0,
-      "floor": 93094000.0
+      "roof": 100092000.0,
+      "floor": 92832000.0
      }
     },
     "DOGE": {
-     "bar_date": "2026-12-07",
-     "close": 65.9,
+     "bar_date": "2026-12-08",
+     "close": 65.4,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-09-22",
       "p2": "2026-11-05",
-      "roof": 77.3636,
-      "floor": 59.2273
+      "roof": 76.5,
+      "floor": 58.3636
      }
     },
     "ETH": {
-     "bar_date": "2026-12-07",
-     "close": 1956000.0,
+     "bar_date": "2026-12-08",
+     "close": 1928000.0,
      "signal": false,
      "up": null,
      "down": null
     },
     "LINK": {
-     "bar_date": "2026-12-07",
-     "close": 10060.0,
+     "bar_date": "2026-12-08",
+     "close": 9810.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-09-29",
       "p2": "2026-11-27",
-      "roof": 11760.0,
-      "floor": 8320.0
+      "roof": 11620.0,
+      "floor": 8180.0
      }
     },
     "TRX": {
-     "bar_date": "2026-12-07",
-     "close": 361.0,
+     "bar_date": "2026-12-08",
+     "close": 364.0,
      "signal": false,
      "up": null,
      "down": null
     },
     "XRP": {
-     "bar_date": "2026-12-07",
-     "close": 1067.0,
+     "bar_date": "2026-12-08",
+     "close": 1064.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-08-22",
       "p2": "2026-09-23",
-      "roof": 1956.5,
-      "floor": 1427.0
+      "roof": 1953.0,
+      "floor": 1423.5
      }
     }
    },
@@ -320,7 +315,7 @@
      "trades": 37,
      "win_rate_pct": 21.62,
      "profit_factor": 0.37,
-     "net_pct": -142.92,
+     "net_pct": -142.88,
      "avg_pct": -3.86,
      "forward": {
       "trades": 1,
@@ -337,10 +332,10 @@
      "portfolio": {
       "forward_trades": [],
       "stats": {
-       "trades": 62,
-       "win_rate_pct": 30.65,
+       "trades": 61,
+       "win_rate_pct": 31.15,
        "profit_factor": 0.96,
-       "net_pct": -10.17,
+       "net_pct": -9.84,
        "avg_pct": -0.16,
        "forward": {
         "trades": 0,
@@ -372,8 +367,8 @@
        "trades": 15,
        "win_rate_pct": 13.33,
        "profit_factor": 0.16,
-       "net_pct": -92.94,
-       "avg_pct": -6.2,
+       "net_pct": -91.34,
+       "avg_pct": -6.09,
        "forward": {
         "trades": 1,
         "wins": 0,
@@ -386,18 +381,18 @@
        {
         "market": "LINK",
         "entry_date": "2026-12-03",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 8.847,
         "why": "open",
-        "days": 5,
-        "r_multiple": -0.89,
-        "mark": 7.413,
-        "pnl_now": -16.4089,
+        "days": 6,
+        "r_multiple": -0.99,
+        "mark": 7.265,
+        "pnl_now": -18.0818,
         "forward": true,
-        "lower": 8.0581,
-        "mid": 12.1134,
-        "upper": 16.1687,
-        "bars_left": 152
+        "lower": 8.064,
+        "mid": 12.1192,
+        "upper": 16.1745,
+        "bars_left": 151
        }
       ]
      }
@@ -421,7 +416,7 @@
        "trades": 41,
        "win_rate_pct": 26.83,
        "profit_factor": 0.48,
-       "net_pct": -121.02,
+       "net_pct": -120.98,
        "avg_pct": -2.95,
        "forward": {
         "trades": 1,
@@ -457,60 +452,60 @@
    },
    "markets": {
     "BTC": {
-     "bar_date": "2026-12-07",
-     "close": 47394.3,
+     "bar_date": "2026-12-08",
+     "close": 47301.1,
      "signal": false,
      "up": null,
      "down": null
     },
     "DOGE": {
-     "bar_date": "2026-12-07",
-     "close": 0.04854,
+     "bar_date": "2026-12-08",
+     "close": 0.04851,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-09-22",
       "p2": "2026-11-04",
-      "roof": 0.0571,
-      "floor": 0.0424
+      "roof": 0.0565,
+      "floor": 0.0417
      }
     },
     "ETH": {
-     "bar_date": "2026-12-07",
-     "close": 1442.19,
+     "bar_date": "2026-12-08",
+     "close": 1428.62,
      "signal": false,
      "up": null,
      "down": null
     },
     "LINK": {
-     "bar_date": "2026-12-07",
-     "close": 7.413,
+     "bar_date": "2026-12-08",
+     "close": 7.265,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-09-29",
       "p2": "2026-11-27",
-      "roof": 8.6916,
-      "floor": 5.9075
+      "roof": 8.589,
+      "floor": 5.8049
      }
     },
     "TRX": {
-     "bar_date": "2026-12-07",
-     "close": 0.26583,
+     "bar_date": "2026-12-08",
+     "close": 0.26926,
      "signal": false,
      "up": null,
      "down": null
     },
     "XRP": {
-     "bar_date": "2026-12-07",
-     "close": 0.7869,
+     "bar_date": "2026-12-08",
+     "close": 0.7886,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-08-22",
       "p2": "2026-09-23",
-      "roof": 1.5586,
-      "floor": 1.1369
+      "roof": 1.5572,
+      "floor": 1.1356
      }
     }
    },
@@ -525,8 +520,8 @@
      "trades": 229,
      "win_rate_pct": 28.38,
      "profit_factor": 1.14,
-     "net_pct": 140.19,
-     "avg_pct": 0.61,
+     "net_pct": 142.13,
+     "avg_pct": 0.62,
      "forward": {
       "trades": 0,
       "wins": 0,
@@ -539,82 +534,82 @@
      {
       "market": "018260",
       "entry_date": "2026-10-30",
-      "exit_date": "2026-12-07",
+      "exit_date": "2026-12-08",
       "entry": 203000.0,
       "why": "open",
-      "days": 27,
-      "r_multiple": 1.72,
-      "mark": 262000.0,
-      "pnl_now": 28.814,
+      "days": 28,
+      "r_multiple": 2.12,
+      "mark": 275500.0,
+      "pnl_now": 35.4643,
       "forward": false,
-      "lower": 198725.0,
-      "mid": 311212.5,
-      "upper": 423700.0,
-      "bars_left": 57
+      "lower": 199000.0,
+      "mid": 311487.5,
+      "upper": 423975.0,
+      "bars_left": 56
      },
      {
       "market": "034730",
       "entry_date": "2026-10-23",
-      "exit_date": "2026-12-07",
+      "exit_date": "2026-12-08",
       "entry": 455500.0,
       "why": "open",
-      "days": 32,
-      "r_multiple": 1.52,
-      "mark": 582000.0,
-      "pnl_now": 27.5217,
+      "days": 33,
+      "r_multiple": 1.69,
+      "mark": 596000.0,
+      "pnl_now": 30.5952,
       "forward": false,
-      "lower": 426964.9123,
-      "mid": 666179.8246,
-      "upper": 905394.7368,
-      "bars_left": 77
+      "lower": 427166.6667,
+      "mid": 666381.5789,
+      "upper": 905596.4912,
+      "bars_left": 76
      },
      {
       "market": "086790",
       "entry_date": "2026-11-09",
-      "exit_date": "2026-12-07",
+      "exit_date": "2026-12-08",
       "entry": 117500.0,
       "why": "open",
-      "days": 21,
-      "r_multiple": 0.61,
-      "mark": 123600.0,
-      "pnl_now": 4.9415,
+      "days": 22,
+      "r_multiple": 0.92,
+      "mark": 126600.0,
+      "pnl_now": 7.4947,
       "forward": false,
-      "lower": 112217.284,
-      "mid": 129373.4568,
-      "upper": 146529.6296,
-      "bars_left": 52
+      "lower": 112259.2593,
+      "mid": 129415.4321,
+      "upper": 146571.6049,
+      "bars_left": 51
      },
      {
       "market": "096770",
       "entry_date": "2026-12-03",
-      "exit_date": "2026-12-07",
+      "exit_date": "2026-12-08",
       "entry": 97800.0,
       "why": "open",
-      "days": 3,
-      "r_multiple": -0.07,
-      "mark": 96900.0,
-      "pnl_now": -1.1702,
+      "days": 4,
+      "r_multiple": 0.06,
+      "mark": 99100.0,
+      "pnl_now": 1.0792,
       "forward": true,
-      "lower": 89101.9608,
-      "mid": 127505.8824,
-      "upper": 165909.8039,
-      "bars_left": 94
+      "lower": 89114.7059,
+      "mid": 127518.6275,
+      "upper": 165922.549,
+      "bars_left": 93
      },
      {
       "market": "105560",
       "entry_date": "2026-11-05",
-      "exit_date": "2026-12-07",
+      "exit_date": "2026-12-08",
       "entry": 156700.0,
       "why": "open",
-      "days": 23,
-      "r_multiple": -0.48,
-      "mark": 149300.0,
-      "pnl_now": -4.9724,
+      "days": 24,
+      "r_multiple": -0.15,
+      "mark": 154700.0,
+      "pnl_now": -1.5263,
       "forward": false,
-      "lower": 145407.4074,
-      "mid": 170137.037,
-      "upper": 194866.6667,
-      "bars_left": 52
+      "lower": 145411.1111,
+      "mid": 170140.7407,
+      "upper": 194870.3704,
+      "bars_left": 51
      }
     ]
    },
@@ -632,86 +627,81 @@
         "days": 5,
         "pnl": 11.8777,
         "r_multiple": 1.11
+       },
+       {
+        "market": "033780",
+        "entry_date": "2026-12-01",
+        "exit_date": "2026-12-08",
+        "entry": 172700.0,
+        "exit": 168000.0,
+        "why": "stop",
+        "days": 6,
+        "pnl": -2.9715,
+        "r_multiple": -1.2
        }
       ],
       "stats": {
        "trades": 368,
        "win_rate_pct": 36.96,
        "profit_factor": 1.52,
-       "net_pct": 582.46,
-       "avg_pct": 1.58,
+       "net_pct": 585.4,
+       "avg_pct": 1.59,
        "forward": {
-        "trades": 1,
+        "trades": 2,
         "wins": 1,
-        "net_pct": 11.88,
-        "avg_pct": 11.88,
-        "profit_factor": null
+        "net_pct": 8.91,
+        "avg_pct": 4.45,
+        "profit_factor": 4.0
        }
       },
       "open": [
        {
-        "market": "033780",
-        "entry_date": "2026-12-01",
-        "exit_date": "2026-12-07",
-        "entry": 172700.0,
-        "why": "open",
-        "days": 5,
-        "r_multiple": -0.73,
-        "mark": 170000.0,
-        "pnl_now": -1.8134,
-        "forward": true,
-        "lower": 171835.7143,
-        "mid": 187282.1429,
-        "upper": 202728.5714,
-        "bars_left": 25
-       },
-       {
         "market": "207940",
         "entry_date": "2026-12-02",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 1304000.0,
         "why": "open",
-        "days": 4,
-        "r_multiple": 0.54,
-        "mark": 1338000.0,
-        "pnl_now": 2.3574,
+        "days": 5,
+        "r_multiple": 0.99,
+        "mark": 1364000.0,
+        "pnl_now": 4.3512,
         "forward": true,
-        "lower": 1295357.1429,
-        "mid": 1478392.8571,
-        "upper": 1661428.5714,
-        "bars_left": 19
+        "lower": 1299285.7143,
+        "mid": 1482321.4286,
+        "upper": 1665357.1429,
+        "bars_left": 18
        },
        {
         "market": "259960",
         "entry_date": "2026-12-03",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 200500.0,
         "why": "open",
-        "days": 3,
-        "r_multiple": -0.44,
-        "mark": 195900.0,
-        "pnl_now": -2.5443,
+        "days": 4,
+        "r_multiple": -0.28,
+        "mark": 197800.0,
+        "pnl_now": -1.5966,
         "forward": true,
-        "lower": 194587.5,
-        "mid": 216731.25,
-        "upper": 238875.0,
-        "bars_left": 6
+        "lower": 195206.25,
+        "mid": 217350.0,
+        "upper": 239493.75,
+        "bars_left": 5
        },
        {
         "market": "316140",
         "entry_date": "2026-12-01",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 31300.0,
         "why": "open",
-        "days": 5,
-        "r_multiple": 0.57,
-        "mark": 31900.0,
-        "pnl_now": 1.6669,
+        "days": 6,
+        "r_multiple": 2.05,
+        "mark": 33250.0,
+        "pnl_now": 5.98,
         "forward": true,
-        "lower": 31080.2632,
-        "mid": 32830.9211,
-        "upper": 34581.5789,
-        "bars_left": 9
+        "lower": 31165.7895,
+        "mid": 32916.4474,
+        "upper": 34667.1053,
+        "bars_left": 8
        }
       ]
      }
@@ -723,8 +713,8 @@
        "trades": 126,
        "win_rate_pct": 24.6,
        "profit_factor": 0.97,
-       "net_pct": -21.34,
-       "avg_pct": -0.17,
+       "net_pct": -26.01,
+       "avg_pct": -0.21,
        "forward": {
         "trades": 0,
         "wins": 0,
@@ -737,274 +727,274 @@
        {
         "market": "000660",
         "entry_date": "2026-12-07",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 1280000.0,
         "why": "open",
-        "days": 1,
-        "r_multiple": -0.11,
-        "mark": 1234000.0,
-        "pnl_now": -3.8437,
+        "days": 2,
+        "r_multiple": -0.03,
+        "mark": 1270000.0,
+        "pnl_now": -1.0312,
         "forward": true,
-        "lower": 1034965.2174,
-        "mid": 2130910.8696,
-        "upper": 3226856.5217,
-        "bars_left": 224
+        "lower": 1037126.087,
+        "mid": 2133071.7391,
+        "upper": 3229017.3913,
+        "bars_left": 223
        },
        {
         "market": "003550",
         "entry_date": "2026-12-01",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 94700.0,
         "why": "open",
-        "days": 5,
-        "r_multiple": 0.37,
-        "mark": 103200.0,
-        "pnl_now": 8.7257,
+        "days": 6,
+        "r_multiple": 0.58,
+        "mark": 108000.0,
+        "pnl_now": 13.7944,
         "forward": true,
-        "lower": 83010.7438,
-        "mid": 135804.1322,
-        "upper": 188597.5207,
-        "bars_left": 232
+        "lower": 83031.8182,
+        "mid": 135825.2066,
+        "upper": 188618.595,
+        "bars_left": 231
        },
        {
         "market": "005380",
         "entry_date": "2026-10-23",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 294000.0,
         "why": "open",
-        "days": 32,
-        "r_multiple": -0.48,
-        "mark": 268000.0,
-        "pnl_now": -9.0935,
+        "days": 33,
+        "r_multiple": -0.44,
+        "mark": 270500.0,
+        "pnl_now": -8.2432,
         "forward": false,
-        "lower": 299463.1148,
-        "mid": 559329.918,
-        "upper": 819196.7213,
-        "bars_left": 207
+        "lower": 299745.9016,
+        "mid": 559612.7049,
+        "upper": 819479.5082,
+        "bars_left": 206
        },
        {
         "market": "005930",
         "entry_date": "2026-11-17",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 191400.0,
         "why": "open",
-        "days": 15,
-        "r_multiple": -0.2,
-        "mark": 185500.0,
-        "pnl_now": -3.3325,
+        "days": 16,
+        "r_multiple": -0.15,
+        "mark": 187000.0,
+        "pnl_now": -2.5489,
         "forward": false,
-        "lower": 186833.9056,
-        "mid": 301569.3133,
-        "upper": 416304.721,
-        "bars_left": 212
+        "lower": 187197.4249,
+        "mid": 301932.8326,
+        "upper": 416668.2403,
+        "bars_left": 211
        },
        {
         "market": "006400",
         "entry_date": "2026-11-10",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 433000.0,
         "why": "open",
-        "days": 20,
-        "r_multiple": 0.08,
-        "mark": 441500.0,
-        "pnl_now": 1.713,
+        "days": 21,
+        "r_multiple": 0.44,
+        "mark": 474500.0,
+        "pnl_now": 9.3343,
         "forward": false,
-        "lower": 393730.2158,
-        "mid": 601989.2086,
-        "upper": 810248.2014,
-        "bars_left": 51
+        "lower": 394323.741,
+        "mid": 602582.7338,
+        "upper": 810841.7266,
+        "bars_left": 50
        },
        {
         "market": "012330",
         "entry_date": "2026-11-25",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 347500.0,
         "why": "open",
-        "days": 9,
-        "r_multiple": -0.07,
-        "mark": 343000.0,
-        "pnl_now": -1.545,
+        "days": 10,
+        "r_multiple": -0.04,
+        "mark": 345000.0,
+        "pnl_now": -0.9694,
         "forward": true,
-        "lower": 321398.6784,
-        "mid": 580016.5198,
-        "upper": 838634.3612,
-        "bars_left": 197
+        "lower": 321528.6344,
+        "mid": 580146.4758,
+        "upper": 838764.3172,
+        "bars_left": 196
        },
        {
         "market": "018260",
         "entry_date": "2026-10-30",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 203000.0,
         "why": "open",
-        "days": 27,
-        "r_multiple": 1.74,
-        "mark": 262000.0,
-        "pnl_now": 28.814,
+        "days": 28,
+        "r_multiple": 2.14,
+        "mark": 275500.0,
+        "pnl_now": 35.4643,
         "forward": false,
-        "lower": 201504.9587,
-        "mid": 317164.4628,
-        "upper": 432823.9669,
-        "bars_left": 82
+        "lower": 201851.2397,
+        "mid": 317510.7438,
+        "upper": 433170.2479,
+        "bars_left": 81
        },
        {
         "market": "028260",
         "entry_date": "2026-11-25",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 254000.0,
         "why": "open",
-        "days": 9,
-        "r_multiple": 1.73,
-        "mark": 296000.0,
-        "pnl_now": 16.2854,
+        "days": 10,
+        "r_multiple": 2.44,
+        "mark": 313000.0,
+        "pnl_now": 22.9783,
         "forward": true,
-        "lower": 264602.1277,
-        "mid": 428607.4468,
-        "upper": 592612.766,
-        "bars_left": 214
+        "lower": 264821.2766,
+        "mid": 428826.5957,
+        "upper": 592831.9149,
+        "bars_left": 213
        },
        {
         "market": "032830",
         "entry_date": "2026-10-23",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 241500.0,
         "why": "open",
-        "days": 32,
-        "r_multiple": 0.57,
-        "mark": 270500.0,
-        "pnl_now": 11.7583,
+        "days": 33,
+        "r_multiple": 0.68,
+        "mark": 276000.0,
+        "pnl_now": 14.0357,
         "forward": false,
-        "lower": 235299.5392,
-        "mid": 396567.9724,
-        "upper": 557836.4055,
-        "bars_left": 180
+        "lower": 235658.9862,
+        "mid": 396927.4194,
+        "upper": 558195.8525,
+        "bars_left": 179
        },
        {
         "market": "034730",
         "entry_date": "2026-11-18",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 488000.0,
         "why": "open",
-        "days": 14,
-        "r_multiple": 0.86,
-        "mark": 582000.0,
-        "pnl_now": 19.0123,
+        "days": 15,
+        "r_multiple": 0.99,
+        "mark": 596000.0,
+        "pnl_now": 21.8811,
         "forward": false,
-        "lower": 445576.9231,
-        "mid": 713384.6154,
-        "upper": 981192.3077,
-        "bars_left": 187
+        "lower": 446461.5385,
+        "mid": 714269.2308,
+        "upper": 982076.9231,
+        "bars_left": 186
        },
        {
         "market": "055550",
         "entry_date": "2026-11-04",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 85700.0,
         "why": "open",
-        "days": 24,
-        "r_multiple": 0.42,
-        "mark": 88800.0,
-        "pnl_now": 3.3673,
+        "days": 25,
+        "r_multiple": 0.78,
+        "mark": 91200.0,
+        "pnl_now": 6.1677,
         "forward": false,
-        "lower": 83376.9874,
-        "mid": 101156.0669,
-        "upper": 118935.1464,
-        "bars_left": 210
+        "lower": 83417.5732,
+        "mid": 101196.6527,
+        "upper": 118975.7322,
+        "bars_left": 209
        },
        {
         "market": "068270",
         "entry_date": "2026-06-22",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 168400.0,
         "why": "open",
-        "days": 115,
-        "r_multiple": 2.73,
-        "mark": 217500.0,
-        "pnl_now": 28.9068,
+        "days": 116,
+        "r_multiple": 2.84,
+        "mark": 219500.0,
+        "pnl_now": 30.0944,
         "forward": false,
-        "lower": 162584.9766,
-        "mid": 203995.335,
-        "upper": 245405.6934,
-        "bars_left": 108
+        "lower": 162617.9199,
+        "mid": 204028.2783,
+        "upper": 245438.6367,
+        "bars_left": 107
        },
        {
         "market": "069500",
         "entry_date": "2026-11-16",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 83350.0,
         "why": "open",
-        "days": 16,
-        "r_multiple": -0.12,
-        "mark": 81760.0,
-        "pnl_now": -2.1576,
+        "days": 17,
+        "r_multiple": -0.02,
+        "mark": 83250.0,
+        "pnl_now": -0.37,
         "forward": false,
-        "lower": 78491.0515,
-        "mid": 121034.2382,
-        "upper": 163577.4249,
-        "bars_left": 212
+        "lower": 78587.7682,
+        "mid": 121130.9549,
+        "upper": 163674.1416,
+        "bars_left": 211
        },
        {
         "market": "086790",
         "entry_date": "2026-11-04",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 115500.0,
         "why": "open",
-        "days": 24,
-        "r_multiple": 0.98,
-        "mark": 123600.0,
-        "pnl_now": 6.763,
+        "days": 25,
+        "r_multiple": 1.36,
+        "mark": 126600.0,
+        "pnl_now": 9.3604,
         "forward": false,
-        "lower": 114228.9916,
-        "mid": 134764.916,
-        "upper": 155300.8403,
-        "bars_left": 209
+        "lower": 114340.3361,
+        "mid": 134876.2605,
+        "upper": 155412.1849,
+        "bars_left": 208
        },
        {
         "market": "096770",
         "entry_date": "2026-12-03",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 97800.0,
         "why": "open",
-        "days": 3,
-        "r_multiple": -0.07,
-        "mark": 96900.0,
-        "pnl_now": -1.1702,
+        "days": 4,
+        "r_multiple": 0.06,
+        "mark": 99100.0,
+        "pnl_now": 1.0792,
         "forward": true,
-        "lower": 89101.9608,
-        "mid": 127505.8824,
-        "upper": 165909.8039,
-        "bars_left": 94
+        "lower": 89114.7059,
+        "mid": 127518.6275,
+        "upper": 165922.549,
+        "bars_left": 93
        },
        {
         "market": "105560",
         "entry_date": "2026-11-04",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 152500.0,
         "why": "open",
-        "days": 24,
-        "r_multiple": -0.29,
-        "mark": 149300.0,
-        "pnl_now": -2.3484,
+        "days": 25,
+        "r_multiple": 0.15,
+        "mark": 154700.0,
+        "pnl_now": 1.1926,
         "forward": false,
-        "lower": 149020.082,
-        "mid": 178109.8361,
-        "upper": 207199.5902,
-        "bars_left": 215
+        "lower": 149148.3607,
+        "mid": 178238.1148,
+        "upper": 207327.8689,
+        "bars_left": 214
        },
        {
         "market": "316140",
         "entry_date": "2026-10-29",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 29800.0,
         "why": "open",
-        "days": 28,
-        "r_multiple": 0.77,
-        "mark": 31900.0,
-        "pnl_now": 6.797,
+        "days": 29,
+        "r_multiple": 1.29,
+        "mark": 33250.0,
+        "pnl_now": 11.3272,
         "forward": false,
-        "lower": 29101.2658,
-        "mid": 36734.4937,
-        "upper": 44367.7215,
-        "bars_left": 48
+        "lower": 29115.8228,
+        "mid": 36749.0506,
+        "upper": 44382.2785,
+        "bars_left": 47
        }
       ]
      }
@@ -1016,7 +1006,7 @@
        "trades": 257,
        "win_rate_pct": 35.02,
        "profit_factor": 1.0,
-       "net_pct": 1.66,
+       "net_pct": 3.6,
        "avg_pct": 0.01,
        "forward": {
         "trades": 0,
@@ -1030,82 +1020,82 @@
        {
         "market": "018260",
         "entry_date": "2026-10-30",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 203000.0,
         "why": "open",
-        "days": 27,
-        "r_multiple": 1.72,
-        "mark": 262000.0,
-        "pnl_now": 28.814,
+        "days": 28,
+        "r_multiple": 2.12,
+        "mark": 275500.0,
+        "pnl_now": 35.4643,
         "forward": false,
-        "lower": 198725.0,
-        "mid": 311212.5,
-        "upper": 423700.0,
-        "bars_left": 57
+        "lower": 199000.0,
+        "mid": 311487.5,
+        "upper": 423975.0,
+        "bars_left": 56
        },
        {
         "market": "034730",
         "entry_date": "2026-10-23",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 455500.0,
         "why": "open",
-        "days": 32,
-        "r_multiple": 1.52,
-        "mark": 582000.0,
-        "pnl_now": 27.5217,
+        "days": 33,
+        "r_multiple": 1.69,
+        "mark": 596000.0,
+        "pnl_now": 30.5952,
         "forward": false,
-        "lower": 426964.9123,
-        "mid": 666179.8246,
-        "upper": 905394.7368,
-        "bars_left": 77
+        "lower": 427166.6667,
+        "mid": 666381.5789,
+        "upper": 905596.4912,
+        "bars_left": 76
        },
        {
         "market": "086790",
         "entry_date": "2026-11-09",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 117500.0,
         "why": "open",
-        "days": 21,
-        "r_multiple": 0.61,
-        "mark": 123600.0,
-        "pnl_now": 4.9415,
+        "days": 22,
+        "r_multiple": 0.92,
+        "mark": 126600.0,
+        "pnl_now": 7.4947,
         "forward": false,
-        "lower": 112217.284,
-        "mid": 129373.4568,
-        "upper": 146529.6296,
-        "bars_left": 52
+        "lower": 112259.2593,
+        "mid": 129415.4321,
+        "upper": 146571.6049,
+        "bars_left": 51
        },
        {
         "market": "096770",
         "entry_date": "2026-12-03",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 97800.0,
         "why": "open",
-        "days": 3,
-        "r_multiple": -0.07,
-        "mark": 96900.0,
-        "pnl_now": -1.1702,
+        "days": 4,
+        "r_multiple": 0.06,
+        "mark": 99100.0,
+        "pnl_now": 1.0792,
         "forward": true,
-        "lower": 89101.9608,
-        "mid": 127505.8824,
-        "upper": 165909.8039,
-        "bars_left": 94
+        "lower": 89114.7059,
+        "mid": 127518.6275,
+        "upper": 165922.549,
+        "bars_left": 93
        },
        {
         "market": "105560",
         "entry_date": "2026-11-05",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 156700.0,
         "why": "open",
-        "days": 23,
-        "r_multiple": -0.48,
-        "mark": 149300.0,
-        "pnl_now": -4.9724,
+        "days": 24,
+        "r_multiple": -0.15,
+        "mark": 154700.0,
+        "pnl_now": -1.5263,
         "forward": false,
-        "lower": 145407.4074,
-        "mid": 170137.037,
-        "upper": 194866.6667,
-        "bars_left": 52
+        "lower": 145411.1111,
+        "mid": 170140.7407,
+        "upper": 194870.3704,
+        "bars_left": 51
        }
       ]
      }
@@ -1140,7 +1130,7 @@
        "trades": 215,
        "win_rate_pct": 45.12,
        "profit_factor": 1.34,
-       "net_pct": 194.09,
+       "net_pct": 193.41,
        "avg_pct": 0.9,
        "forward": {
         "trades": 2,
@@ -1154,18 +1144,18 @@
        {
         "market": "011200",
         "entry_date": "2026-12-01",
-        "exit_date": "2026-12-07",
+        "exit_date": "2026-12-08",
         "entry": 22750.0,
         "why": "open",
-        "days": 5,
-        "r_multiple": 2.41,
-        "mark": 24500.0,
-        "pnl_now": 7.4423,
+        "days": 6,
+        "r_multiple": 1.77,
+        "mark": 24050.0,
+        "pnl_now": 5.4643,
         "forward": true,
-        "lower": 20217.6087,
-        "mid": 22611.413,
-        "upper": 25005.2174,
-        "bars_left": 74
+        "lower": 20238.587,
+        "mid": 22632.3913,
+        "upper": 25026.1957,
+        "bars_left": 73
        }
       ]
      }
@@ -1173,494 +1163,499 @@
    },
    "markets": {
     "000270": {
-     "bar_date": "2026-12-07",
-     "close": 100000.0,
+     "bar_date": "2026-12-08",
+     "close": 100500.0,
      "signal": false,
      "up": null,
      "down": {
-      "p1": "2026-06-15",
+      "p1": "2026-06-16",
       "p2": "2026-10-20",
-      "roof": 93800.0,
-      "floor": 56205.8824
+      "roof": 93275.0,
+      "floor": 55896.4286
      }
     },
     "000660": {
-     "bar_date": "2026-12-07",
-     "close": 1234000.0,
+     "bar_date": "2026-12-08",
+     "close": 1270000.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-06-25",
       "p2": "2026-10-29",
-      "roof": 1137000.0,
-      "floor": -220666.6667
+      "roof": 1120333.3333,
+      "floor": -237333.3333
      }
     },
     "003550": {
-     "bar_date": "2026-12-07",
-     "close": 103200.0,
+     "bar_date": "2026-12-08",
+     "close": 108000.0,
      "signal": false,
      "up": null,
      "down": null
     },
     "005380": {
-     "bar_date": "2026-12-07",
-     "close": 268000.0,
+     "bar_date": "2026-12-08",
+     "close": 270500.0,
      "signal": false,
      "up": null,
      "down": {
-      "p1": "2026-06-15",
+      "p1": "2026-06-16",
       "p2": "2026-10-29",
-      "roof": 206929.3478,
-      "floor": 4195.6522
+      "roof": 203500.0,
+      "floor": 1571.4286
      }
     },
     "005490": {
-     "bar_date": "2026-12-07",
-     "close": 267000.0,
+     "bar_date": "2026-12-08",
+     "close": 289500.0,
      "signal": false,
      "up": null,
      "down": {
-      "p1": "2026-06-15",
+      "p1": "2026-06-17",
       "p2": "2026-09-01",
-      "roof": 294425.9259,
-      "floor": 198407.4074
+      "roof": 292615.3846,
+      "floor": 196269.2308
      }
     },
     "005930": {
-     "bar_date": "2026-12-07",
-     "close": 185500.0,
+     "bar_date": "2026-12-08",
+     "close": 187000.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-06-19",
       "p2": "2026-10-07",
-      "roof": 224842.4658,
-      "floor": 74679.4521
+      "roof": 223541.0959,
+      "floor": 73378.0822
      }
     },
     "006400": {
-     "bar_date": "2026-12-07",
-     "close": 441500.0,
+     "bar_date": "2026-12-08",
+     "close": 474500.0,
      "signal": false,
      "up": {
       "p1": "2026-07-29",
       "p2": "2026-11-23",
       "p3": "2026-09-01",
-      "lower": 385500.0,
-      "mid": 509000.0,
-      "upper": 632500.0,
+      "lower": 386000.0,
+      "mid": 509500.0,
+      "upper": 633000.0,
       "intact": true,
-      "valid_to_bars_left": 68
+      "valid_to_bars_left": 67
      },
      "down": null
     },
     "009150": {
-     "bar_date": "2026-12-07",
-     "close": 959000.0,
+     "bar_date": "2026-12-08",
+     "close": 968000.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-06-19",
       "p2": "2026-10-07",
-      "roof": 1285904.1096,
-      "floor": 9301.3699
+      "roof": 1276068.4932,
+      "floor": -534.2466
      }
     },
     "010130": {
-     "bar_date": "2026-12-07",
-     "close": 1004000.0,
+     "bar_date": "2026-12-08",
+     "close": 1012000.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-08-25",
       "p2": "2026-11-05",
-      "roof": 821875.0,
-      "floor": 569687.5
+      "roof": 813187.5,
+      "floor": 561000.0
      }
     },
     "011200": {
-     "bar_date": "2026-12-07",
-     "close": 24500.0,
+     "bar_date": "2026-12-08",
+     "close": 24050.0,
      "signal": false,
      "up": {
       "p1": "2026-06-26",
       "p2": "2026-11-11",
       "p3": "2026-10-16",
-      "lower": 20217.6087,
-      "mid": 22611.413,
-      "upper": 25005.2174,
+      "lower": 20238.587,
+      "mid": 22632.3913,
+      "upper": 25026.1957,
       "intact": true,
-      "valid_to_bars_left": 74
+      "valid_to_bars_left": 73
      },
      "down": null
     },
     "012330": {
-     "bar_date": "2026-12-07",
-     "close": 343000.0,
+     "bar_date": "2026-12-08",
+     "close": 345000.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-06-16",
       "p2": "2026-11-24",
-      "roof": 337954.1284,
-      "floor": 138550.4587
+      "roof": 335004.5872,
+      "floor": 135600.9174
      }
     },
     "012450": {
-     "bar_date": "2026-12-07",
-     "close": 709000.0,
+     "bar_date": "2026-12-08",
+     "close": 716000.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-06-17",
       "p2": "2026-08-19",
-      "roof": 1239511.6279,
-      "floor": 764581.3953
+      "roof": 1239302.3256,
+      "floor": 764372.093
      }
     },
     "015760": {
-     "bar_date": "2026-12-07",
-     "close": 25850.0,
+     "bar_date": "2026-12-08",
+     "close": 26750.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-06-17",
       "p2": "2026-11-05",
-      "roof": 29798.9474,
-      "floor": 21313.6842
+      "roof": 29685.2632,
+      "floor": 21200.0
      }
     },
     "017670": {
-     "bar_date": "2026-12-07",
-     "close": 72100.0,
+     "bar_date": "2026-12-08",
+     "close": 72400.0,
      "signal": false,
      "up": null,
      "down": {
-      "p1": "2026-06-15",
-      "p2": "2026-08-24",
-      "roof": 104429.1667,
-      "floor": 73433.3333
+      "p1": "2026-08-24",
+      "p2": "2026-11-16",
+      "roof": 80400.0,
+      "floor": 60562.5
      }
     },
     "018260": {
-     "bar_date": "2026-12-07",
-     "close": 262000.0,
+     "bar_date": "2026-12-08",
+     "close": 275500.0,
      "signal": false,
      "up": null,
      "down": null
     },
     "028260": {
-     "bar_date": "2026-12-07",
-     "close": 296000.0,
+     "bar_date": "2026-12-08",
+     "close": 313000.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-06-25",
       "p2": "2026-10-29",
-      "roof": 261053.5714,
-      "floor": 22619.0476
+      "roof": 258333.3333,
+      "floor": 19898.8095
      }
     },
     "030200": {
-     "bar_date": "2026-12-07",
-     "close": 44900.0,
+     "bar_date": "2026-12-08",
+     "close": 45350.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-07-09",
       "p2": "2026-11-06",
-      "roof": 52823.75,
-      "floor": 43113.75
+      "roof": 52772.5,
+      "floor": 43062.5
      }
     },
     "032830": {
-     "bar_date": "2026-12-07",
-     "close": 270500.0,
+     "bar_date": "2026-12-08",
+     "close": 276000.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-06-19",
       "p2": "2026-11-13",
-      "roof": 223772.7273,
-      "floor": 22000.0
+      "roof": 221227.2727,
+      "floor": 19454.5455
      }
     },
     "033780": {
-     "bar_date": "2026-12-07",
-     "close": 170000.0,
+     "bar_date": "2026-12-08",
+     "close": 168000.0,
      "signal": false,
      "up": {
       "p1": "2026-06-26",
       "p2": "2026-09-09",
       "p3": "2026-07-29",
-      "lower": 170901.9608,
-      "mid": 183961.7647,
-      "upper": 197021.5686,
+      "lower": 170964.7059,
+      "mid": 184024.5098,
+      "upper": 197084.3137,
       "intact": false,
-      "valid_to_bars_left": -8
+      "valid_to_bars_left": -9
      },
      "down": null
     },
     "034020": {
-     "bar_date": "2026-12-07",
-     "close": 49550.0,
+     "bar_date": "2026-12-08",
+     "close": 49700.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-06-18",
       "p2": "2026-09-09",
-      "roof": 78977.193,
-      "floor": 33996.4912
+      "roof": 78715.7895,
+      "floor": 33735.0877
      }
     },
     "034730": {
-     "bar_date": "2026-12-07",
-     "close": 582000.0,
+     "bar_date": "2026-12-08",
+     "close": 596000.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-06-25",
       "p2": "2026-11-13",
-      "roof": 468210.5263,
-      "floor": 121157.8947
+      "roof": 464473.6842,
+      "floor": 117421.0526
      }
     },
     "035420": {
-     "bar_date": "2026-12-07",
-     "close": 161300.0,
+     "bar_date": "2026-12-08",
+     "close": 162900.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-06-16",
       "p2": "2026-08-24",
-      "roof": 188925.5319,
-      "floor": 117504.2553
+      "roof": 188276.5957,
+      "floor": 116855.3191
      }
     },
     "035720": {
-     "bar_date": "2026-12-07",
-     "close": 30850.0,
+     "bar_date": "2026-12-08",
+     "close": 31250.0,
      "signal": false,
      "up": null,
      "down": {
-      "p1": "2026-06-15",
-      "p2": "2026-08-12",
-      "roof": 40974.3902,
-      "floor": 31579.2683
+      "p1": "2026-08-12",
+      "p2": "2026-11-30",
+      "roof": 31331.5068,
+      "floor": 24250.0
      }
     },
     "042660": {
-     "bar_date": "2026-12-07",
-     "close": 48850.0,
+     "bar_date": "2026-12-08",
+     "close": 50500.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-06-17",
       "p2": "2026-09-09",
-      "roof": 39020.6897,
-      "floor": -12172.4138
+      "roof": 38141.3793,
+      "floor": -13051.7241
      }
     },
     "051910": {
-     "bar_date": "2026-12-07",
-     "close": 225000.0,
+     "bar_date": "2026-12-08",
+     "close": 247500.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-06-17",
       "p2": "2026-10-08",
-      "roof": 246263.1579,
-      "floor": 129052.6316
+      "roof": 245184.2105,
+      "floor": 127973.6842
      }
     },
     "055550": {
-     "bar_date": "2026-12-07",
-     "close": 88800.0,
+     "bar_date": "2026-12-08",
+     "close": 91200.0,
      "signal": false,
      "up": null,
      "down": null
     },
     "066570": {
-     "bar_date": "2026-12-07",
-     "close": 150100.0,
+     "bar_date": "2026-12-08",
+     "close": 152100.0,
      "signal": false,
      "up": null,
      "down": {
-      "p1": "2026-06-15",
+      "p1": "2026-06-16",
       "p2": "2026-10-07",
-      "roof": 224909.0909,
-      "floor": 114471.4286
+      "roof": 231210.5263,
+      "floor": 127847.3684
      }
     },
     "068270": {
-     "bar_date": "2026-12-07",
-     "close": 217500.0,
+     "bar_date": "2026-12-08",
+     "close": 219500.0,
      "signal": false,
      "up": {
       "p1": "2026-06-24",
       "p2": "2026-10-13",
       "p3": "2026-08-11",
-      "lower": 181446.5753,
-      "mid": 204569.1781,
-      "upper": 227691.7808,
+      "lower": 181645.2055,
+      "mid": 204767.8082,
+      "upper": 227890.411,
       "intact": true,
-      "valid_to_bars_left": 34
+      "valid_to_bars_left": 33
      },
      "down": null
     },
     "069500": {
-     "bar_date": "2026-12-07",
-     "close": 81760.0,
+     "bar_date": "2026-12-08",
+     "close": 83250.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-06-19",
       "p2": "2026-09-22",
-      "roof": 85542.6923,
-      "floor": 31507.5385
+      "roof": 84960.8462,
+      "floor": 30925.6923
      }
     },
     "086520": {
-     "bar_date": "2026-12-07",
-     "close": 69300.0,
+     "bar_date": "2026-12-08",
+     "close": 75300.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-06-16",
       "p2": "2026-10-06",
-      "roof": 80188.0,
-      "floor": 29608.0
+      "roof": 79804.0,
+      "floor": 29224.0
      }
     },
     "086790": {
-     "bar_date": "2026-12-07",
-     "close": 123600.0,
+     "bar_date": "2026-12-08",
+     "close": 126600.0,
      "signal": false,
      "up": {
       "p1": "2026-06-26",
       "p2": "2026-10-27",
       "p3": "2026-07-16",
-      "lower": 112217.284,
-      "mid": 129373.4568,
-      "upper": 146529.6296,
+      "lower": 112259.2593,
+      "mid": 129415.4321,
+      "upper": 146571.6049,
       "intact": true,
-      "valid_to_bars_left": 52
+      "valid_to_bars_left": 51
      },
      "down": {
       "p1": "2026-07-16",
       "p2": "2026-09-08",
-      "roof": 141166.6667,
-      "floor": 116377.7778
+      "roof": 141152.7778,
+      "floor": 116363.8889
      }
     },
     "096770": {
-     "bar_date": "2026-12-07",
-     "close": 96900.0,
+     "bar_date": "2026-12-08",
+     "close": 99100.0,
      "signal": true,
      "up": {
       "p1": "2026-06-26",
       "p2": "2026-11-25",
       "p3": "2026-10-12",
-      "lower": 89101.9608,
-      "mid": 127505.8824,
-      "upper": 165909.8039,
+      "lower": 89114.7059,
+      "mid": 127518.6275,
+      "upper": 165922.549,
       "intact": true,
-      "valid_to_bars_left": 94
+      "valid_to_bars_left": 93
      },
      "down": null
     },
     "105560": {
-     "bar_date": "2026-12-07",
-     "close": 149300.0,
+     "bar_date": "2026-12-08",
+     "close": 154700.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-07-13",
       "p2": "2026-09-14",
-      "roof": 165030.2326,
-      "floor": 129804.6512
+      "roof": 164732.5581,
+      "floor": 129506.9767
      }
     },
     "196170": {
-     "bar_date": "2026-12-07",
-     "close": 180600.0,
+     "bar_date": "2026-12-08",
+     "close": 183500.0,
      "signal": false,
      "up": null,
-     "down": null
+     "down": {
+      "p1": "2026-08-10",
+      "p2": "2026-12-01",
+      "roof": 189630.2632,
+      "floor": 109367.1053
+     }
     },
     "207940": {
-     "bar_date": "2026-12-07",
-     "close": 1338000.0,
+     "bar_date": "2026-12-08",
+     "close": 1364000.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-08-20",
       "p2": "2026-11-06",
-      "roof": 1550942.3077,
-      "floor": 1102326.9231
+      "roof": 1549653.8462,
+      "floor": 1101038.4615
      }
     },
     "247540": {
-     "bar_date": "2026-12-07",
-     "close": 87100.0,
+     "bar_date": "2026-12-08",
+     "close": 97400.0,
      "signal": false,
      "up": null,
      "down": {
-      "p1": "2026-06-15",
+      "p1": "2026-06-16",
       "p2": "2026-10-08",
-      "roof": 101369.2308,
-      "floor": 25346.1538
+      "roof": 100318.1818,
+      "floor": 23919.4805
      }
     },
     "259960": {
-     "bar_date": "2026-12-07",
-     "close": 195900.0,
+     "bar_date": "2026-12-08",
+     "close": 197800.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-07-30",
       "p2": "2026-11-09",
-      "roof": 215007.4627,
-      "floor": 158189.5522
+      "roof": 214432.8358,
+      "floor": 157614.9254
      }
     },
     "316140": {
-     "bar_date": "2026-12-07",
-     "close": 31900.0,
+     "bar_date": "2026-12-08",
+     "close": 33250.0,
      "signal": false,
      "up": {
       "p1": "2026-06-26",
       "p2": "2026-10-27",
       "p3": "2026-09-18",
-      "lower": 28993.8272,
-      "mid": 33375.0,
-      "upper": 37756.1728,
+      "lower": 29007.4074,
+      "mid": 33388.5802,
+      "upper": 37769.7531,
       "intact": true,
-      "valid_to_bars_left": 52
+      "valid_to_bars_left": 51
      },
      "down": {
       "p1": "2026-09-18",
       "p2": "2026-11-16",
-      "roof": 31498.6486,
-      "floor": 25504.0541
+      "roof": 31391.8919,
+      "floor": 25397.2973
      }
     },
     "329180": {
-     "bar_date": "2026-12-07",
-     "close": 252000.0,
+     "bar_date": "2026-12-08",
+     "close": 260500.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-06-17",
       "p2": "2026-09-11",
-      "roof": 256350.0,
-      "floor": 49233.3333
+      "roof": 252233.3333,
+      "floor": 45116.6667
      }
     },
     "373220": {
-     "bar_date": "2026-12-07",
-     "close": 302000.0,
+     "bar_date": "2026-12-08",
+     "close": 326000.0,
      "signal": false,
      "up": null,
      "down": null
@@ -1669,11 +1664,11 @@
    "signals_today": [
     {
      "market": "096770",
-     "bar_date": "2026-12-07",
-     "close": 96900.0,
-     "lower": 89101.9608,
-     "mid": 127505.8824,
-     "upper": 165909.8039,
+     "bar_date": "2026-12-08",
+     "close": 99100.0,
+     "lower": 89114.7059,
+     "mid": 127518.6275,
+     "upper": 165922.549,
      "plan": "다음 봉 시가 매수 (시가가 손절선 아래거나 상단 이상이면 포기)"
     }
    ]
@@ -1691,8 +1686,8 @@
    "open": 0,
    "signals_today": [],
    "backtest_trades": 35,
-   "backtest_avg_pct": -2.33,
-   "backtest_profit_factor": 0.52
+   "backtest_avg_pct": -2.34,
+   "backtest_profit_factor": 0.51
   },
   "okx": {
    "markets": 6,
@@ -1715,7 +1710,7 @@
     "096770"
    ],
    "backtest_trades": 229,
-   "backtest_avg_pct": 0.61,
+   "backtest_avg_pct": 0.62,
    "backtest_profit_factor": 1.14
   }
  }
