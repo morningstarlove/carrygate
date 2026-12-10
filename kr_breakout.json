@@ -1,6 +1,6 @@
 {
- "date": "2026-12-10",
- "generated_at_utc": "2026-12-10T07:14:39Z",
+ "date": "2026-12-11",
+ "generated_at_utc": "2026-12-10T23:39:25Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -81,9 +81,9 @@
   "bar_errors": 0,
   "stale_codes": 0,
   "by_source": {
-   "yahoo+naver_api": 93,
-   "yahoo+gapfill": 2,
-   "yahoo": 310
+   "naver_api": 1,
+   "yahoo+naver_api+gapfill": 2,
+   "yahoo": 402
   },
   "skipped_days": [
    "2026-10-05"
@@ -97,16 +97,7 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09"
+    "2026-11-26"
    ],
    "493410": [
     "2026-11-16",
@@ -117,16 +108,7 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09"
+    "2026-11-26"
    ]
   },
   "gap_unfilled": 0,
@@ -497,7 +479,7 @@
   ]
  },
  "signal_date": "2026-12-10",
- "signals_frozen": false,
+ "signals_frozen": true,
  "frozen_dates": [
   "2026-10-06",
   "2026-10-07",
@@ -535,7 +517,8 @@
   "2026-11-23",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "variants": {
   "base": {
@@ -548,8 +531,8 @@
    "avg_loss_pct": -7.35,
    "payoff": 3.05,
    "profit_factor": 0.36,
-   "total_return_pct": 6.11,
-   "equity_final": 10611139,
+   "total_return_pct": 6.0,
+   "equity_final": 10600059,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 6.21,
    "skipped": {
@@ -614,7 +597,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 6.11
+    "2026": 6.0
    },
    "open_positions": [
     {
@@ -640,8 +623,8 @@
      "stop": 15670.87,
      "shares": 78,
      "bars_held": 12,
-     "last_close": 19880.0,
-     "unrealized_pct": 17.98
+     "last_close": 19820.0,
+     "unrealized_pct": 17.62
     },
     {
      "code": "125490",
@@ -666,8 +649,8 @@
      "stop": 37591.44,
      "shares": 32,
      "bars_held": 11,
-     "last_close": 72300.0,
-     "unrealized_pct": 78.87
+     "last_close": 72100.0,
+     "unrealized_pct": 78.37
     },
     {
      "code": "316140",
@@ -694,8 +677,8 @@
    "avg_loss_pct": -7.25,
    "payoff": 2.84,
    "profit_factor": 0.19,
-   "total_return_pct": -3.87,
-   "equity_final": 9612839,
+   "total_return_pct": -3.81,
+   "equity_final": 9618559,
    "max_drawdown_pct": 20.82,
    "avg_hold_days": 4.53,
    "skipped": {
@@ -765,7 +748,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -3.87
+    "2026": -3.81
    },
    "open_positions": [
     {
@@ -791,8 +774,8 @@
      "stop": 49158.03,
      "shares": 22,
      "bars_held": 16,
-     "last_close": 82600.0,
-     "unrealized_pct": 56.27
+     "last_close": 83300.0,
+     "unrealized_pct": 57.59
     },
     {
      "code": "319400",
@@ -804,8 +787,8 @@
      "stop": 15670.87,
      "shares": 68,
      "bars_held": 12,
-     "last_close": 19880.0,
-     "unrealized_pct": 17.98
+     "last_close": 19820.0,
+     "unrealized_pct": 17.62
     },
     {
      "code": "263860",
@@ -817,8 +800,8 @@
      "stop": 37591.44,
      "shares": 28,
      "bars_held": 11,
-     "last_close": 72300.0,
-     "unrealized_pct": 78.87
+     "last_close": 72100.0,
+     "unrealized_pct": 78.37
     },
     {
      "code": "069540",
@@ -852,7 +835,7 @@
    "skipped": {
     "gap": 0,
     "limit": 35,
-    "cooldown": 11,
+    "cooldown": 8,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
@@ -947,8 +930,8 @@
    "avg_loss_pct": -7.29,
    "payoff": 3.04,
    "profit_factor": 0.47,
-   "total_return_pct": 8.17,
-   "equity_final": 10817017,
+   "total_return_pct": 8.04,
+   "equity_final": 10804017,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 5.13,
    "skipped": {
@@ -1013,7 +996,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 8.17
+    "2026": 8.04
    },
    "open_positions": [
     {
@@ -1039,8 +1022,8 @@
      "stop": 37591.44,
      "shares": 65,
      "bars_held": 11,
-     "last_close": 72300.0,
-     "unrealized_pct": 78.87
+     "last_close": 72100.0,
+     "unrealized_pct": 78.37
     },
     {
      "code": "316140",
@@ -1067,8 +1050,8 @@
    "avg_loss_pct": -7.33,
    "payoff": 3.17,
    "profit_factor": 0.45,
-   "total_return_pct": -0.93,
-   "equity_final": 9906615,
+   "total_return_pct": -0.98,
+   "equity_final": 9901755,
    "max_drawdown_pct": 9.14,
    "avg_hold_days": 7.38,
    "skipped": {
@@ -1077,7 +1060,7 @@
     "cooldown": 3,
     "size": 0,
     "no_bar": 0,
-    "pattern": 13
+    "pattern": 11
    },
    "by_pattern": {
     "cup_handle": {
@@ -1128,7 +1111,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -0.93
+    "2026": -0.98
    },
    "open_positions": [
     {
@@ -1154,8 +1137,8 @@
      "stop": 15670.87,
      "shares": 81,
      "bars_held": 12,
-     "last_close": 19880.0,
-     "unrealized_pct": 17.98
+     "last_close": 19820.0,
+     "unrealized_pct": 17.62
     },
     {
      "code": "125490",
@@ -2868,28 +2851,6 @@
     "gap": false
    },
    {
-    "code": "263860",
-    "name": "GENIANS, INC.",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-25",
-    "entry_date": "2026-11-26",
-    "entry": 40420.9,
-    "stop": 37591.44,
-    "exit_date": "2026-12-10",
-    "exit": 64306.5,
-    "why": "hold10",
-    "shares": 31,
-    "pnl_krw": 736976,
-    "pnl_pct": 58.81,
-    "hold_days": 10,
-    "gap": false
-   },
-   {
     "code": "192820",
     "name": null,
     "group": "Household/Personal Care",
@@ -2908,6 +2869,28 @@
     "shares": 3,
     "pnl_krw": -182,
     "pnl_pct": -0.02,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
+    "code": "263860",
+    "name": "GENIANS, INC.",
+    "group": "Packaged Software",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-25",
+    "entry_date": "2026-11-26",
+    "entry": 40420.9,
+    "stop": 37591.44,
+    "exit_date": "2026-12-10",
+    "exit": 64306.5,
+    "why": "hold10",
+    "shares": 31,
+    "pnl_krw": 736976,
+    "pnl_pct": 58.81,
     "hold_days": 10,
     "gap": false
    },
