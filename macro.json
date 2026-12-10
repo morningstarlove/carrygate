@@ -1,14 +1,14 @@
 {
  "schema": "carrygate-macro/1",
- "date": "2026-12-09",
- "generated_at_kst": "2026-12-09 20:36:13",
+ "date": "2026-12-10",
+ "generated_at_kst": "2026-12-10 17:15:36",
  "method": {
   "window": "발표 분의 시가를 기준가로, 직전 30분과 직후 (5, 15, 30, 60)분 수익률(bp), 60분 내 최대 상승·하락",
   "baseline": "전날 같은 시각의 30분 변동폭 = 평소 기준",
   "surprise": "실제−예상 의 부호 × 가설 부호({'cpi': -1, 'nfp': -1, 'fomc': -1, 'pce': -1, 'gdp': -1}). 양수면 '가설 방향대로 움직였다'"
  },
  "calendar_last_event_utc": "2026-12-23",
- "calendar_stale": false,
+ "calendar_stale": true,
  "rule_fixed_utc": "2026-10-01T00:00:00Z",
  "events": [
   {
@@ -2418,17 +2418,52 @@
    "previous": 165,
    "surprise": -99,
    "surprise_dir": 1
-  }
- ],
- "new_today": 0,
- "errors": {},
- "skipped": {},
- "upcoming": [
+  },
   {
    "type": "fomc",
    "title": "Fed Interest Rate Decision",
-   "time_utc": "2026-12-09T19:00:00Z"
+   "time_utc": "2026-12-09T19:00:00Z",
+   "ts": 1796842800,
+   "coin": "BTC",
+   "source": "hyperliquid",
+   "forward": true,
+   "pre30_bp": 26.4,
+   "post5_bp": -128.89,
+   "post15_bp": -247.76,
+   "post30_bp": -273.5,
+   "post60_bp": -195.5,
+   "maxup60_bp": 0.2,
+   "maxdown60_bp": -367.61,
+   "base_abs_post30_bp": 29.62,
+   "actual": null,
+   "forecast": 4.25,
+   "previous": null
   },
+  {
+   "type": "fomc",
+   "title": "Fed Interest Rate Decision",
+   "time_utc": "2026-12-09T19:00:00Z",
+   "ts": 1796842800,
+   "coin": "ETH",
+   "source": "hyperliquid",
+   "forward": true,
+   "pre30_bp": 24.52,
+   "post5_bp": -120.31,
+   "post15_bp": -222.12,
+   "post30_bp": -261.78,
+   "post60_bp": -132.87,
+   "maxup60_bp": 0.0,
+   "maxdown60_bp": -325.25,
+   "base_abs_post30_bp": 13.9,
+   "actual": null,
+   "forecast": 4.25,
+   "previous": null
+  }
+ ],
+ "new_today": 2,
+ "errors": {},
+ "skipped": {},
+ "upcoming": [
   {
    "type": "cpi",
    "title": "Inflation Rate YoY",
@@ -2455,14 +2490,14 @@
    "hit_rate_pct": 80.0
   },
   "fomc": {
-   "n": 18,
+   "n": 20,
    "n_surprise": 0,
-   "abs_post30_bp": 54.979,
-   "base_abs_post30_bp": 15.046,
-   "ratio_vs_base": 3.654,
-   "abs_post5_bp": 45.872,
-   "maxup60_bp": 60.654,
-   "maxdown60_bp": -141.868,
+   "abs_post30_bp": 76.245,
+   "base_abs_post30_bp": 15.717,
+   "ratio_vs_base": 4.851,
+   "abs_post5_bp": 53.745,
+   "maxup60_bp": 54.599,
+   "maxdown60_bp": -162.325,
    "signed_post30_bp": null,
    "signed_post60_bp": null,
    "hit_rate_pct": null
@@ -2507,10 +2542,10 @@
    "hit_rate_pct": 100.0
   },
   "all": {
-   "n": 110,
-   "abs_post30_bp": 61.343,
-   "base_abs_post30_bp": 28.094,
-   "ratio_vs_base": 2.184
+   "n": 112,
+   "abs_post30_bp": 65.027,
+   "base_abs_post30_bp": 27.981,
+   "ratio_vs_base": 2.324
   }
  },
  "forward_summary": {
@@ -2528,14 +2563,14 @@
    "hit_rate_pct": null
   },
   "fomc": {
-   "n": 2,
+   "n": 4,
    "n_surprise": 0,
-   "abs_post30_bp": 13.195,
-   "base_abs_post30_bp": 7.295,
-   "ratio_vs_base": 1.809,
-   "abs_post5_bp": 13.26,
-   "maxup60_bp": 81.695,
-   "maxdown60_bp": -20.275,
+   "abs_post30_bp": 140.417,
+   "base_abs_post30_bp": 14.527,
+   "ratio_vs_base": 9.666,
+   "abs_post5_bp": 68.93,
+   "maxup60_bp": 40.898,
+   "maxdown60_bp": -183.353,
    "signed_post30_bp": null,
    "signed_post60_bp": null,
    "hit_rate_pct": null
@@ -2580,12 +2615,12 @@
    "hit_rate_pct": null
   },
   "all": {
-   "n": 18,
-   "abs_post30_bp": 53.558,
-   "base_abs_post30_bp": 30.98,
-   "ratio_vs_base": 1.729
+   "n": 20,
+   "abs_post30_bp": 74.966,
+   "base_abs_post30_bp": 30.058,
+   "ratio_vs_base": 2.494
   }
  },
- "forward_events": 18,
- "forward_pending_surprise": 2
+ "forward_events": 20,
+ "forward_pending_surprise": 4
 }

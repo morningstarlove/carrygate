@@ -1,16 +1,16 @@
 {
  "schema": "carrygate-listing/1",
- "date": "2026-12-09",
- "generated_at_kst": "2026-12-09 20:36:24",
+ "date": "2026-12-10",
+ "generated_at_kst": "2026-12-10 17:16:03",
  "method": {
   "notice": "업비트 공지(category=trade) 중 제목에 ('신규 거래지원', '거래지원 안내', '디지털 자산 추가', '원화 마켓 추가', '마켓 추가') 가 있고 ('종료', '유의', '해제', '변경', '이벤트', '입출금', '지연') 가 없는 것. 괄호 안 티커 추출",
   "reaction": "공지 시각(분)의 해외 선물 시가 대비 (5, 15, 60, 240)분 뒤 시가 수익률(%), 60분 내 최고가 상승폭"
  },
  "notices_seen": 0,
- "markets_krw": 305,
+ "markets_krw": 306,
  "market_snapshot_existed": true,
- "listings_seen": 0,
- "new_today": 0,
+ "listings_seen": 1,
+ "new_today": 3,
  "events": [
   {
    "id": 6618,
@@ -809,15 +809,47 @@
    "post60_pct": -21.393,
    "post240_pct": -21.891,
    "maxup60_pct": 30.846
+  },
+  {
+   "id": "mkt:KRW-IOTX:1796817900",
+   "title": "업비트 마켓 목록에 새로 등장: KRW-IOTX",
+   "time_utc": "2026-12-09T12:05:00Z",
+   "ts": 1796817900,
+   "ticker": "IOTX",
+   "venue": "hyperliquid",
+   "listed_abroad": false
+  },
+  {
+   "id": "mkt:KRW-IOTX:1796817900",
+   "title": "업비트 마켓 목록에 새로 등장: KRW-IOTX",
+   "time_utc": "2026-12-09T12:05:00Z",
+   "ts": 1796817900,
+   "ticker": "IOTX",
+   "venue": "okx",
+   "listed_abroad": false
+  },
+  {
+   "id": "mkt:KRW-IOTX:1796817900",
+   "title": "업비트 마켓 목록에 새로 등장: KRW-IOTX",
+   "time_utc": "2026-12-09T12:05:00Z",
+   "ts": 1796817900,
+   "ticker": "IOTX",
+   "venue": "upbit",
+   "listed_abroad": true,
+   "post5_pct": -17.986,
+   "post15_pct": -23.741,
+   "post60_pct": -52.014,
+   "post240_pct": -52.158,
+   "maxup60_pct": 29.496
   }
  ],
  "errors": {
   "notices": "fetch failed https://api-manager.upbit.com/api/v1/announcements?os=web&page=1&per_page=20&category=trade : HTTP Error 403: Forbidden"
  },
  "summary": {
-  "notices": 31,
-  "pairs": 75,
-  "with_price": 25,
+  "notices": 32,
+  "pairs": 78,
+  "with_price": 26,
   "by_venue": {
    "hyperliquid": {
     "n": 2,
@@ -844,16 +876,16 @@
     "maxup60_pct": 19.85
    },
    "upbit": {
-    "n": 13,
-    "post5_pct": 68.73,
-    "post5_pos_pct": 61.5,
-    "post15_pct": 38.2,
-    "post15_pos_pct": 69.2,
-    "post60_pct": 29.7,
-    "post60_pos_pct": 58.3,
-    "post240_pct": 21.01,
-    "post240_pos_pct": 41.7,
-    "maxup60_pct": 87.65
+    "n": 14,
+    "post5_pct": 62.53,
+    "post5_pos_pct": 57.1,
+    "post15_pct": 33.78,
+    "post15_pos_pct": 64.3,
+    "post60_pct": 23.42,
+    "post60_pos_pct": 53.8,
+    "post240_pct": 15.38,
+    "post240_pos_pct": 38.5,
+    "maxup60_pct": 83.5
    }
   }
  }
