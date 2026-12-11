@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at_utc": "2026-12-10T23:39:25Z",
+ "generated_at_utc": "2026-12-11T07:15:24Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -74,16 +74,16 @@
   }
  },
  "forward": {
-  "days": 47,
+  "days": 48,
   "from": "2026-10-05",
-  "to": "2026-12-10",
-  "codes": 405,
+  "to": "2026-12-11",
+  "codes": 412,
   "bar_errors": 0,
   "stale_codes": 0,
   "by_source": {
-   "naver_api": 1,
-   "yahoo+naver_api+gapfill": 2,
-   "yahoo": 402
+   "yahoo+naver_api": 96,
+   "yahoo": 314,
+   "yahoo+gapfill": 2
   },
   "skipped_days": [
    "2026-10-05"
@@ -97,7 +97,17 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-26"
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
    ],
    "493410": [
     "2026-11-16",
@@ -108,378 +118,60 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-26"
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
    ]
   },
   "gap_unfilled": 0,
   "note": null
  },
  "signals_today": {
-  "base": [
-   {
-    "code": "010170",
-    "name": "Taihan Fiberoptics Co., Ltd",
-    "group": "Electrical Products",
-    "pattern": "cup_handle",
-    "patterns": [
-     "box",
-     "triangle",
-     "flag",
-     "cup_handle"
-    ],
-    "signal_close": 16880.0,
-    "pattern_low": 13700.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 18230 이상이면 포기)",
-    "stop_plan": "max(13700, 진입가×0.93)"
-   },
-   {
-    "code": "006400",
-    "name": "Samsung SDI Co., Ltd",
-    "group": "Electrical Products",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 473000.0,
-    "pattern_low": 418075.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 510840 이상이면 포기)",
-    "stop_plan": "max(418075, 진입가×0.93)"
-   },
-   {
-    "code": "058610",
-    "name": "SPG Co., Ltd",
-    "group": "Electrical Products",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 109200.0,
-    "pattern_low": 88100.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 117936 이상이면 포기)",
-    "stop_plan": "max(88100, 진입가×0.93)"
-   },
-   {
-    "code": "0039P0",
-    "name": "MadUp, Inc.",
-    "group": "Information Technology Services",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 12600.0,
-    "pattern_low": 6770.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 13608 이상이면 포기)",
-    "stop_plan": "max(6770, 진입가×0.93)"
-   }
-  ],
+  "base": [],
   "no_sector": [
    {
-    "code": "010170",
-    "name": "Taihan Fiberoptics Co., Ltd",
+    "code": "160190",
+    "name": "HIGEN RNM Co., Ltd.",
     "group": "Electrical Products",
-    "pattern": "cup_handle",
+    "pattern": "flag",
     "patterns": [
-     "box",
-     "triangle",
-     "flag",
-     "cup_handle"
+     "flag"
     ],
-    "signal_close": 16880.0,
-    "pattern_low": 13700.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 18230 이상이면 포기)",
-    "stop_plan": "max(13700, 진입가×0.93)"
+    "signal_close": 30250.0,
+    "pattern_low": 20600.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 32670 이상이면 포기)",
+    "stop_plan": "max(20600, 진입가×0.93)"
    },
    {
-    "code": "006400",
-    "name": "Samsung SDI Co., Ltd",
-    "group": "Electrical Products",
+    "code": "131290",
+    "name": "TSE Co., Ltd",
+    "group": "Semiconductors",
     "pattern": "triangle",
     "patterns": [
      "triangle"
     ],
-    "signal_close": 473000.0,
-    "pattern_low": 418075.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 510840 이상이면 포기)",
-    "stop_plan": "max(418075, 진입가×0.93)"
-   },
-   {
-    "code": "125490",
-    "name": "Hallacast Co., Ltd.",
-    "group": "Industrial Machinery",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 14500.0,
-    "pattern_low": 11240.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 15660 이상이면 포기)",
-    "stop_plan": "max(11240, 진입가×0.93)"
-   },
-   {
-    "code": "207940",
-    "name": "SAMSUNG BIOLOGICS Co., Ltd.",
-    "group": "Biotechnology",
-    "pattern": "cup_handle",
-    "patterns": [
-     "box",
-     "cup_handle"
-    ],
-    "signal_close": 1460000.0,
-    "pattern_low": 1291000.0,
+    "signal_close": 176500.0,
+    "pattern_low": 151833.33,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 1576800 이상이면 포기)",
-    "stop_plan": "max(1291000, 진입가×0.93)"
-   },
-   {
-    "code": "058610",
-    "name": "SPG Co., Ltd",
-    "group": "Electrical Products",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 109200.0,
-    "pattern_low": 88100.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 117936 이상이면 포기)",
-    "stop_plan": "max(88100, 진입가×0.93)"
-   },
-   {
-    "code": "0039P0",
-    "name": "MadUp, Inc.",
-    "group": "Information Technology Services",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 12600.0,
-    "pattern_low": 6770.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 13608 이상이면 포기)",
-    "stop_plan": "max(6770, 진입가×0.93)"
-   },
-   {
-    "code": "448900",
-    "name": "PIM KOREA Co., Ltd.",
-    "group": "Auto Parts: OEM",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 70300.0,
-    "pattern_low": 52700.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 75924 이상이면 포기)",
-    "stop_plan": "max(52700, 진입가×0.93)"
-   },
-   {
-    "code": "115180",
-    "name": "Qurient Co., Ltd.",
-    "group": "Biotechnology",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 22050.0,
-    "pattern_low": 18570.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 23814 이상이면 포기)",
-    "stop_plan": "max(18570, 진입가×0.93)"
-   },
-   {
-    "code": "039490",
-    "name": "Kiwoom Securities Co., Ltd",
-    "group": "Investment Banks/Brokers",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 238000.0,
-    "pattern_low": 218500.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 257040 이상이면 포기)",
-    "stop_plan": "max(218500, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 190620 이상이면 포기)",
+    "stop_plan": "max(151833, 진입가×0.93)"
    }
   ],
-  "hold_10": [
-   {
-    "code": "010170",
-    "name": "Taihan Fiberoptics Co., Ltd",
-    "group": "Electrical Products",
-    "pattern": "cup_handle",
-    "patterns": [
-     "box",
-     "triangle",
-     "flag",
-     "cup_handle"
-    ],
-    "signal_close": 16880.0,
-    "pattern_low": 13700.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 18230 이상이면 포기)",
-    "stop_plan": "max(13700, 진입가×0.93)"
-   },
-   {
-    "code": "006400",
-    "name": "Samsung SDI Co., Ltd",
-    "group": "Electrical Products",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 473000.0,
-    "pattern_low": 418075.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 510840 이상이면 포기)",
-    "stop_plan": "max(418075, 진입가×0.93)"
-   },
-   {
-    "code": "058610",
-    "name": "SPG Co., Ltd",
-    "group": "Electrical Products",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 109200.0,
-    "pattern_low": 88100.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 117936 이상이면 포기)",
-    "stop_plan": "max(88100, 진입가×0.93)"
-   },
-   {
-    "code": "0039P0",
-    "name": "MadUp, Inc.",
-    "group": "Information Technology Services",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 12600.0,
-    "pattern_low": 6770.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 13608 이상이면 포기)",
-    "stop_plan": "max(6770, 진입가×0.93)"
-   }
-  ],
-  "risk_2": [
-   {
-    "code": "010170",
-    "name": "Taihan Fiberoptics Co., Ltd",
-    "group": "Electrical Products",
-    "pattern": "cup_handle",
-    "patterns": [
-     "box",
-     "triangle",
-     "flag",
-     "cup_handle"
-    ],
-    "signal_close": 16880.0,
-    "pattern_low": 13700.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 18230 이상이면 포기)",
-    "stop_plan": "max(13700, 진입가×0.93)"
-   },
-   {
-    "code": "006400",
-    "name": "Samsung SDI Co., Ltd",
-    "group": "Electrical Products",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 473000.0,
-    "pattern_low": 418075.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 510840 이상이면 포기)",
-    "stop_plan": "max(418075, 진입가×0.93)"
-   },
-   {
-    "code": "125490",
-    "name": "Hallacast Co., Ltd.",
-    "group": "Industrial Machinery",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 14500.0,
-    "pattern_low": 11240.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 15660 이상이면 포기)",
-    "stop_plan": "max(11240, 진입가×0.93)"
-   },
-   {
-    "code": "058610",
-    "name": "SPG Co., Ltd",
-    "group": "Electrical Products",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 109200.0,
-    "pattern_low": 88100.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 117936 이상이면 포기)",
-    "stop_plan": "max(88100, 진입가×0.93)"
-   },
-   {
-    "code": "0039P0",
-    "name": "MadUp, Inc.",
-    "group": "Information Technology Services",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 12600.0,
-    "pattern_low": 6770.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 13608 이상이면 포기)",
-    "stop_plan": "max(6770, 진입가×0.93)"
-   }
-  ],
-  "no_flag": [
-   {
-    "code": "010170",
-    "name": "Taihan Fiberoptics Co., Ltd",
-    "group": "Electrical Products",
-    "pattern": "cup_handle",
-    "patterns": [
-     "box",
-     "triangle",
-     "flag",
-     "cup_handle"
-    ],
-    "signal_close": 16880.0,
-    "pattern_low": 13700.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 18230 이상이면 포기)",
-    "stop_plan": "max(13700, 진입가×0.93)"
-   },
-   {
-    "code": "006400",
-    "name": "Samsung SDI Co., Ltd",
-    "group": "Electrical Products",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 473000.0,
-    "pattern_low": 418075.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 510840 이상이면 포기)",
-    "stop_plan": "max(418075, 진입가×0.93)"
-   }
-  ]
+  "hold_10": [],
+  "risk_2": [],
+  "no_flag": []
  },
- "signal_date": "2026-12-10",
- "signals_frozen": true,
+ "signal_date": "2026-12-11",
+ "signals_frozen": false,
  "frozen_dates": [
   "2026-10-06",
   "2026-10-07",
@@ -531,13 +223,13 @@
    "avg_loss_pct": -7.35,
    "payoff": 3.05,
    "profit_factor": 0.36,
-   "total_return_pct": 6.0,
-   "equity_final": 10600059,
+   "total_return_pct": 3.76,
+   "equity_final": 10375579,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 6.21,
    "skipped": {
     "gap": 1,
-    "limit": 39,
+    "limit": 43,
     "cooldown": 5,
     "size": 1,
     "no_bar": 0,
@@ -597,7 +289,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 6.0
+    "2026": 3.76
    },
    "open_positions": [
     {
@@ -609,9 +301,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 15,
-     "last_close": 145000.0,
-     "unrealized_pct": 2.02
+     "bars_held": 16,
+     "last_close": 142400.0,
+     "unrealized_pct": 0.19
     },
     {
      "code": "319400",
@@ -622,9 +314,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 78,
-     "bars_held": 12,
-     "last_close": 19820.0,
-     "unrealized_pct": 17.62
+     "bars_held": 13,
+     "last_close": 19410.0,
+     "unrealized_pct": 15.19
     },
     {
      "code": "125490",
@@ -635,9 +327,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 116,
-     "bars_held": 12,
-     "last_close": 14500.0,
-     "unrealized_pct": 28.96
+     "bars_held": 13,
+     "last_close": 14850.0,
+     "unrealized_pct": 32.07
     },
     {
      "code": "263860",
@@ -648,9 +340,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 32,
-     "bars_held": 11,
-     "last_close": 72100.0,
-     "unrealized_pct": 78.37
+     "bars_held": 12,
+     "last_close": 68100.0,
+     "unrealized_pct": 68.48
     },
     {
      "code": "316140",
@@ -661,29 +353,29 @@
      "entry": 33048.85,
      "stop": 30735.43,
      "shares": 43,
-     "bars_held": 2,
-     "last_close": 32650.0,
-     "unrealized_pct": -1.21
+     "bars_held": 3,
+     "last_close": 30750.0,
+     "unrealized_pct": -6.96
     }
    ]
   },
   "no_sector": {
    "label": "패턴 돌파만 (업종 동조 없음, 대조군)",
-   "signals": 178,
-   "trades": 32,
-   "wins": 2,
-   "win_rate": 6.25,
-   "avg_win_pct": 21.12,
+   "signals": 180,
+   "trades": 34,
+   "wins": 3,
+   "win_rate": 8.82,
+   "avg_win_pct": 15.35,
    "avg_loss_pct": -7.25,
-   "payoff": 2.84,
-   "profit_factor": 0.19,
-   "total_return_pct": -3.81,
-   "equity_final": 9618559,
+   "payoff": 2.05,
+   "profit_factor": 0.2,
+   "total_return_pct": -7.53,
+   "equity_final": 9247457,
    "max_drawdown_pct": 20.82,
-   "avg_hold_days": 4.53,
+   "avg_hold_days": 5.09,
    "skipped": {
     "gap": 1,
-    "limit": 130,
+    "limit": 138,
     "cooldown": 30,
     "size": 1,
     "no_bar": 0,
@@ -701,14 +393,14 @@
      "pnl_krw": -246194
     },
     "triangle": {
-     "n": 4,
+     "n": 5,
      "wins": 0,
-     "pnl_krw": -401380
+     "pnl_krw": -494249
     },
     "box": {
-     "n": 16,
-     "wins": 1,
-     "pnl_krw": -873638
+     "n": 17,
+     "wins": 2,
+     "pnl_krw": -829544
     }
    },
    "by_sync": {
@@ -718,16 +410,16 @@
      "pnl_krw": -298934
     },
     "none": {
-     "n": 23,
-     "wins": 1,
-     "pnl_krw": -1896766
+     "n": 25,
+     "wins": 2,
+     "pnl_krw": -1945541
     }
    },
    "by_exit": {
     "stop": {
-     "n": 29,
+     "n": 30,
      "wins": 0,
-     "pnl_krw": -2675513
+     "pnl_krw": -2768382
     },
     "low10": {
      "n": 2,
@@ -735,35 +427,22 @@
      "pnl_krw": 49977
     },
     "hold20": {
-     "n": 1,
-     "wins": 1,
-     "pnl_krw": 429836
+     "n": 2,
+     "wins": 2,
+     "pnl_krw": 473930
     }
    },
    "by_year": {
     "2026": {
-     "n": 32,
-     "wins": 2,
-     "pnl_krw": -2195700
+     "n": 34,
+     "wins": 3,
+     "pnl_krw": -2244475
     }
    },
    "yearly_return_pct": {
-    "2026": -3.81
+    "2026": -7.53
    },
    "open_positions": [
-    {
-     "code": "035900",
-     "name": "JYP Entertainment Corp",
-     "group": "Movies/Entertainment",
-     "pattern": "box",
-     "entry_date": "2026-11-13",
-     "entry": 44332.6,
-     "stop": 41229.32,
-     "shares": 26,
-     "bars_held": 20,
-     "last_close": 47350.0,
-     "unrealized_pct": 6.81
-    },
     {
      "code": "437730",
      "name": "Samhyun Co., Ltd.",
@@ -773,9 +452,9 @@
      "entry": 52858.1,
      "stop": 49158.03,
      "shares": 22,
-     "bars_held": 16,
-     "last_close": 83300.0,
-     "unrealized_pct": 57.59
+     "bars_held": 17,
+     "last_close": 81100.0,
+     "unrealized_pct": 53.43
     },
     {
      "code": "319400",
@@ -786,9 +465,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 68,
-     "bars_held": 12,
-     "last_close": 19820.0,
-     "unrealized_pct": 17.62
+     "bars_held": 13,
+     "last_close": 19410.0,
+     "unrealized_pct": 15.19
     },
     {
      "code": "263860",
@@ -799,22 +478,22 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 28,
-     "bars_held": 11,
-     "last_close": 72100.0,
-     "unrealized_pct": 78.37
+     "bars_held": 12,
+     "last_close": 68100.0,
+     "unrealized_pct": 68.48
     },
     {
-     "code": "069540",
-     "name": null,
-     "group": "Semiconductors",
-     "pattern": "triangle",
-     "entry_date": "2026-12-02",
-     "entry": 3756.23,
-     "stop": 3493.3,
-     "shares": 332,
-     "bars_held": 7,
-     "last_close": 3690.0,
-     "unrealized_pct": -1.76
+     "code": "010170",
+     "name": "Taihan Fiberoptics Co., Ltd",
+     "group": "Electrical Products",
+     "pattern": "cup_handle",
+     "entry_date": "2026-12-11",
+     "entry": 16088.12,
+     "stop": 14961.95,
+     "shares": 82,
+     "bars_held": 1,
+     "last_close": 15140.0,
+     "unrealized_pct": -5.89
     }
    ]
   },
@@ -828,13 +507,13 @@
    "avg_loss_pct": -6.29,
    "payoff": 3.17,
    "profit_factor": 0.72,
-   "total_return_pct": -5.11,
-   "equity_final": 9488836,
+   "total_return_pct": -6.63,
+   "equity_final": 9336721,
    "max_drawdown_pct": 12.95,
    "avg_hold_days": 5.37,
    "skipped": {
     "gap": 0,
-    "limit": 35,
+    "limit": 36,
     "cooldown": 8,
     "size": 1,
     "no_bar": 0,
@@ -889,7 +568,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -5.11
+    "2026": -6.63
    },
    "open_positions": [
     {
@@ -901,9 +580,9 @@
      "entry": 33048.85,
      "stop": 30735.43,
      "shares": 42,
-     "bars_held": 2,
-     "last_close": 32650.0,
-     "unrealized_pct": -1.21
+     "bars_held": 3,
+     "last_close": 30750.0,
+     "unrealized_pct": -6.96
     },
     {
      "code": "090710",
@@ -914,9 +593,48 @@
      "entry": 7763.22,
      "stop": 7219.79,
      "shares": 180,
-     "bars_held": 2,
-     "last_close": 7840.0,
-     "unrealized_pct": 0.99
+     "bars_held": 3,
+     "last_close": 7660.0,
+     "unrealized_pct": -1.33
+    },
+    {
+     "code": "010170",
+     "name": "Taihan Fiberoptics Co., Ltd",
+     "group": "Electrical Products",
+     "pattern": "cup_handle",
+     "entry_date": "2026-12-11",
+     "entry": 16088.12,
+     "stop": 14961.95,
+     "shares": 83,
+     "bars_held": 1,
+     "last_close": 15140.0,
+     "unrealized_pct": -5.89
+    },
+    {
+     "code": "006400",
+     "name": "Samsung SDI Co., Ltd",
+     "group": "Electrical Products",
+     "pattern": "triangle",
+     "entry_date": "2026-12-11",
+     "entry": 456365.0,
+     "stop": 424419.45,
+     "shares": 2,
+     "bars_held": 1,
+     "last_close": 453500.0,
+     "unrealized_pct": -0.63
+    },
+    {
+     "code": "0039P0",
+     "name": "MadUp, Inc.",
+     "group": "Information Technology Services",
+     "pattern": "flag",
+     "entry_date": "2026-12-11",
+     "entry": 12276.72,
+     "stop": 11417.35,
+     "shares": 109,
+     "bars_held": 1,
+     "last_close": 12690.0,
+     "unrealized_pct": 3.37
     }
    ]
   },
@@ -930,15 +648,15 @@
    "avg_loss_pct": -7.29,
    "payoff": 3.04,
    "profit_factor": 0.47,
-   "total_return_pct": 8.04,
-   "equity_final": 10804017,
+   "total_return_pct": 3.24,
+   "equity_final": 10324317,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 5.13,
    "skipped": {
     "gap": 1,
     "limit": 0,
     "cooldown": 1,
-    "size": 49,
+    "size": 54,
     "no_bar": 0,
     "pattern": 0
    },
@@ -996,7 +714,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 8.04
+    "2026": 3.24
    },
    "open_positions": [
     {
@@ -1008,9 +726,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 18,
-     "bars_held": 15,
-     "last_close": 145000.0,
-     "unrealized_pct": 2.02
+     "bars_held": 16,
+     "last_close": 142400.0,
+     "unrealized_pct": 0.19
     },
     {
      "code": "263860",
@@ -1021,9 +739,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 65,
-     "bars_held": 11,
-     "last_close": 72100.0,
-     "unrealized_pct": 78.37
+     "bars_held": 12,
+     "last_close": 68100.0,
+     "unrealized_pct": 68.48
     },
     {
      "code": "316140",
@@ -1034,9 +752,9 @@
      "entry": 33048.85,
      "stop": 30735.43,
      "shares": 91,
-     "bars_held": 2,
-     "last_close": 32650.0,
-     "unrealized_pct": -1.21
+     "bars_held": 3,
+     "last_close": 30750.0,
+     "unrealized_pct": -6.96
     }
    ]
   },
@@ -1050,13 +768,13 @@
    "avg_loss_pct": -7.33,
    "payoff": 3.17,
    "profit_factor": 0.45,
-   "total_return_pct": -0.98,
-   "equity_final": 9901755,
+   "total_return_pct": -2.73,
+   "equity_final": 9726898,
    "max_drawdown_pct": 9.14,
    "avg_hold_days": 7.38,
    "skipped": {
     "gap": 1,
-    "limit": 17,
+    "limit": 18,
     "cooldown": 3,
     "size": 0,
     "no_bar": 0,
@@ -1111,7 +829,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -0.98
+    "2026": -2.73
    },
    "open_positions": [
     {
@@ -1123,9 +841,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 15,
-     "last_close": 145000.0,
-     "unrealized_pct": 2.02
+     "bars_held": 16,
+     "last_close": 142400.0,
+     "unrealized_pct": 0.19
     },
     {
      "code": "319400",
@@ -1136,9 +854,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 81,
-     "bars_held": 12,
-     "last_close": 19820.0,
-     "unrealized_pct": 17.62
+     "bars_held": 13,
+     "last_close": 19410.0,
+     "unrealized_pct": 15.19
     },
     {
      "code": "125490",
@@ -1149,9 +867,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 121,
-     "bars_held": 12,
-     "last_close": 14500.0,
-     "unrealized_pct": 28.96
+     "bars_held": 13,
+     "last_close": 14850.0,
+     "unrealized_pct": 32.07
     },
     {
      "code": "316140",
@@ -1162,9 +880,22 @@
      "entry": 33048.85,
      "stop": 30735.43,
      "shares": 41,
-     "bars_held": 2,
-     "last_close": 32650.0,
-     "unrealized_pct": -1.21
+     "bars_held": 3,
+     "last_close": 30750.0,
+     "unrealized_pct": -6.96
+    },
+    {
+     "code": "010170",
+     "name": "Taihan Fiberoptics Co., Ltd",
+     "group": "Electrical Products",
+     "pattern": "cup_handle",
+     "entry_date": "2026-12-11",
+     "entry": 16088.12,
+     "stop": 14961.95,
+     "shares": 87,
+     "bars_held": 1,
+     "last_close": 15140.0,
+     "unrealized_pct": -5.89
     }
    ]
   }
@@ -2310,6 +2041,50 @@
     "pnl_pct": 35.67,
     "hold_days": 20,
     "gap": false
+   },
+   {
+    "code": "035900",
+    "name": "JYP Entertainment Corp",
+    "group": "Movies/Entertainment",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": null,
+    "signal_date": "2026-11-12",
+    "entry_date": "2026-11-13",
+    "entry": 44332.6,
+    "stop": 41229.32,
+    "exit_date": "2026-12-11",
+    "exit": 46111.25,
+    "why": "hold20",
+    "shares": 26,
+    "pnl_krw": 44094,
+    "pnl_pct": 3.82,
+    "hold_days": 20,
+    "gap": false
+   },
+   {
+    "code": "069540",
+    "name": null,
+    "group": "Semiconductors",
+    "pattern": "triangle",
+    "patterns": [
+     "triangle"
+    ],
+    "sync_by": null,
+    "signal_date": "2026-12-01",
+    "entry_date": "2026-12-02",
+    "entry": 3756.23,
+    "stop": 3493.3,
+    "exit_date": "2026-12-11",
+    "exit": 3482.82,
+    "why": "stop",
+    "shares": 332,
+    "pnl_krw": -92869,
+    "pnl_pct": -7.45,
+    "hold_days": 8,
+    "gap": false
    }
   ],
   "hold_10": [
@@ -2741,7 +2516,7 @@
    },
    {
     "code": "103590",
-    "name": "Iljin Electric Co., Ltd.",
+    "name": null,
     "group": "Electrical Products",
     "pattern": "flag",
     "patterns": [
