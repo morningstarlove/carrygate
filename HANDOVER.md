@@ -127,6 +127,8 @@
 
 **규칙을 바꾸고 싶을 때:** `proposals.md` 에 근거 → 그 트랙 `RULE_FIXED` 새 날짜 → `python verdict.py --lock`. 이 순서 없이 바꾸면 CI 가 막는다(원칙 5).
 
+**2026-12-08 CARRYGATE 전용 스킬 4개 (규칙 변경 없음):** 되풀이되는 절차를 `.claude/skills/` 에 스킬로 고정 — `cg-status`(상태 한 화면), `cg-new-rule`(새 트랙·규칙 사전 등록), `cg-judge`(판단일 절차), `cg-handover`(마무리·인수인계). 세션이 자동으로 고르고, 사용자는 `/cg-status` 처럼 직접 부를 수 있다. 계기: 외부 플러그인(anthropics/knowledge-work-plugins·claude-quickstarts·prompt-eng-interactive-tutorial) 검토 — 회계·API 예제·강의라 설치 안 함. 기록 `docs/sessions/2026-12-08_cg_skills.md`.
+
 **세션 입구:** 루트 `CLAUDE.md`(2026-10-10 부터, 세션 시작마다 자동으로 읽힘 — 읽는 순서·절대 규칙·역할 분담·AI 도구 정책). 이 문서가 원본이고 `CLAUDE.md` 는 요약이다.
 
 **절 지도:** 1절 만든 것(마일스톤별) · 2절 실제로 확인된 사실(실행 로그 근거) · 3절 아직 안 한 것 · 4절 이어서 작업하는 방법 · 5절 원칙 · 작업 기록 `docs/sessions/` · 제안함 `proposals.md`

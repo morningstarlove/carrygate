@@ -29,6 +29,13 @@
 - 워크플로에서 결과를 커밋할 때는 `python push_results.py -m "<메시지>" <경로…>` 를 쓴다(판정 파일을 쓰면 `--verdict`). `git pull --rebase || true; git push` 직접 금지 — 2026-11-03 동시 저장 충돌로 하루 결과 유실.
 - 결과 파일을 현황판 카드로 추가하면 현황판 `FILES` 와 갱신 Routine 프롬프트의 파일 목록 둘 다 고친다. 현황판은 **라이브 버전을 읽고 그 위에** 고친다.
 
+## 전용 스킬 (`.claude/skills/`, 2026-12-08)
+절차가 정해진 일은 스킬을 먼저 부른다. 사용자는 `/이름` 으로 직접 부를 수 있다.
+- `cg-status` — 지금 상태·다음 판정일·사용자 결정 대기를 한 화면으로(읽기 전용).
+- `cg-new-rule` — 새 트랙·규칙·합격선 변경의 사전 등록(제안함 번호 → `RULE_FIXED` → 잠금 → 한 장 카드 → 현황판).
+- `cg-judge` — 판단일에 사전 등록 조건을 숫자에 대입해 성립/탈락을 내리고 세 군데에 기록.
+- `cg-handover` — 시험 → `HANDOVER.md` 0절 → 세션 기록 → 커밋·최종 보고.
+
 ## AI 도구 정책
 - 쓰는 것: Claude Code 세션·Routine·Agent 도구, MCP(TradingView·GitHub), Graft·Agency Agents·Codebase Memory(선택, `bash scripts/install_ai_tools.sh`).
 - **안 쓰는 것:** LangGraph·CrewAI·PydanticAI·Agno·Mastra 등 "AI 가 매 단계 판단하는 앱" 프레임워크. 이유와 재검토 조건은 `docs/AI_FRAMEWORKS_REVIEW.md`. 새 프레임워크·패키지를 들이려면 그 문서 4절 조건에 해당하는지 먼저 적는다.
