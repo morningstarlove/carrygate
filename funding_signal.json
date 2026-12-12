@@ -1,7 +1,7 @@
 {
  "schema": "carrygate-funding-signal/1",
  "date": "2026-12-12",
- "generated_at_kst": "2026-12-12 17:14:29",
+ "generated_at_kst": "2026-12-12 23:56:11",
  "lookback_days": 180,
  "method": {
   "signal": "최근 3일 평균 일간 펀딩(%)의 과거 대비 백분위. ≥90 과열, ≤10 냉각",
@@ -453,7 +453,7 @@
    "signal_today": {
     "date": "2026-12-11",
     "funding_3d_avg_pct": 0.0118,
-    "percentile": 47.9,
+    "percentile": 46.8,
     "state": "중립"
    },
    "venue": "okx",
@@ -522,33 +522,33 @@
      "fwd7_pos_pct": 0.0
     },
     "low": {
-     "n": 8,
-     "fwd1_pct": -0.5394,
-     "fwd1_pos_pct": 50.0,
-     "fwd3_pct": -2.6988,
-     "fwd3_pos_pct": 25.0,
-     "fwd7_pct": -4.0641,
-     "fwd7_pos_pct": 25.0
+     "n": 9,
+     "fwd1_pct": -0.305,
+     "fwd1_pos_pct": 55.6,
+     "fwd3_pct": -2.5603,
+     "fwd3_pos_pct": 22.2,
+     "fwd7_pct": -4.0127,
+     "fwd7_pos_pct": 22.2
     },
     "mid": {
-     "n": 53,
-     "fwd1_pct": -0.8288,
-     "fwd1_pos_pct": 43.4,
-     "fwd3_pct": -2.5129,
-     "fwd3_pos_pct": 21.6,
-     "fwd7_pct": -6.29,
-     "fwd7_pos_pct": 14.9
+     "n": 52,
+     "fwd1_pct": -0.875,
+     "fwd1_pos_pct": 42.3,
+     "fwd3_pct": -2.5341,
+     "fwd3_pos_pct": 22.0,
+     "fwd7_pct": -6.3484,
+     "fwd7_pos_pct": 15.2
     }
    },
    "rule": {
-    "n": 11,
-    "net_sum_pct": -13.5755,
-    "net_avg_pct": -1.2341,
-    "gross_avg_pct": -1.1226,
-    "funding_avg_pct": -0.0115,
-    "win_rate_pct": 45.5,
+    "n": 12,
+    "net_sum_pct": -15.1436,
+    "net_avg_pct": -1.262,
+    "gross_avg_pct": -1.1501,
+    "funding_avg_pct": -0.0118,
+    "win_rate_pct": 41.7,
     "shorts": 3,
-    "longs": 8
+    "longs": 9
    },
    "signal_today": {
     "date": "2026-12-11",
@@ -618,21 +618,21 @@
    "fwd7_pct": -0.6833
   },
   "low": {
-   "n": 176,
-   "fwd1_pct": -0.1395,
-   "fwd3_pct": -1.0585,
-   "fwd7_pct": -2.8366
+   "n": 177,
+   "fwd1_pct": -0.1298,
+   "fwd3_pct": -1.0607,
+   "fwd7_pct": -2.8409
   },
   "mid": {
-   "n": 913,
-   "fwd1_pct": -0.4251,
-   "fwd3_pct": -1.0735,
-   "fwd7_pct": -2.7021
+   "n": 912,
+   "fwd1_pct": -0.4272,
+   "fwd3_pct": -1.0731,
+   "fwd7_pct": -2.7015
   },
   "rule": {
-   "n": 352,
-   "net_avg_pct": -0.4388,
-   "net_sum_pct": -154.454
+   "n": 353,
+   "net_avg_pct": -0.442,
+   "net_sum_pct": -156.0221
   }
  },
  "signals": {
@@ -687,7 +687,7 @@
   "okx:XRP": {
    "date": "2026-12-11",
    "funding_3d_avg_pct": 0.0118,
-   "percentile": 47.9,
+   "percentile": 46.8,
    "state": "중립"
   },
   "okx:TRX": {
@@ -720,6 +720,6 @@
    "okx:BTC",
    "okx:LINK"
   ],
-  "verdict": "과열 뒤 3일 -0.2014% (n=189) vs 냉각 뒤 -1.0585% (n=176) vs 중립 -1.0735%. 규칙 건당 순 -0.4388% (n=352). 오늘 과열 okx:TRX / 냉각 hyperliquid:XRP, hyperliquid:LINK, okx:BTC, okx:LINK"
+  "verdict": "과열 뒤 3일 -0.2014% (n=189) vs 냉각 뒤 -1.0607% (n=177) vs 중립 -1.0731%. 규칙 건당 순 -0.442% (n=353). 오늘 과열 okx:TRX / 냉각 hyperliquid:XRP, hyperliquid:LINK, okx:BTC, okx:LINK"
  }
 }

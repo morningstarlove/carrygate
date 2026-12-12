@@ -1,7 +1,7 @@
 {
   "schema": "carrygate-verdict/1",
-  "date": "2026-12-12",
-  "generated_at_utc": "2026-12-12T08:27:04Z",
+  "date": "2026-12-13",
+  "generated_at_utc": "2026-12-12T15:11:05Z",
   "criteria_sealed": "2026-11-18",
   "tracks": {
     "kr_breakout": {
@@ -251,8 +251,8 @@
     "retest": {
       "rule_fixed": "2026-10-22",
       "status": "NOT_YET",
-      "reason": "순방향 합계 21건: upbit=NOT_YET, okx=NOT_YET",
-      "forward_trades_total": 21,
+      "reason": "순방향 합계 22건: upbit=NOT_YET, okx=NOT_YET",
+      "forward_trades_total": 22,
       "venues": {
         "upbit": {
           "trades": 8,
@@ -303,52 +303,52 @@
           "reason": "순방향 8건 — 최소 20건 전에는 판단하지 않는다"
         },
         "okx": {
-          "trades": 13,
+          "trades": 14,
           "wins": 4,
-          "win_rate_pct": 30.77,
-          "net_pct": 7.4086,
-          "profit_factor": 2.122,
-          "avg_r": 0.58,
-          "backtest_win_rate_pct": 31.7647,
-          "backtest_profit_factor": 1.3332,
-          "backtest_trades": 85,
+          "win_rate_pct": 28.57,
+          "net_pct": 7.1764,
+          "profit_factor": 2.05,
+          "avg_r": 0.52,
+          "backtest_win_rate_pct": 31.3953,
+          "backtest_profit_factor": 1.3243,
+          "backtest_trades": 86,
           "luck": {
-            "expected_wins": 4.13,
+            "expected_wins": 4.4,
             "actual_wins": 4,
-            "z": -0.08
+            "z": -0.23
           },
           "variants": {
             "no_vol": {
-              "trades": 45,
+              "trades": 47,
               "wins": 18,
-              "net_pct": 21.9527,
-              "profit_factor": 2.48
+              "net_pct": 21.2229,
+              "profit_factor": 2.363
             },
             "zone_limit": {
-              "trades": 22,
+              "trades": 23,
               "wins": 8,
-              "net_pct": 3.1513,
-              "profit_factor": 1.322
+              "net_pct": 3.0567,
+              "profit_factor": 1.309
             },
             "target_2r": {
-              "trades": 15,
+              "trades": 16,
               "wins": 5,
-              "net_pct": -2.5126,
-              "profit_factor": 0.692
+              "net_pct": -2.7233,
+              "profit_factor": 0.675
             }
           },
           "warnings": [],
           "interpretation": {
-            "false_pass_pct": 24.27,
-            "miss_pct": 53.98,
+            "false_pass_pct": 23.61,
+            "miss_pct": 55.42,
             "wins_needed": 7,
-            "per_trade_sharpe": 0.13,
-            "min_trades_95": 170,
-            "min_trades_t3": 564,
+            "per_trade_sharpe": 0.12,
+            "min_trades_95": 179,
+            "min_trades_t3": 594,
             "note": "false_pass = 실력 0 규칙이 이 합격선을 넘을 확률, miss = 백테스트만큼 실력이어도 못 넘을 확률, min_trades_95 = 샤프>0 을 95% 확신하는 데 필요한 건수(MinTRL), min_trades_t3 = t>3 기준 건수. PASS = 소액 시험 후보"
           },
           "status": "NOT_YET",
-          "reason": "순방향 13건 — 최소 20건 전에는 판단하지 않는다"
+          "reason": "순방향 14건 — 최소 20건 전에는 판단하지 않는다"
         }
       }
     },
