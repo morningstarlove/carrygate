@@ -1,6 +1,6 @@
 {
- "date": "2026-12-12",
- "generated_at_utc": "2026-12-12T00:00:44Z",
+ "date": "2026-12-14",
+ "generated_at_utc": "2026-12-14T07:14:22Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -74,15 +74,16 @@
   }
  },
  "forward": {
-  "days": 48,
+  "days": 49,
   "from": "2026-10-05",
-  "to": "2026-12-11",
-  "codes": 412,
+  "to": "2026-12-14",
+  "codes": 420,
   "bar_errors": 0,
   "stale_codes": 0,
   "by_source": {
-   "yahoo": 410,
-   "yahoo+naver_api+gapfill": 2
+   "yahoo": 319,
+   "yahoo+gapfill": 2,
+   "yahoo+naver_api": 99
   },
   "skipped_days": [
    "2026-10-05"
@@ -97,7 +98,17 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
    ],
    "493410": [
     "2026-11-16",
@@ -109,50 +120,261 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
    ]
   },
   "gap_unfilled": 0,
   "note": null
  },
  "signals_today": {
-  "base": [],
-  "no_sector": [
+  "base": [
    {
-    "code": "160190",
-    "name": "HIGEN RNM Co., Ltd.",
-    "group": "Electrical Products",
+    "code": "027360",
+    "name": "AJU IB INVESTMENT CO., LTD.",
+    "group": "Investment Managers",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 30250.0,
-    "pattern_low": 20600.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 32670 이상이면 포기)",
-    "stop_plan": "max(20600, 진입가×0.93)"
+    "signal_close": 3950.0,
+    "pattern_low": 2830.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 4266 이상이면 포기)",
+    "stop_plan": "max(2830, 진입가×0.93)"
    },
    {
-    "code": "131290",
-    "name": "TSE Co., Ltd",
-    "group": "Semiconductors",
+    "code": "012860",
+    "name": "MOBASE ELECTRONICS CO., LTD.",
+    "group": "Auto Parts: OEM",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 2690.0,
+    "pattern_low": 2210.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 2905 이상이면 포기)",
+    "stop_plan": "max(2210, 진입가×0.93)"
+   },
+   {
+    "code": "310210",
+    "name": "Voronoi, Inc.",
+    "group": "Pharmaceuticals: Major",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 189400.0,
+    "pattern_low": 141000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 204552 이상이면 포기)",
+    "stop_plan": "max(141000, 진입가×0.93)"
+   }
+  ],
+  "no_sector": [
+   {
+    "code": "003490",
+    "name": "Korean Air Lines Co., Ltd.",
+    "group": "Airlines",
+    "pattern": "triangle",
+    "patterns": [
+     "box",
+     "triangle",
+     "cup_handle"
+    ],
+    "signal_close": 32900.0,
+    "pattern_low": 31503.35,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 35532 이상이면 포기)",
+    "stop_plan": "max(31503, 진입가×0.93)"
+   },
+   {
+    "code": "027360",
+    "name": "AJU IB INVESTMENT CO., LTD.",
+    "group": "Investment Managers",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 3950.0,
+    "pattern_low": 2830.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 4266 이상이면 포기)",
+    "stop_plan": "max(2830, 진입가×0.93)"
+   },
+   {
+    "code": "089590",
+    "name": "JEJUAIR CO., LTD.",
+    "group": "Airlines",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 10610.0,
+    "pattern_low": 7570.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 11459 이상이면 포기)",
+    "stop_plan": "max(7570, 진입가×0.93)"
+   },
+   {
+    "code": "012860",
+    "name": "MOBASE ELECTRONICS CO., LTD.",
+    "group": "Auto Parts: OEM",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 2690.0,
+    "pattern_low": 2210.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 2905 이상이면 포기)",
+    "stop_plan": "max(2210, 진입가×0.93)"
+   },
+   {
+    "code": "310210",
+    "name": "Voronoi, Inc.",
+    "group": "Pharmaceuticals: Major",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 189400.0,
+    "pattern_low": 141000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 204552 이상이면 포기)",
+    "stop_plan": "max(141000, 진입가×0.93)"
+   },
+   {
+    "code": "121600",
+    "name": "Advanced Nano Products Co., Ltd",
+    "group": "Chemicals: Specialty",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 82200.0,
+    "pattern_low": 67700.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 88776 이상이면 포기)",
+    "stop_plan": "max(67700, 진입가×0.93)"
+   },
+   {
+    "code": "200710",
+    "name": "ADTechnology Co., Ltd.",
+    "group": "Miscellaneous",
     "pattern": "triangle",
     "patterns": [
      "triangle"
     ],
-    "signal_close": 176500.0,
-    "pattern_low": 151833.33,
+    "signal_close": 17980.0,
+    "pattern_low": 15122.74,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 190620 이상이면 포기)",
-    "stop_plan": "max(151833, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 19418 이상이면 포기)",
+    "stop_plan": "max(15123, 진입가×0.93)"
    }
   ],
-  "hold_10": [],
-  "risk_2": [],
+  "hold_10": [
+   {
+    "code": "027360",
+    "name": "AJU IB INVESTMENT CO., LTD.",
+    "group": "Investment Managers",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 3950.0,
+    "pattern_low": 2830.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 4266 이상이면 포기)",
+    "stop_plan": "max(2830, 진입가×0.93)"
+   },
+   {
+    "code": "012860",
+    "name": "MOBASE ELECTRONICS CO., LTD.",
+    "group": "Auto Parts: OEM",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 2690.0,
+    "pattern_low": 2210.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 2905 이상이면 포기)",
+    "stop_plan": "max(2210, 진입가×0.93)"
+   },
+   {
+    "code": "310210",
+    "name": "Voronoi, Inc.",
+    "group": "Pharmaceuticals: Major",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 189400.0,
+    "pattern_low": 141000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 204552 이상이면 포기)",
+    "stop_plan": "max(141000, 진입가×0.93)"
+   }
+  ],
+  "risk_2": [
+   {
+    "code": "027360",
+    "name": "AJU IB INVESTMENT CO., LTD.",
+    "group": "Investment Managers",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 3950.0,
+    "pattern_low": 2830.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 4266 이상이면 포기)",
+    "stop_plan": "max(2830, 진입가×0.93)"
+   },
+   {
+    "code": "012860",
+    "name": "MOBASE ELECTRONICS CO., LTD.",
+    "group": "Auto Parts: OEM",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 2690.0,
+    "pattern_low": 2210.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 2905 이상이면 포기)",
+    "stop_plan": "max(2210, 진입가×0.93)"
+   },
+   {
+    "code": "310210",
+    "name": "Voronoi, Inc.",
+    "group": "Pharmaceuticals: Major",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 189400.0,
+    "pattern_low": 141000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 204552 이상이면 포기)",
+    "stop_plan": "max(141000, 진입가×0.93)"
+   }
+  ],
   "no_flag": []
  },
- "signal_date": "2026-12-11",
- "signals_frozen": true,
+ "signal_date": "2026-12-14",
+ "signals_frozen": false,
  "frozen_dates": [
   "2026-10-06",
   "2026-10-07",
@@ -197,18 +419,18 @@
  "variants": {
   "base": {
    "label": "동조 업종 + 패턴 돌파 (기본)",
-   "signals": 69,
-   "trades": 19,
+   "signals": 72,
+   "trades": 20,
    "wins": 2,
-   "win_rate": 10.53,
+   "win_rate": 10.0,
    "avg_win_pct": 23.1,
-   "avg_loss_pct": -7.35,
-   "payoff": 3.05,
-   "profit_factor": 0.36,
-   "total_return_pct": 3.7,
-   "equity_final": 10370119,
+   "avg_loss_pct": -7.36,
+   "payoff": 3.03,
+   "profit_factor": 0.34,
+   "total_return_pct": 5.55,
+   "equity_final": 10555053,
    "max_drawdown_pct": 10.79,
-   "avg_hold_days": 6.21,
+   "avg_hold_days": 6.1,
    "skipped": {
     "gap": 1,
     "limit": 43,
@@ -229,9 +451,9 @@
      "pnl_krw": -177810
     },
     "box": {
-     "n": 8,
+     "n": 9,
      "wins": 1,
-     "pnl_krw": -215479
+     "pnl_krw": -321308
     },
     "triangle": {
      "n": 2,
@@ -241,9 +463,9 @@
    },
    "by_sync": {
     "day": {
-     "n": 18,
+     "n": 19,
      "wins": 2,
-     "pnl_krw": -930264
+     "pnl_krw": -1036093
     },
     "week": {
      "n": 1,
@@ -253,9 +475,9 @@
    },
    "by_exit": {
     "stop": {
-     "n": 17,
+     "n": 18,
      "wins": 0,
-     "pnl_krw": -1607593
+     "pnl_krw": -1713422
     },
     "hold20": {
      "n": 2,
@@ -265,13 +487,13 @@
    },
    "by_year": {
     "2026": {
-     "n": 19,
+     "n": 20,
      "wins": 2,
-     "pnl_krw": -1030771
+     "pnl_krw": -1136600
     }
    },
    "yearly_return_pct": {
-    "2026": 3.7
+    "2026": 5.55
    },
    "open_positions": [
     {
@@ -283,9 +505,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 16,
-     "last_close": 142400.0,
-     "unrealized_pct": 0.19
+     "bars_held": 17,
+     "last_close": 144900.0,
+     "unrealized_pct": 1.95
     },
     {
      "code": "319400",
@@ -296,9 +518,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 78,
-     "bars_held": 13,
-     "last_close": 19340.0,
-     "unrealized_pct": 14.77
+     "bars_held": 14,
+     "last_close": 19200.0,
+     "unrealized_pct": 13.94
     },
     {
      "code": "125490",
@@ -309,9 +531,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 116,
-     "bars_held": 13,
-     "last_close": 14850.0,
-     "unrealized_pct": 32.07
+     "bars_held": 14,
+     "last_close": 14720.0,
+     "unrealized_pct": 30.92
     },
     {
      "code": "263860",
@@ -322,57 +544,44 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 32,
-     "bars_held": 12,
-     "last_close": 68100.0,
-     "unrealized_pct": 68.48
-    },
-    {
-     "code": "316140",
-     "name": "Woori Financial Group, Inc.",
-     "group": "Major Banks",
-     "pattern": "box",
-     "entry_date": "2026-12-09",
-     "entry": 33048.85,
-     "stop": 30735.43,
-     "shares": 43,
-     "bars_held": 3,
-     "last_close": 30750.0,
-     "unrealized_pct": -6.96
+     "bars_held": 13,
+     "last_close": 74200.0,
+     "unrealized_pct": 83.57
     }
    ]
   },
   "no_sector": {
    "label": "패턴 돌파만 (업종 동조 없음, 대조군)",
-   "signals": 180,
-   "trades": 34,
+   "signals": 187,
+   "trades": 36,
    "wins": 3,
-   "win_rate": 8.82,
+   "win_rate": 8.33,
    "avg_win_pct": 15.35,
-   "avg_loss_pct": -7.25,
-   "payoff": 2.05,
-   "profit_factor": 0.2,
-   "total_return_pct": -7.51,
-   "equity_final": 9249297,
+   "avg_loss_pct": -7.27,
+   "payoff": 2.04,
+   "profit_factor": 0.19,
+   "total_return_pct": -7.01,
+   "equity_final": 9299497,
    "max_drawdown_pct": 20.82,
-   "avg_hold_days": 5.09,
+   "avg_hold_days": 4.89,
    "skipped": {
     "gap": 1,
-    "limit": 138,
-    "cooldown": 30,
+    "limit": 139,
+    "cooldown": 31,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
    },
    "by_pattern": {
     "flag": {
-     "n": 9,
+     "n": 10,
      "wins": 1,
-     "pnl_krw": -674488
+     "pnl_krw": -774069
     },
     "cup_handle": {
-     "n": 3,
+     "n": 4,
      "wins": 0,
-     "pnl_krw": -246194
+     "pnl_krw": -344437
     },
     "triangle": {
      "n": 5,
@@ -387,21 +596,21 @@
    },
    "by_sync": {
     "day": {
-     "n": 9,
+     "n": 10,
      "wins": 1,
-     "pnl_krw": -298934
+     "pnl_krw": -397177
     },
     "none": {
-     "n": 25,
+     "n": 26,
      "wins": 2,
-     "pnl_krw": -1945541
+     "pnl_krw": -2045122
     }
    },
    "by_exit": {
     "stop": {
-     "n": 30,
+     "n": 32,
      "wins": 0,
-     "pnl_krw": -2768382
+     "pnl_krw": -2966206
     },
     "low10": {
      "n": 2,
@@ -416,13 +625,13 @@
    },
    "by_year": {
     "2026": {
-     "n": 34,
+     "n": 36,
      "wins": 3,
-     "pnl_krw": -2244475
+     "pnl_krw": -2442299
     }
    },
    "yearly_return_pct": {
-    "2026": -7.51
+    "2026": -7.01
    },
    "open_positions": [
     {
@@ -434,9 +643,9 @@
      "entry": 52858.1,
      "stop": 49158.03,
      "shares": 22,
-     "bars_held": 17,
-     "last_close": 81400.0,
-     "unrealized_pct": 54.0
+     "bars_held": 18,
+     "last_close": 81800.0,
+     "unrealized_pct": 54.75
     },
     {
      "code": "319400",
@@ -447,9 +656,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 68,
-     "bars_held": 13,
-     "last_close": 19340.0,
-     "unrealized_pct": 14.77
+     "bars_held": 14,
+     "last_close": 19200.0,
+     "unrealized_pct": 13.94
     },
     {
      "code": "263860",
@@ -460,43 +669,30 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 28,
-     "bars_held": 12,
-     "last_close": 68100.0,
-     "unrealized_pct": 68.48
-    },
-    {
-     "code": "010170",
-     "name": "Taihan Fiberoptics Co., Ltd",
-     "group": "Electrical Products",
-     "pattern": "cup_handle",
-     "entry_date": "2026-12-11",
-     "entry": 16088.12,
-     "stop": 14961.95,
-     "shares": 82,
-     "bars_held": 1,
-     "last_close": 15140.0,
-     "unrealized_pct": -5.89
+     "bars_held": 13,
+     "last_close": 74200.0,
+     "unrealized_pct": 83.57
     }
    ]
   },
   "hold_10": {
    "label": "동조 + 패턴, 보유 10일",
-   "signals": 69,
-   "trades": 27,
+   "signals": 72,
+   "trades": 29,
    "wins": 5,
-   "win_rate": 18.52,
+   "win_rate": 17.24,
    "avg_win_pct": 20.67,
-   "avg_loss_pct": -6.29,
-   "payoff": 3.17,
-   "profit_factor": 0.72,
-   "total_return_pct": -6.63,
-   "equity_final": 9336721,
+   "avg_loss_pct": -6.39,
+   "payoff": 3.11,
+   "profit_factor": 0.65,
+   "total_return_pct": -6.91,
+   "equity_final": 9309127,
    "max_drawdown_pct": 12.95,
-   "avg_hold_days": 5.37,
+   "avg_hold_days": 5.21,
    "skipped": {
     "gap": 0,
     "limit": 36,
-    "cooldown": 8,
+    "cooldown": 10,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
@@ -508,14 +704,14 @@
      "pnl_krw": -137465
     },
     "cup_handle": {
-     "n": 3,
+     "n": 4,
      "wins": 0,
-     "pnl_krw": -222585
+     "pnl_krw": -322026
     },
     "box": {
-     "n": 10,
+     "n": 11,
      "wins": 3,
-     "pnl_krw": -162737
+     "pnl_krw": -266105
     },
     "triangle": {
      "n": 3,
@@ -525,16 +721,16 @@
    },
    "by_sync": {
     "day": {
-     "n": 27,
+     "n": 29,
      "wins": 5,
-     "pnl_krw": -507814
+     "pnl_krw": -710623
     }
    },
    "by_exit": {
     "stop": {
-     "n": 18,
+     "n": 20,
      "wins": 0,
-     "pnl_krw": -1738869
+     "pnl_krw": -1941678
     },
     "hold10": {
      "n": 9,
@@ -544,28 +740,15 @@
    },
    "by_year": {
     "2026": {
-     "n": 27,
+     "n": 29,
      "wins": 5,
-     "pnl_krw": -507814
+     "pnl_krw": -710623
     }
    },
    "yearly_return_pct": {
-    "2026": -6.63
+    "2026": -6.91
    },
    "open_positions": [
-    {
-     "code": "316140",
-     "name": "Woori Financial Group, Inc.",
-     "group": "Major Banks",
-     "pattern": "box",
-     "entry_date": "2026-12-09",
-     "entry": 33048.85,
-     "stop": 30735.43,
-     "shares": 42,
-     "bars_held": 3,
-     "last_close": 30750.0,
-     "unrealized_pct": -6.96
-    },
     {
      "code": "090710",
      "name": "Hyulim ROBOT Co., Ltd.",
@@ -575,22 +758,9 @@
      "entry": 7763.22,
      "stop": 7219.79,
      "shares": 180,
-     "bars_held": 3,
-     "last_close": 7660.0,
-     "unrealized_pct": -1.33
-    },
-    {
-     "code": "010170",
-     "name": "Taihan Fiberoptics Co., Ltd",
-     "group": "Electrical Products",
-     "pattern": "cup_handle",
-     "entry_date": "2026-12-11",
-     "entry": 16088.12,
-     "stop": 14961.95,
-     "shares": 83,
-     "bars_held": 1,
-     "last_close": 15140.0,
-     "unrealized_pct": -5.89
+     "bars_held": 4,
+     "last_close": 7410.0,
+     "unrealized_pct": -4.55
     },
     {
      "code": "006400",
@@ -601,9 +771,9 @@
      "entry": 456365.0,
      "stop": 424419.45,
      "shares": 2,
-     "bars_held": 1,
-     "last_close": 453500.0,
-     "unrealized_pct": -0.63
+     "bars_held": 2,
+     "last_close": 484500.0,
+     "unrealized_pct": 6.17
     },
     {
      "code": "0039P0",
@@ -614,26 +784,26 @@
      "entry": 12276.72,
      "stop": 11417.35,
      "shares": 109,
-     "bars_held": 1,
-     "last_close": 12690.0,
-     "unrealized_pct": 3.37
+     "bars_held": 2,
+     "last_close": 12530.0,
+     "unrealized_pct": 2.06
     }
    ]
   },
   "risk_2": {
    "label": "동조 + 패턴, 위험 2% (명목 상한 30%)",
-   "signals": 73,
-   "trades": 15,
+   "signals": 76,
+   "trades": 16,
    "wins": 2,
-   "win_rate": 13.33,
+   "win_rate": 12.5,
    "avg_win_pct": 23.1,
-   "avg_loss_pct": -7.29,
-   "payoff": 3.04,
-   "profit_factor": 0.47,
-   "total_return_pct": 3.24,
-   "equity_final": 10324317,
+   "avg_loss_pct": -7.3,
+   "payoff": 2.99,
+   "profit_factor": 0.43,
+   "total_return_pct": 7.51,
+   "equity_final": 10751499,
    "max_drawdown_pct": 16.49,
-   "avg_hold_days": 5.13,
+   "avg_hold_days": 5.06,
    "skipped": {
     "gap": 1,
     "limit": 0,
@@ -654,9 +824,9 @@
      "pnl_krw": -152873
     },
     "box": {
-     "n": 8,
+     "n": 9,
      "wins": 1,
-     "pnl_krw": -480131
+     "pnl_krw": -704095
     },
     "triangle": {
      "n": 1,
@@ -666,9 +836,9 @@
    },
    "by_sync": {
     "day": {
-     "n": 13,
+     "n": 14,
      "wins": 2,
-     "pnl_krw": -966485
+     "pnl_krw": -1190449
     },
     "week": {
      "n": 2,
@@ -678,9 +848,9 @@
    },
    "by_exit": {
     "stop": {
-     "n": 13,
+     "n": 14,
      "wins": 0,
-     "pnl_krw": -2385021
+     "pnl_krw": -2608985
     },
     "hold20": {
      "n": 2,
@@ -690,13 +860,13 @@
    },
    "by_year": {
     "2026": {
-     "n": 15,
+     "n": 16,
      "wins": 2,
-     "pnl_krw": -1269350
+     "pnl_krw": -1493314
     }
    },
    "yearly_return_pct": {
-    "2026": 3.24
+    "2026": 7.51
    },
    "open_positions": [
     {
@@ -708,9 +878,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 18,
-     "bars_held": 16,
-     "last_close": 142400.0,
-     "unrealized_pct": 0.19
+     "bars_held": 17,
+     "last_close": 144900.0,
+     "unrealized_pct": 1.95
     },
     {
      "code": "263860",
@@ -721,57 +891,44 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 65,
-     "bars_held": 12,
-     "last_close": 68100.0,
-     "unrealized_pct": 68.48
-    },
-    {
-     "code": "316140",
-     "name": "Woori Financial Group, Inc.",
-     "group": "Major Banks",
-     "pattern": "box",
-     "entry_date": "2026-12-09",
-     "entry": 33048.85,
-     "stop": 30735.43,
-     "shares": 91,
-     "bars_held": 3,
-     "last_close": 30750.0,
-     "unrealized_pct": -6.96
+     "bars_held": 13,
+     "last_close": 74200.0,
+     "unrealized_pct": 83.57
     }
    ]
   },
   "no_flag": {
    "label": "동조 + 패턴, 깃발형 제외",
    "signals": 40,
-   "trades": 16,
+   "trades": 18,
    "wins": 2,
-   "win_rate": 12.5,
+   "win_rate": 11.11,
    "avg_win_pct": 23.1,
-   "avg_loss_pct": -7.33,
-   "payoff": 3.17,
-   "profit_factor": 0.45,
-   "total_return_pct": -2.79,
-   "equity_final": 9721228,
+   "avg_loss_pct": -7.35,
+   "payoff": 3.15,
+   "profit_factor": 0.39,
+   "total_return_pct": -3.11,
+   "equity_final": 9688671,
    "max_drawdown_pct": 9.14,
-   "avg_hold_days": 7.38,
+   "avg_hold_days": 6.89,
    "skipped": {
     "gap": 1,
     "limit": 18,
     "cooldown": 3,
     "size": 0,
     "no_bar": 0,
-    "pattern": 11
+    "pattern": 14
    },
    "by_pattern": {
     "cup_handle": {
-     "n": 3,
+     "n": 4,
      "wins": 0,
-     "pnl_krw": -308287
+     "pnl_krw": -412520
     },
     "box": {
-     "n": 9,
+     "n": 10,
      "wins": 1,
-     "pnl_krw": -315037
+     "pnl_krw": -415944
     },
     "triangle": {
      "n": 4,
@@ -781,9 +938,9 @@
    },
    "by_sync": {
     "day": {
-     "n": 15,
+     "n": 17,
      "wins": 2,
-     "pnl_krw": -634732
+     "pnl_krw": -839872
     },
     "week": {
      "n": 1,
@@ -793,9 +950,9 @@
    },
    "by_exit": {
     "stop": {
-     "n": 14,
+     "n": 16,
      "wins": 0,
-     "pnl_krw": -1356022
+     "pnl_krw": -1561162
     },
     "hold20": {
      "n": 2,
@@ -805,13 +962,13 @@
    },
    "by_year": {
     "2026": {
-     "n": 16,
+     "n": 18,
      "wins": 2,
-     "pnl_krw": -741521
+     "pnl_krw": -946661
     }
    },
    "yearly_return_pct": {
-    "2026": -2.79
+    "2026": -3.11
    },
    "open_positions": [
     {
@@ -823,9 +980,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 16,
-     "last_close": 142400.0,
-     "unrealized_pct": 0.19
+     "bars_held": 17,
+     "last_close": 144900.0,
+     "unrealized_pct": 1.95
     },
     {
      "code": "319400",
@@ -836,9 +993,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 81,
-     "bars_held": 13,
-     "last_close": 19340.0,
-     "unrealized_pct": 14.77
+     "bars_held": 14,
+     "last_close": 19200.0,
+     "unrealized_pct": 13.94
     },
     {
      "code": "125490",
@@ -849,35 +1006,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 121,
-     "bars_held": 13,
-     "last_close": 14850.0,
-     "unrealized_pct": 32.07
-    },
-    {
-     "code": "316140",
-     "name": "Woori Financial Group, Inc.",
-     "group": "Major Banks",
-     "pattern": "box",
-     "entry_date": "2026-12-09",
-     "entry": 33048.85,
-     "stop": 30735.43,
-     "shares": 41,
-     "bars_held": 3,
-     "last_close": 30750.0,
-     "unrealized_pct": -6.96
-    },
-    {
-     "code": "010170",
-     "name": "Taihan Fiberoptics Co., Ltd",
-     "group": "Electrical Products",
-     "pattern": "cup_handle",
-     "entry_date": "2026-12-11",
-     "entry": 16088.12,
-     "stop": 14961.95,
-     "shares": 87,
-     "bars_held": 1,
-     "last_close": 15140.0,
-     "unrealized_pct": -5.89
+     "bars_held": 14,
+     "last_close": 14720.0,
+     "unrealized_pct": 30.92
     }
    ]
   }
@@ -1267,7 +1398,7 @@
    },
    {
     "code": "016360",
-    "name": null,
+    "name": "Samsung Securities Co., Ltd.",
     "group": "Investment Banks/Brokers",
     "pattern": "box",
     "patterns": [
@@ -1307,6 +1438,28 @@
     "pnl_krw": -107603,
     "pnl_pct": -7.45,
     "hold_days": 1,
+    "gap": false
+   },
+   {
+    "code": "316140",
+    "name": "Woori Financial Group, Inc.",
+    "group": "Major Banks",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-12-08",
+    "entry_date": "2026-12-09",
+    "entry": 33048.85,
+    "stop": 30735.43,
+    "exit_date": "2026-12-14",
+    "exit": 30643.22,
+    "why": "stop",
+    "shares": 43,
+    "pnl_krw": -105829,
+    "pnl_pct": -7.45,
+    "hold_days": 4,
     "gap": false
    }
   ],
@@ -2067,6 +2220,53 @@
     "pnl_pct": -7.45,
     "hold_days": 8,
     "gap": false
+   },
+   {
+    "code": "010170",
+    "name": "Taihan Fiberoptics Co., Ltd",
+    "group": "Electrical Products",
+    "pattern": "cup_handle",
+    "patterns": [
+     "box",
+     "triangle",
+     "flag",
+     "cup_handle"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-12-10",
+    "entry_date": "2026-12-11",
+    "entry": 16088.12,
+    "stop": 14961.95,
+    "exit_date": "2026-12-14",
+    "exit": 14917.07,
+    "why": "stop",
+    "shares": 82,
+    "pnl_krw": -98243,
+    "pnl_pct": -7.45,
+    "hold_days": 2,
+    "gap": false
+   },
+   {
+    "code": "160190",
+    "name": "HIGEN RNM Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "sync_by": null,
+    "signal_date": "2026-12-11",
+    "entry_date": "2026-12-14",
+    "entry": 30390.9,
+    "stop": 28263.54,
+    "exit_date": "2026-12-14",
+    "exit": 28178.75,
+    "why": "stop",
+    "shares": 44,
+    "pnl_krw": -99581,
+    "pnl_pct": -7.45,
+    "hold_days": 1,
+    "gap": false
    }
   ],
   "hold_10": [
@@ -2541,28 +2741,6 @@
     "gap": false
    },
    {
-    "code": "319400",
-    "name": null,
-    "group": "Industrial Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-24",
-    "entry_date": "2026-11-25",
-    "entry": 16850.4,
-    "stop": 15670.87,
-    "exit_date": "2026-12-09",
-    "exit": 19102.52,
-    "why": "hold10",
-    "shares": 76,
-    "pnl_krw": 168574,
-    "pnl_pct": 13.16,
-    "hold_days": 10,
-    "gap": false
-   },
-   {
     "code": "125490",
     "name": "Hallacast Co., Ltd.",
     "group": "Industrial Machinery",
@@ -2581,6 +2759,28 @@
     "shares": 114,
     "pnl_krw": 79679,
     "pnl_pct": 6.22,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
+    "code": "319400",
+    "name": null,
+    "group": "Industrial Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-24",
+    "entry_date": "2026-11-25",
+    "entry": 16850.4,
+    "stop": 15670.87,
+    "exit_date": "2026-12-09",
+    "exit": 19102.52,
+    "why": "hold10",
+    "shares": 76,
+    "pnl_krw": 168574,
+    "pnl_pct": 13.16,
     "hold_days": 10,
     "gap": false
    },
@@ -2671,6 +2871,53 @@
     "pnl_krw": -102539,
     "pnl_pct": -7.45,
     "hold_days": 1,
+    "gap": false
+   },
+   {
+    "code": "316140",
+    "name": "Woori Financial Group, Inc.",
+    "group": "Major Banks",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-12-08",
+    "entry_date": "2026-12-09",
+    "entry": 33048.85,
+    "stop": 30735.43,
+    "exit_date": "2026-12-14",
+    "exit": 30643.22,
+    "why": "stop",
+    "shares": 42,
+    "pnl_krw": -103368,
+    "pnl_pct": -7.45,
+    "hold_days": 4,
+    "gap": false
+   },
+   {
+    "code": "010170",
+    "name": "Taihan Fiberoptics Co., Ltd",
+    "group": "Electrical Products",
+    "pattern": "cup_handle",
+    "patterns": [
+     "box",
+     "triangle",
+     "flag",
+     "cup_handle"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-12-10",
+    "entry_date": "2026-12-11",
+    "entry": 16088.12,
+    "stop": 14961.95,
+    "exit_date": "2026-12-14",
+    "exit": 14917.07,
+    "why": "stop",
+    "shares": 83,
+    "pnl_krw": -99441,
+    "pnl_pct": -7.45,
+    "hold_days": 2,
     "gap": false
    }
   ],
@@ -2967,7 +3214,7 @@
    },
    {
     "code": "016360",
-    "name": null,
+    "name": "Samsung Securities Co., Ltd.",
     "group": "Investment Banks/Brokers",
     "pattern": "box",
     "patterns": [
@@ -3007,6 +3254,28 @@
     "pnl_krw": -227760,
     "pnl_pct": -7.45,
     "hold_days": 1,
+    "gap": false
+   },
+   {
+    "code": "316140",
+    "name": "Woori Financial Group, Inc.",
+    "group": "Major Banks",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-12-08",
+    "entry_date": "2026-12-09",
+    "entry": 33048.85,
+    "stop": 30735.43,
+    "exit_date": "2026-12-14",
+    "exit": 30643.22,
+    "why": "stop",
+    "shares": 91,
+    "pnl_krw": -223964,
+    "pnl_pct": -7.45,
+    "hold_days": 4,
     "gap": false
    }
   ],
@@ -3283,7 +3552,7 @@
    },
    {
     "code": "016360",
-    "name": null,
+    "name": "Samsung Securities Co., Ltd.",
     "group": "Investment Banks/Brokers",
     "pattern": "box",
     "patterns": [
@@ -3368,6 +3637,53 @@
     "pnl_krw": -102177,
     "pnl_pct": -7.45,
     "hold_days": 1,
+    "gap": false
+   },
+   {
+    "code": "316140",
+    "name": "Woori Financial Group, Inc.",
+    "group": "Major Banks",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-12-08",
+    "entry_date": "2026-12-09",
+    "entry": 33048.85,
+    "stop": 30735.43,
+    "exit_date": "2026-12-14",
+    "exit": 30643.22,
+    "why": "stop",
+    "shares": 41,
+    "pnl_krw": -100907,
+    "pnl_pct": -7.45,
+    "hold_days": 4,
+    "gap": false
+   },
+   {
+    "code": "010170",
+    "name": "Taihan Fiberoptics Co., Ltd",
+    "group": "Electrical Products",
+    "pattern": "cup_handle",
+    "patterns": [
+     "box",
+     "triangle",
+     "flag",
+     "cup_handle"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-12-10",
+    "entry_date": "2026-12-11",
+    "entry": 16088.12,
+    "stop": 14961.95,
+    "exit_date": "2026-12-14",
+    "exit": 14917.07,
+    "why": "stop",
+    "shares": 87,
+    "pnl_krw": -104233,
+    "pnl_pct": -7.45,
+    "hold_days": 2,
     "gap": false
    }
   ]
