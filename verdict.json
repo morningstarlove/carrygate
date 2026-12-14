@@ -1,7 +1,7 @@
 {
   "schema": "carrygate-verdict/1",
   "date": "2026-12-14",
-  "generated_at_utc": "2026-12-14T08:26:54Z",
+  "generated_at_utc": "2026-12-14T14:32:20Z",
   "criteria_sealed": "2026-11-18",
   "tracks": {
     "kr_breakout": {
@@ -155,8 +155,8 @@
     "reversal": {
       "rule_fixed": "2026-10-05",
       "status": "NOT_YET",
-      "reason": "순방향 합계 29건: upbit=NOT_YET, okx=NOT_YET",
-      "forward_trades_total": 29,
+      "reason": "순방향 합계 31건: upbit=NOT_YET, okx=NOT_YET",
+      "forward_trades_total": 31,
       "venues": {
         "upbit": {
           "trades": 13,
@@ -203,40 +203,40 @@
           "reason": "순방향 13건 — 최소 20건 전에는 판단하지 않는다"
         },
         "okx": {
-          "trades": 16,
+          "trades": 18,
           "wins": 0,
           "win_rate_pct": 0.0,
-          "net_pct": -12.7294,
+          "net_pct": -13.3088,
           "profit_factor": 0.0,
-          "avg_r": -0.85,
-          "backtest_win_rate_pct": 28.9308,
-          "backtest_profit_factor": 0.9224,
-          "backtest_trades": 159,
+          "avg_r": -0.79,
+          "backtest_win_rate_pct": 28.5714,
+          "backtest_profit_factor": 0.9144,
+          "backtest_trades": 161,
           "luck": {
-            "expected_wins": 4.63,
+            "expected_wins": 5.14,
             "actual_wins": 0,
-            "z": -2.55
+            "z": -2.68
           },
           "variants": {
             "no_vol": {
-              "trades": 28,
+              "trades": 29,
               "wins": 0,
-              "net_pct": -17.9684,
+              "net_pct": -18.4637,
               "profit_factor": 0.0
             },
             "break_entry": {
-              "trades": 18,
+              "trades": 20,
               "wins": 0,
-              "net_pct": -14.753,
+              "net_pct": -15.6212,
               "profit_factor": 0.0
             }
           },
           "warnings": [
-            "운 보정 z -2.55 — 백테스트 승률대로면 4.6승 기대, 실제 0승"
+            "운 보정 z -2.68 — 백테스트 승률대로면 5.1승 기대, 실제 0승"
           ],
           "interpretation": {
-            "false_pass_pct": 24.7,
-            "miss_pct": 80.38,
+            "false_pass_pct": 24.11,
+            "miss_pct": 81.38,
             "wins_needed": 8,
             "per_trade_sharpe": -0.04,
             "min_trades_95": null,
@@ -244,7 +244,7 @@
             "note": "false_pass = 실력 0 규칙이 이 합격선을 넘을 확률, miss = 백테스트만큼 실력이어도 못 넘을 확률, min_trades_95 = 샤프>0 을 95% 확신하는 데 필요한 건수(MinTRL), min_trades_t3 = t>3 기준 건수. PASS = 소액 시험 후보"
           },
           "status": "NOT_YET",
-          "reason": "순방향 16건 — 최소 20건 전에는 판단하지 않는다"
+          "reason": "순방향 18건 — 최소 20건 전에는 판단하지 않는다"
         }
       }
     },
@@ -271,10 +271,10 @@
           },
           "variants": {
             "no_vol": {
-              "trades": 14,
+              "trades": 15,
               "wins": 2,
-              "net_pct": -6.2331,
-              "profit_factor": 0.117
+              "net_pct": -6.9359,
+              "profit_factor": 0.106
             },
             "zone_limit": {
               "trades": 9,
@@ -309,19 +309,19 @@
           "net_pct": 6.767,
           "profit_factor": 1.934,
           "avg_r": 0.46,
-          "backtest_win_rate_pct": 30.2326,
-          "backtest_profit_factor": 1.2832,
-          "backtest_trades": 86,
+          "backtest_win_rate_pct": 31.0345,
+          "backtest_profit_factor": 1.3089,
+          "backtest_trades": 87,
           "luck": {
-            "expected_wins": 4.53,
+            "expected_wins": 4.66,
             "actual_wins": 4,
-            "z": -0.3
+            "z": -0.37
           },
           "variants": {
             "no_vol": {
-              "trades": 48,
+              "trades": 49,
               "wins": 18,
-              "net_pct": 20.4515,
+              "net_pct": 20.4511,
               "profit_factor": 2.252
             },
             "zone_limit": {
@@ -339,12 +339,12 @@
           },
           "warnings": [],
           "interpretation": {
-            "false_pass_pct": 22.2,
-            "miss_pct": 59.91,
+            "false_pass_pct": 23.3,
+            "miss_pct": 56.81,
             "wins_needed": 7,
-            "per_trade_sharpe": 0.11,
-            "min_trades_95": 230,
-            "min_trades_t3": 764,
+            "per_trade_sharpe": 0.12,
+            "min_trades_95": 195,
+            "min_trades_t3": 649,
             "note": "false_pass = 실력 0 규칙이 이 합격선을 넘을 확률, miss = 백테스트만큼 실력이어도 못 넘을 확률, min_trades_95 = 샤프>0 을 95% 확신하는 데 필요한 건수(MinTRL), min_trades_t3 = t>3 기준 건수. PASS = 소액 시험 후보"
           },
           "status": "NOT_YET",

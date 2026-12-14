@@ -1,7 +1,7 @@
 {
  "schema": "carrygate-funding-signal/1",
  "date": "2026-12-14",
- "generated_at_kst": "2026-12-14 17:14:32",
+ "generated_at_kst": "2026-12-14 23:19:55",
  "lookback_days": 180,
  "method": {
   "signal": "최근 3일 평균 일간 펀딩(%)의 과거 대비 백분위. ≥90 과열, ≤10 냉각",
@@ -259,56 +259,6 @@
    "venue": "hyperliquid",
    "coin": "LINK"
   },
-  "hyperliquid:DOGE": {
-   "days": 180,
-   "buckets": {
-    "high": {
-     "n": 30,
-     "fwd1_pct": 0.9528,
-     "fwd1_pos_pct": 53.3,
-     "fwd3_pct": 1.9059,
-     "fwd3_pos_pct": 43.3,
-     "fwd7_pct": 1.2253,
-     "fwd7_pos_pct": 36.7
-    },
-    "low": {
-     "n": 16,
-     "fwd1_pct": -1.1042,
-     "fwd1_pos_pct": 37.5,
-     "fwd3_pct": -3.9952,
-     "fwd3_pos_pct": 25.0,
-     "fwd7_pct": -8.8449,
-     "fwd7_pos_pct": 7.1
-    },
-    "mid": {
-     "n": 103,
-     "fwd1_pct": -0.4124,
-     "fwd1_pos_pct": 47.6,
-     "fwd3_pct": -0.8878,
-     "fwd3_pos_pct": 43.6,
-     "fwd7_pct": -1.3032,
-     "fwd7_pos_pct": 33.3
-    }
-   },
-   "rule": {
-    "n": 46,
-    "net_sum_pct": -120.6642,
-    "net_avg_pct": -2.6231,
-    "gross_avg_pct": -2.6275,
-    "funding_avg_pct": 0.0944,
-    "win_rate_pct": 45.7,
-    "shorts": 30,
-    "longs": 16
-   },
-   "signal_today": {
-    "date": "2026-12-13",
-    "funding_3d_avg_pct": -0.0048,
-    "percentile": 12.3,
-    "state": "중립"
-   },
-   "venue": "hyperliquid",
-   "coin": "DOGE"
-  },
   "okx:BTC": {
    "days": 97,
    "buckets": {
@@ -522,33 +472,33 @@
      "fwd7_pos_pct": 0.0
     },
     "low": {
-     "n": 9,
-     "fwd1_pct": -0.6363,
-     "fwd1_pos_pct": 44.4,
-     "fwd3_pct": -2.6988,
-     "fwd3_pos_pct": 25.0,
-     "fwd7_pct": -4.0641,
-     "fwd7_pos_pct": 25.0
+     "n": 10,
+     "fwd1_pct": -0.4157,
+     "fwd1_pos_pct": 50.0,
+     "fwd3_pct": -2.5603,
+     "fwd3_pos_pct": 22.2,
+     "fwd7_pct": -4.0127,
+     "fwd7_pos_pct": 22.2
     },
     "mid": {
-     "n": 54,
-     "fwd1_pct": -0.7922,
-     "fwd1_pos_pct": 44.4,
-     "fwd3_pct": -2.516,
-     "fwd3_pos_pct": 22.6,
-     "fwd7_pct": -6.1667,
-     "fwd7_pos_pct": 14.3
+     "n": 53,
+     "fwd1_pct": -0.8367,
+     "fwd1_pos_pct": 43.4,
+     "fwd3_pct": -2.5365,
+     "fwd3_pos_pct": 23.1,
+     "fwd7_pct": -6.2202,
+     "fwd7_pos_pct": 14.6
     }
    },
    "rule": {
-    "n": 11,
-    "net_sum_pct": -13.5755,
-    "net_avg_pct": -1.2341,
-    "gross_avg_pct": -1.1226,
-    "funding_avg_pct": -0.0115,
-    "win_rate_pct": 45.5,
+    "n": 12,
+    "net_sum_pct": -15.1436,
+    "net_avg_pct": -1.262,
+    "gross_avg_pct": -1.1501,
+    "funding_avg_pct": -0.0118,
+    "win_rate_pct": 41.7,
     "shorts": 3,
-    "longs": 8
+    "longs": 9
    },
    "signal_today": {
     "date": "2026-12-13",
@@ -612,27 +562,27 @@
  },
  "pooled": {
   "high": {
-   "n": 182,
-   "fwd1_pct": 0.054,
-   "fwd3_pct": -0.1233,
-   "fwd7_pct": -1.0167
+   "n": 152,
+   "fwd1_pct": -0.1234,
+   "fwd3_pct": -0.5238,
+   "fwd7_pct": -1.4592
   },
   "low": {
-   "n": 177,
-   "fwd1_pct": -0.1044,
-   "fwd3_pct": -1.0824,
-   "fwd7_pct": -2.7246
+   "n": 162,
+   "fwd1_pct": 0.0047,
+   "fwd3_pct": -0.7962,
+   "fwd7_pct": -2.1252
   },
   "mid": {
-   "n": 931,
-   "fwd1_pct": -0.4023,
-   "fwd3_pct": -1.0869,
-   "fwd7_pct": -2.4779
+   "n": 827,
+   "fwd1_pct": -0.4034,
+   "fwd3_pct": -1.1113,
+   "fwd7_pct": -2.6232
   },
   "rule": {
-   "n": 348,
-   "net_avg_pct": -0.5214,
-   "net_sum_pct": -181.4374
+   "n": 303,
+   "net_avg_pct": -0.2057,
+   "net_sum_pct": -62.3413
   }
  },
  "signals": {
@@ -664,12 +614,6 @@
    "date": "2026-12-13",
    "funding_3d_avg_pct": 0.0188,
    "percentile": 32.4,
-   "state": "중립"
-  },
-  "hyperliquid:DOGE": {
-   "date": "2026-12-13",
-   "funding_3d_avg_pct": -0.0048,
-   "percentile": 12.3,
    "state": "중립"
   },
   "okx:BTC": {
@@ -709,7 +653,9 @@
    "state": "중립"
   }
  },
- "errors": {},
+ "errors": {
+  "hyperliquid/DOGE": "fetch failed https://api.hyperliquid.xyz/info : HTTP Error 429: Too Many Requests"
+ },
  "summary": {
   "hot": [
    "okx:TRX"
@@ -718,6 +664,6 @@
    "hyperliquid:XRP",
    "okx:BTC"
   ],
-  "verdict": "과열 뒤 3일 -0.1233% (n=182) vs 냉각 뒤 -1.0824% (n=177) vs 중립 -1.0869%. 규칙 건당 순 -0.5214% (n=348). 오늘 과열 okx:TRX / 냉각 hyperliquid:XRP, okx:BTC"
+  "verdict": "과열 뒤 3일 -0.5238% (n=152) vs 냉각 뒤 -0.7962% (n=162) vs 중립 -1.1113%. 규칙 건당 순 -0.2057% (n=303). 오늘 과열 okx:TRX / 냉각 hyperliquid:XRP, okx:BTC"
  }
 }
