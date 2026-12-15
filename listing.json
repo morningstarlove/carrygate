@@ -1,16 +1,16 @@
 {
  "schema": "carrygate-listing/1",
- "date": "2026-12-14",
- "generated_at_kst": "2026-12-14 23:20:21",
+ "date": "2026-12-15",
+ "generated_at_kst": "2026-12-15 17:15:50",
  "method": {
   "notice": "업비트 공지(category=trade) 중 제목에 ('신규 거래지원', '거래지원 안내', '디지털 자산 추가', '원화 마켓 추가', '마켓 추가') 가 있고 ('종료', '유의', '해제', '변경', '이벤트', '입출금', '지연') 가 없는 것. 괄호 안 티커 추출",
   "reaction": "공지 시각(분)의 해외 선물 시가 대비 (5, 15, 60, 240)분 뒤 시가 수익률(%), 60분 내 최고가 상승폭"
  },
  "notices_seen": 0,
- "markets_krw": 305,
+ "markets_krw": 306,
  "market_snapshot_existed": true,
- "listings_seen": 0,
- "new_today": 0,
+ "listings_seen": 1,
+ "new_today": 3,
  "events": [
   {
    "id": 6618,
@@ -841,51 +841,93 @@
    "post60_pct": -52.014,
    "post240_pct": -52.158,
    "maxup60_pct": 29.496
+  },
+  {
+   "id": "mkt:KRW-BNB:1797307500",
+   "title": "업비트 마켓 목록에 새로 등장: KRW-BNB",
+   "time_utc": "2026-12-15T04:05:00Z",
+   "ts": 1797307500,
+   "ticker": "BNB",
+   "venue": "hyperliquid",
+   "listed_abroad": true,
+   "post5_pct": -0.636,
+   "post15_pct": -0.714,
+   "post60_pct": -0.652,
+   "post240_pct": -2.832,
+   "maxup60_pct": 0.046
+  },
+  {
+   "id": "mkt:KRW-BNB:1797307500",
+   "title": "업비트 마켓 목록에 새로 등장: KRW-BNB",
+   "time_utc": "2026-12-15T04:05:00Z",
+   "ts": 1797307500,
+   "ticker": "BNB",
+   "venue": "okx",
+   "listed_abroad": true,
+   "post5_pct": -0.615,
+   "post15_pct": -0.714,
+   "post60_pct": -0.608,
+   "post240_pct": -2.843,
+   "maxup60_pct": 0.095
+  },
+  {
+   "id": "mkt:KRW-BNB:1797307500",
+   "title": "업비트 마켓 목록에 새로 등장: KRW-BNB",
+   "time_utc": "2026-12-15T04:05:00Z",
+   "ts": 1797307500,
+   "ticker": "BNB",
+   "venue": "upbit",
+   "listed_abroad": true,
+   "post5_pct": -0.935,
+   "post15_pct": -1.361,
+   "post60_pct": -1.105,
+   "post240_pct": -2.891,
+   "maxup60_pct": 0.425
   }
  ],
  "errors": {
   "notices": "fetch failed https://api-manager.upbit.com/api/v1/announcements?os=web&page=1&per_page=20&category=trade : HTTP Error 403: Forbidden"
  },
  "summary": {
-  "notices": 32,
-  "pairs": 78,
-  "with_price": 26,
+  "notices": 33,
+  "pairs": 81,
+  "with_price": 29,
   "by_venue": {
    "hyperliquid": {
-    "n": 2,
-    "post5_pct": -1.57,
+    "n": 3,
+    "post5_pct": -1.26,
     "post5_pos_pct": 0.0,
-    "post15_pct": -5.13,
+    "post15_pct": -3.66,
     "post15_pos_pct": 0.0,
-    "post60_pct": -12.55,
+    "post60_pct": -8.58,
     "post60_pos_pct": 0.0,
-    "post240_pct": -14.52,
+    "post240_pct": -10.62,
     "post240_pos_pct": 0.0,
-    "maxup60_pct": 7.15
+    "maxup60_pct": 4.78
    },
    "okx": {
-    "n": 10,
-    "post5_pct": 11.35,
-    "post5_pos_pct": 70.0,
-    "post15_pct": 13.25,
-    "post15_pos_pct": 70.0,
-    "post60_pct": 12.01,
-    "post60_pos_pct": 80.0,
-    "post240_pct": 10.38,
-    "post240_pos_pct": 70.0,
-    "maxup60_pct": 19.85
+    "n": 11,
+    "post5_pct": 10.26,
+    "post5_pos_pct": 63.6,
+    "post15_pct": 11.98,
+    "post15_pos_pct": 63.6,
+    "post60_pct": 10.86,
+    "post60_pos_pct": 72.7,
+    "post240_pct": 9.18,
+    "post240_pos_pct": 63.6,
+    "maxup60_pct": 18.05
    },
    "upbit": {
-    "n": 14,
-    "post5_pct": 62.53,
-    "post5_pos_pct": 57.1,
-    "post15_pct": 33.78,
-    "post15_pos_pct": 64.3,
-    "post60_pct": 23.42,
-    "post60_pos_pct": 53.8,
-    "post240_pct": 15.38,
-    "post240_pos_pct": 38.5,
-    "maxup60_pct": 83.5
+    "n": 15,
+    "post5_pct": 58.3,
+    "post5_pos_pct": 53.3,
+    "post15_pct": 31.44,
+    "post15_pos_pct": 60.0,
+    "post60_pct": 21.67,
+    "post60_pos_pct": 50.0,
+    "post240_pct": 14.08,
+    "post240_pos_pct": 35.7,
+    "maxup60_pct": 77.96
    }
   }
  }
