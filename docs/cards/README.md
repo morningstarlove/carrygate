@@ -21,6 +21,7 @@
 | P33 | [p33_forecast.svg](p33_forecast.svg) | 예측 v2 `forecast.py` (크기 예측 + 방향 채점) | `data/okx_btc_2h.csv` (OKX BTC 무기한선물 2시간봉 — TradingView 1h 실데이터를 2h 로 합침, 2026-10-02~11-04 UTC) | 2026-11-08 | 2027-01-05 전후 (채점 60일) |
 | P43 | [p43_exec_demo.svg](p43_exec_demo.svg) | P35 를 OKX 모의계좌로 2주(별도 저장소 `carrygate-exec`, 실제 주문 방식) — 설계서 `docs/EXEC_DEMO_PLAN.md` | `data/okx_btc_60m_1119.csv` (OKX BTC 무기한선물 60분봉 2026-11-19~11-27 UTC, TradingView 실데이터) | 2026-11-27 | 설치 다음날부터 14일 |
 | P45 | [p45_rejudge.svg](p45_rejudge.svg) | P35·P39 재판정 28일 창 `scalp_rotate.py P45_WINDOWS`, 출력 `rejudge_p45` | `data/okx_btc_60m_1130.csv` (OKX BTC 무기한선물 60분봉 2026-11-29~12-06 UTC, TradingView 실데이터) | 2026-12-07 | 2026-12-10 (P35) · 12-16 (P39) |
+| P46 | [p46_engine_fix.svg](p46_engine_fix.svg) | 초단타 엔진 수정(청산 지정가 3봉, 준비 구간 부족 표시) `scalp.py ENGINE_FIXED` | `data/okx_btc_60m_1130.csv` (P45 와 같은 OKX BTC 60분봉) | 2026-12-16 | 다음 daily 의 engine_fixed·warmup_short |
 
 ## 만드는 법
 
