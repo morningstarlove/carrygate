@@ -1,6 +1,6 @@
 {
- "date": "2026-12-16",
- "generated_at_utc": "2026-12-16T07:14:45Z",
+ "date": "2026-12-17",
+ "generated_at_utc": "2026-12-16T17:45:22Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -81,9 +81,9 @@
   "bar_errors": 0,
   "stale_codes": 0,
   "by_source": {
-   "yahoo+gapfill": 1,
-   "yahoo": 330,
-   "yahoo+naver_api": 103
+   "naver_api": 2,
+   "yahoo+naver_api+gapfill": 1,
+   "yahoo+naver_api": 431
   },
   "skipped_days": [
    "2026-10-05"
@@ -101,16 +101,7 @@
     "2026-11-27",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-14",
-    "2026-12-15"
+    "2026-12-02"
    ]
   },
   "gap_unfilled": 0,
@@ -362,7 +353,7 @@
   "no_flag": []
  },
  "signal_date": "2026-12-16",
- "signals_frozen": false,
+ "signals_frozen": true,
  "frozen_dates": [
   "2026-10-06",
   "2026-10-07",
@@ -404,7 +395,8 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "variants": {
   "base": {
@@ -417,8 +409,8 @@
    "avg_loss_pct": -7.36,
    "payoff": 3.03,
    "profit_factor": 0.34,
-   "total_return_pct": -0.14,
-   "equity_final": 9985869,
+   "total_return_pct": -0.23,
+   "equity_final": 9976654,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 6.1,
    "skipped": {
@@ -483,7 +475,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -0.14
+    "2026": -0.23
    },
    "open_positions": [
     {
@@ -496,8 +488,8 @@
      "stop": 132176.34,
      "shares": 9,
      "bars_held": 19,
-     "last_close": 138900.0,
-     "unrealized_pct": -2.27
+     "last_close": 138800.0,
+     "unrealized_pct": -2.34
     },
     {
      "code": "319400",
@@ -509,8 +501,8 @@
      "stop": 15670.87,
      "shares": 78,
      "bars_held": 16,
-     "last_close": 18410.0,
-     "unrealized_pct": 9.26
+     "last_close": 18470.0,
+     "unrealized_pct": 9.61
     },
     {
      "code": "125490",
@@ -522,8 +514,8 @@
      "stop": 10456.58,
      "shares": 116,
      "bars_held": 16,
-     "last_close": 14870.0,
-     "unrealized_pct": 32.25
+     "last_close": 14710.0,
+     "unrealized_pct": 30.83
     },
     {
      "code": "263860",
@@ -548,8 +540,8 @@
      "stop": 3782.46,
      "shares": 371,
      "bars_held": 2,
-     "last_close": 3980.0,
-     "unrealized_pct": -2.14
+     "last_close": 3995.0,
+     "unrealized_pct": -1.77
     }
    ]
   },
@@ -563,14 +555,14 @@
    "avg_loss_pct": -7.21,
    "payoff": 2.04,
    "profit_factor": 0.17,
-   "total_return_pct": -14.04,
-   "equity_final": 8595662,
+   "total_return_pct": -13.98,
+   "equity_final": 8602477,
    "max_drawdown_pct": 20.82,
    "avg_hold_days": 4.68,
    "skipped": {
     "gap": 1,
     "limit": 148,
-    "cooldown": 32,
+    "cooldown": 30,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
@@ -634,7 +626,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -14.04
+    "2026": -13.98
    },
    "open_positions": [
     {
@@ -647,8 +639,8 @@
      "stop": 49158.03,
      "shares": 22,
      "bars_held": 20,
-     "last_close": 79800.0,
-     "unrealized_pct": 50.97
+     "last_close": 79700.0,
+     "unrealized_pct": 50.78
     },
     {
      "code": "319400",
@@ -660,8 +652,8 @@
      "stop": 15670.87,
      "shares": 68,
      "bars_held": 16,
-     "last_close": 18410.0,
-     "unrealized_pct": 9.26
+     "last_close": 18470.0,
+     "unrealized_pct": 9.61
     },
     {
      "code": "263860",
@@ -686,8 +678,8 @@
      "stop": 3782.46,
      "shares": 329,
      "bars_held": 2,
-     "last_close": 3980.0,
-     "unrealized_pct": -2.14
+     "last_close": 3995.0,
+     "unrealized_pct": -1.77
     }
    ]
   },
@@ -701,14 +693,14 @@
    "avg_loss_pct": -6.47,
    "payoff": 3.06,
    "profit_factor": 0.59,
-   "total_return_pct": -8.06,
-   "equity_final": 9194167,
+   "total_return_pct": -7.87,
+   "equity_final": 9212502,
    "max_drawdown_pct": 12.95,
    "avg_hold_days": 5.06,
    "skipped": {
     "gap": 0,
     "limit": 37,
-    "cooldown": 9,
+    "cooldown": 8,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
@@ -762,7 +754,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -8.06
+    "2026": -7.87
    },
    "open_positions": [
     {
@@ -788,8 +780,8 @@
      "stop": 11417.35,
      "shares": 109,
      "bars_held": 4,
-     "last_close": 13550.0,
-     "unrealized_pct": 10.37
+     "last_close": 13810.0,
+     "unrealized_pct": 12.49
     },
     {
      "code": "027360",
@@ -801,8 +793,8 @@
      "stop": 3782.46,
      "shares": 327,
      "bars_held": 2,
-     "last_close": 3980.0,
-     "unrealized_pct": -2.14
+     "last_close": 3995.0,
+     "unrealized_pct": -1.77
     },
     {
      "code": "012860",
@@ -814,8 +806,8 @@
      "stop": 2485.89,
      "shares": 497,
      "bars_held": 2,
-     "last_close": 2555.0,
-     "unrealized_pct": -4.41
+     "last_close": 2525.0,
+     "unrealized_pct": -5.54
     }
    ]
   },
@@ -829,8 +821,8 @@
    "avg_loss_pct": -7.3,
    "payoff": 2.99,
    "profit_factor": 0.43,
-   "total_return_pct": -3.13,
-   "equity_final": 9686729,
+   "total_return_pct": -3.04,
+   "equity_final": 9696254,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 5.06,
    "skipped": {
@@ -895,7 +887,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -3.13
+    "2026": -3.04
    },
    "open_positions": [
     {
@@ -908,8 +900,8 @@
      "stop": 132176.34,
      "shares": 18,
      "bars_held": 19,
-     "last_close": 138900.0,
-     "unrealized_pct": -2.27
+     "last_close": 138800.0,
+     "unrealized_pct": -2.34
     },
     {
      "code": "263860",
@@ -934,8 +926,8 @@
      "stop": 3782.46,
      "shares": 755,
      "bars_held": 2,
-     "last_close": 3980.0,
-     "unrealized_pct": -2.14
+     "last_close": 3995.0,
+     "unrealized_pct": -1.77
     }
    ]
   },
@@ -949,9 +941,9 @@
    "avg_loss_pct": -7.35,
    "payoff": 3.15,
    "profit_factor": 0.39,
-   "total_return_pct": -4.11,
-   "equity_final": 9588831,
-   "max_drawdown_pct": 9.14,
+   "total_return_pct": -4.27,
+   "equity_final": 9573431,
+   "max_drawdown_pct": 9.23,
    "avg_hold_days": 6.89,
    "skipped": {
     "gap": 1,
@@ -959,7 +951,7 @@
     "cooldown": 3,
     "size": 0,
     "no_bar": 0,
-    "pattern": 14
+    "pattern": 11
    },
    "by_pattern": {
     "cup_handle": {
@@ -1010,7 +1002,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -4.11
+    "2026": -4.27
    },
    "open_positions": [
     {
@@ -1023,8 +1015,8 @@
      "stop": 132176.34,
      "shares": 9,
      "bars_held": 19,
-     "last_close": 138900.0,
-     "unrealized_pct": -2.27
+     "last_close": 138800.0,
+     "unrealized_pct": -2.34
     },
     {
      "code": "319400",
@@ -1036,8 +1028,8 @@
      "stop": 15670.87,
      "shares": 81,
      "bars_held": 16,
-     "last_close": 18410.0,
-     "unrealized_pct": 9.26
+     "last_close": 18470.0,
+     "unrealized_pct": 9.61
     },
     {
      "code": "125490",
@@ -1049,8 +1041,8 @@
      "stop": 10456.58,
      "shares": 121,
      "bars_held": 16,
-     "last_close": 14870.0,
-     "unrealized_pct": 32.25
+     "last_close": 14710.0,
+     "unrealized_pct": 30.83
     }
    ]
   }
@@ -1396,7 +1388,7 @@
    },
    {
     "code": "232140",
-    "name": null,
+    "name": "YC Corporation",
     "group": "Electronic Equipment/Instruments",
     "pattern": "flag",
     "patterns": [
@@ -2177,7 +2169,7 @@
    },
    {
     "code": "232140",
-    "name": null,
+    "name": "YC Corporation",
     "group": "Electronic Equipment/Instruments",
     "pattern": "flag",
     "patterns": [
@@ -2741,7 +2733,7 @@
    },
    {
     "code": "232140",
-    "name": null,
+    "name": "YC Corporation",
     "group": "Electronic Equipment/Instruments",
     "pattern": "flag",
     "patterns": [
@@ -2829,28 +2821,6 @@
     "gap": false
    },
    {
-    "code": "125490",
-    "name": "Hallacast Co., Ltd.",
-    "group": "Industrial Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-24",
-    "entry_date": "2026-11-25",
-    "entry": 11243.63,
-    "stop": 10456.58,
-    "exit_date": "2026-12-09",
-    "exit": 11964.0,
-    "why": "hold10",
-    "shares": 114,
-    "pnl_krw": 79679,
-    "pnl_pct": 6.22,
-    "hold_days": 10,
-    "gap": false
-   },
-   {
     "code": "319400",
     "name": null,
     "group": "Industrial Machinery",
@@ -2869,6 +2839,28 @@
     "shares": 76,
     "pnl_krw": 168574,
     "pnl_pct": 13.16,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
+    "code": "125490",
+    "name": "Hallacast Co., Ltd.",
+    "group": "Industrial Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-24",
+    "entry_date": "2026-11-25",
+    "entry": 11243.63,
+    "stop": 10456.58,
+    "exit_date": "2026-12-09",
+    "exit": 11964.0,
+    "why": "hold10",
+    "shares": 114,
+    "pnl_krw": 79679,
+    "pnl_pct": 6.22,
     "hold_days": 10,
     "gap": false
    },
@@ -2896,28 +2888,6 @@
     "gap": false
    },
    {
-    "code": "192820",
-    "name": null,
-    "group": "Household/Personal Care",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-25",
-    "entry_date": "2026-11-26",
-    "entry": 327981.0,
-    "stop": 305022.33,
-    "exit_date": "2026-12-10",
-    "exit": 328511.5,
-    "why": "hold10",
-    "shares": 3,
-    "pnl_krw": -182,
-    "pnl_pct": -0.02,
-    "hold_days": 10,
-    "gap": false
-   },
-   {
     "code": "263860",
     "name": "GENIANS, INC.",
     "group": "Packaged Software",
@@ -2936,6 +2906,28 @@
     "shares": 31,
     "pnl_krw": 736976,
     "pnl_pct": 58.81,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
+    "code": "192820",
+    "name": null,
+    "group": "Household/Personal Care",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-25",
+    "entry_date": "2026-11-26",
+    "entry": 327981.0,
+    "stop": 305022.33,
+    "exit_date": "2026-12-10",
+    "exit": 328511.5,
+    "why": "hold10",
+    "shares": 3,
+    "pnl_krw": -182,
+    "pnl_pct": -0.02,
     "hold_days": 10,
     "gap": false
    },
@@ -3302,7 +3294,7 @@
    },
    {
     "code": "232140",
-    "name": null,
+    "name": "YC Corporation",
     "group": "Electronic Equipment/Instruments",
     "pattern": "flag",
     "patterns": [
