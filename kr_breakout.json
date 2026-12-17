@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_at_utc": "2026-12-16T17:45:22Z",
+ "generated_at_utc": "2026-12-17T07:14:59Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -74,16 +74,16 @@
   }
  },
  "forward": {
-  "days": 51,
+  "days": 52,
   "from": "2026-10-05",
-  "to": "2026-12-16",
-  "codes": 434,
+  "to": "2026-12-17",
+  "codes": 439,
   "bar_errors": 0,
   "stale_codes": 0,
   "by_source": {
-   "naver_api": 2,
-   "yahoo+naver_api+gapfill": 1,
-   "yahoo+naver_api": 431
+   "yahoo+naver_api": 106,
+   "yahoo": 332,
+   "yahoo+gapfill": 1
   },
   "skipped_days": [
    "2026-10-05"
@@ -101,7 +101,17 @@
     "2026-11-27",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "gap_unfilled": 0,
@@ -110,250 +120,227 @@
  "signals_today": {
   "base": [
    {
-    "code": "100790",
-    "name": "Mirae Asset Venture Investment Co., Ltd.",
-    "group": "Investment Managers",
+    "code": "064400",
+    "name": "LG CNS Co., Ltd.",
+    "group": "Information Technology Services",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 21950.0,
-    "pattern_low": 16360.0,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 23706 이상이면 포기)",
-    "stop_plan": "max(16360, 진입가×0.93)"
-   },
-   {
-    "code": "039610",
-    "name": "HS VALVE CO LTD",
-    "group": "Industrial Machinery",
-    "pattern": "flag",
-    "patterns": [
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 6930.0,
-    "pattern_low": 5700.0,
+    "signal_close": 98500.0,
+    "pattern_low": 88600.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 7484 이상이면 포기)",
-    "stop_plan": "max(5700, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 106380 이상이면 포기)",
+    "stop_plan": "max(88600, 진입가×0.93)"
    },
    {
-    "code": "003160",
-    "name": "DI Corporation",
+    "code": "136540",
+    "name": "WINS Technet Co. Ltd",
+    "group": "Computer Communications",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 23700.0,
+    "pattern_low": 17060.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 25596 이상이면 포기)",
+    "stop_plan": "max(17060, 진입가×0.93)"
+   },
+   {
+    "code": "232140",
+    "name": "YC Corporation",
     "group": "Electronic Equipment/Instruments",
-    "pattern": "flag",
+    "pattern": "box",
     "patterns": [
-     "triangle",
-     "flag"
+     "box"
     ],
-    "signal_close": 31300.0,
-    "pattern_low": 25450.0,
+    "signal_close": 17090.0,
+    "pattern_low": 12540.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 33804 이상이면 포기)",
-    "stop_plan": "max(25450, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 18457 이상이면 포기)",
+    "stop_plan": "max(12540, 진입가×0.93)"
    }
   ],
   "no_sector": [
    {
-    "code": "100790",
-    "name": "Mirae Asset Venture Investment Co., Ltd.",
-    "group": "Investment Managers",
+    "code": "064400",
+    "name": "LG CNS Co., Ltd.",
+    "group": "Information Technology Services",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 21950.0,
-    "pattern_low": 16360.0,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 23706 이상이면 포기)",
-    "stop_plan": "max(16360, 진입가×0.93)"
-   },
-   {
-    "code": "036540",
-    "name": "SFA Semicon Co., Ltd.",
-    "group": "Semiconductors",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 9650.0,
-    "pattern_low": 8473.63,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 10422 이상이면 포기)",
-    "stop_plan": "max(8474, 진입가×0.93)"
-   },
-   {
-    "code": "490470",
-    "name": "SemiFive Inc.",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 16720.0,
-    "pattern_low": 12630.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 18058 이상이면 포기)",
-    "stop_plan": "max(12630, 진입가×0.93)"
-   },
-   {
-    "code": "008970",
-    "name": "KBI Dong Yang Steel Pipe",
-    "group": "Steel",
-    "pattern": "flag",
-    "patterns": [
-     "box",
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 1430.0,
-    "pattern_low": 1033.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 1544 이상이면 포기)",
-    "stop_plan": "max(1033, 진입가×0.93)"
-   },
-   {
-    "code": "281740",
-    "name": "Lake Materials Co. Ltd.",
-    "group": "Semiconductors",
-    "pattern": "cup_handle",
-    "patterns": [
-     "cup_handle"
-    ],
-    "signal_close": 13950.0,
-    "pattern_low": 12080.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 15066 이상이면 포기)",
-    "stop_plan": "max(12080, 진입가×0.93)"
-   },
-   {
-    "code": "039610",
-    "name": "HS VALVE CO LTD",
-    "group": "Industrial Machinery",
-    "pattern": "flag",
-    "patterns": [
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 6930.0,
-    "pattern_low": 5700.0,
+    "signal_close": 98500.0,
+    "pattern_low": 88600.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 7484 이상이면 포기)",
-    "stop_plan": "max(5700, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 106380 이상이면 포기)",
+    "stop_plan": "max(88600, 진입가×0.93)"
    },
    {
-    "code": "003160",
-    "name": "DI Corporation",
+    "code": "136540",
+    "name": "WINS Technet Co. Ltd",
+    "group": "Computer Communications",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 23700.0,
+    "pattern_low": 17060.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 25596 이상이면 포기)",
+    "stop_plan": "max(17060, 진입가×0.93)"
+   },
+   {
+    "code": "001450",
+    "name": "Hyundai Marine & Fire Insurance Co., Ltd.",
+    "group": "Property/Casualty Insurance",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 44500.0,
+    "pattern_low": 30900.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 48060 이상이면 포기)",
+    "stop_plan": "max(30900, 진입가×0.93)"
+   },
+   {
+    "code": "232140",
+    "name": "YC Corporation",
     "group": "Electronic Equipment/Instruments",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 17090.0,
+    "pattern_low": 12540.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 18457 이상이면 포기)",
+    "stop_plan": "max(12540, 진입가×0.93)"
+   },
+   {
+    "code": "310210",
+    "name": "Voronoi, Inc.",
+    "group": "Pharmaceuticals: Major",
     "pattern": "flag",
     "patterns": [
-     "triangle",
      "flag"
     ],
-    "signal_close": 31300.0,
-    "pattern_low": 25450.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 33804 이상이면 포기)",
-    "stop_plan": "max(25450, 진입가×0.93)"
+    "signal_close": 201000.0,
+    "pattern_low": 141000.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 217080 이상이면 포기)",
+    "stop_plan": "max(141000, 진입가×0.93)"
    }
   ],
   "hold_10": [
    {
-    "code": "100790",
-    "name": "Mirae Asset Venture Investment Co., Ltd.",
-    "group": "Investment Managers",
+    "code": "064400",
+    "name": "LG CNS Co., Ltd.",
+    "group": "Information Technology Services",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 21950.0,
-    "pattern_low": 16360.0,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 23706 이상이면 포기)",
-    "stop_plan": "max(16360, 진입가×0.93)"
-   },
-   {
-    "code": "039610",
-    "name": "HS VALVE CO LTD",
-    "group": "Industrial Machinery",
-    "pattern": "flag",
-    "patterns": [
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 6930.0,
-    "pattern_low": 5700.0,
+    "signal_close": 98500.0,
+    "pattern_low": 88600.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 7484 이상이면 포기)",
-    "stop_plan": "max(5700, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 106380 이상이면 포기)",
+    "stop_plan": "max(88600, 진입가×0.93)"
    },
    {
-    "code": "003160",
-    "name": "DI Corporation",
+    "code": "136540",
+    "name": "WINS Technet Co. Ltd",
+    "group": "Computer Communications",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 23700.0,
+    "pattern_low": 17060.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 25596 이상이면 포기)",
+    "stop_plan": "max(17060, 진입가×0.93)"
+   },
+   {
+    "code": "232140",
+    "name": "YC Corporation",
     "group": "Electronic Equipment/Instruments",
-    "pattern": "flag",
+    "pattern": "box",
     "patterns": [
-     "triangle",
-     "flag"
+     "box"
     ],
-    "signal_close": 31300.0,
-    "pattern_low": 25450.0,
+    "signal_close": 17090.0,
+    "pattern_low": 12540.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 33804 이상이면 포기)",
-    "stop_plan": "max(25450, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 18457 이상이면 포기)",
+    "stop_plan": "max(12540, 진입가×0.93)"
    }
   ],
   "risk_2": [
    {
-    "code": "100790",
-    "name": "Mirae Asset Venture Investment Co., Ltd.",
-    "group": "Investment Managers",
+    "code": "064400",
+    "name": "LG CNS Co., Ltd.",
+    "group": "Information Technology Services",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 21950.0,
-    "pattern_low": 16360.0,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 23706 이상이면 포기)",
-    "stop_plan": "max(16360, 진입가×0.93)"
-   },
-   {
-    "code": "039610",
-    "name": "HS VALVE CO LTD",
-    "group": "Industrial Machinery",
-    "pattern": "flag",
-    "patterns": [
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 6930.0,
-    "pattern_low": 5700.0,
+    "signal_close": 98500.0,
+    "pattern_low": 88600.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 7484 이상이면 포기)",
-    "stop_plan": "max(5700, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 106380 이상이면 포기)",
+    "stop_plan": "max(88600, 진입가×0.93)"
    },
    {
-    "code": "003160",
-    "name": "DI Corporation",
+    "code": "136540",
+    "name": "WINS Technet Co. Ltd",
+    "group": "Computer Communications",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 23700.0,
+    "pattern_low": 17060.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 25596 이상이면 포기)",
+    "stop_plan": "max(17060, 진입가×0.93)"
+   },
+   {
+    "code": "232140",
+    "name": "YC Corporation",
     "group": "Electronic Equipment/Instruments",
-    "pattern": "flag",
+    "pattern": "box",
     "patterns": [
-     "triangle",
-     "flag"
+     "box"
     ],
-    "signal_close": 31300.0,
-    "pattern_low": 25450.0,
+    "signal_close": 17090.0,
+    "pattern_low": 12540.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 33804 이상이면 포기)",
-    "stop_plan": "max(25450, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 18457 이상이면 포기)",
+    "stop_plan": "max(12540, 진입가×0.93)"
    }
   ],
-  "no_flag": []
+  "no_flag": [
+   {
+    "code": "232140",
+    "name": "YC Corporation",
+    "group": "Electronic Equipment/Instruments",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 17090.0,
+    "pattern_low": 12540.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 18457 이상이면 포기)",
+    "stop_plan": "max(12540, 진입가×0.93)"
+   }
+  ]
  },
- "signal_date": "2026-12-16",
- "signals_frozen": true,
+ "signal_date": "2026-12-17",
+ "signals_frozen": false,
  "frozen_dates": [
   "2026-10-06",
   "2026-10-07",
@@ -401,7 +388,7 @@
  "variants": {
   "base": {
    "label": "동조 업종 + 패턴 돌파 (기본)",
-   "signals": 77,
+   "signals": 80,
    "trades": 20,
    "wins": 2,
    "win_rate": 10.0,
@@ -409,13 +396,13 @@
    "avg_loss_pct": -7.36,
    "payoff": 3.03,
    "profit_factor": 0.34,
-   "total_return_pct": -0.23,
-   "equity_final": 9976654,
+   "total_return_pct": 1.07,
+   "equity_final": 10106564,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 6.1,
    "skipped": {
     "gap": 1,
-    "limit": 47,
+    "limit": 50,
     "cooldown": 5,
     "size": 1,
     "no_bar": 0,
@@ -475,7 +462,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -0.23
+    "2026": 1.07
    },
    "open_positions": [
     {
@@ -487,9 +474,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 19,
-     "last_close": 138800.0,
-     "unrealized_pct": -2.34
+     "bars_held": 20,
+     "last_close": 138100.0,
+     "unrealized_pct": -2.83
     },
     {
      "code": "319400",
@@ -500,22 +487,22 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 78,
-     "bars_held": 16,
-     "last_close": 18470.0,
-     "unrealized_pct": 9.61
+     "bars_held": 17,
+     "last_close": 18330.0,
+     "unrealized_pct": 8.78
     },
     {
      "code": "125490",
-     "name": "Hallacast Co., Ltd.",
+     "name": null,
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 116,
-     "bars_held": 16,
-     "last_close": 14710.0,
-     "unrealized_pct": 30.83
+     "bars_held": 17,
+     "last_close": 14340.0,
+     "unrealized_pct": 27.54
     },
     {
      "code": "263860",
@@ -526,9 +513,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 32,
-     "bars_held": 15,
-     "last_close": 60500.0,
-     "unrealized_pct": 49.68
+     "bars_held": 16,
+     "last_close": 64700.0,
+     "unrealized_pct": 60.07
     },
     {
      "code": "027360",
@@ -539,39 +526,39 @@
      "entry": 4067.16,
      "stop": 3782.46,
      "shares": 371,
-     "bars_held": 2,
-     "last_close": 3995.0,
-     "unrealized_pct": -1.77
+     "bars_held": 3,
+     "last_close": 4145.0,
+     "unrealized_pct": 1.91
     }
    ]
   },
   "no_sector": {
    "label": "패턴 돌파만 (업종 동조 없음, 대조군)",
-   "signals": 199,
-   "trades": 38,
-   "wins": 3,
-   "win_rate": 7.89,
-   "avg_win_pct": 15.35,
+   "signals": 204,
+   "trades": 39,
+   "wins": 4,
+   "win_rate": 10.26,
+   "avg_win_pct": 23.75,
    "avg_loss_pct": -7.21,
-   "payoff": 2.04,
-   "profit_factor": 0.17,
-   "total_return_pct": -13.98,
-   "equity_final": 8602477,
+   "payoff": 3.09,
+   "profit_factor": 0.35,
+   "total_return_pct": -12.64,
+   "equity_final": 8735901,
    "max_drawdown_pct": 20.82,
-   "avg_hold_days": 4.68,
+   "avg_hold_days": 5.08,
    "skipped": {
     "gap": 1,
-    "limit": 148,
-    "cooldown": 30,
+    "limit": 153,
+    "cooldown": 34,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
    },
    "by_pattern": {
     "flag": {
-     "n": 11,
-     "wins": 1,
-     "pnl_krw": -872687
+     "n": 12,
+     "wins": 2,
+     "pnl_krw": -303623
     },
     "cup_handle": {
      "n": 4,
@@ -596,9 +583,9 @@
      "pnl_krw": -495795
     },
     "none": {
-     "n": 27,
-     "wins": 2,
-     "pnl_krw": -2140142
+     "n": 28,
+     "wins": 3,
+     "pnl_krw": -1571078
     }
    },
    "by_exit": {
@@ -613,35 +600,22 @@
      "pnl_krw": 49977
     },
     "hold20": {
-     "n": 2,
-     "wins": 2,
-     "pnl_krw": 473930
+     "n": 3,
+     "wins": 3,
+     "pnl_krw": 1042994
     }
    },
    "by_year": {
     "2026": {
-     "n": 38,
-     "wins": 3,
-     "pnl_krw": -2635937
+     "n": 39,
+     "wins": 4,
+     "pnl_krw": -2066873
     }
    },
    "yearly_return_pct": {
-    "2026": -13.98
+    "2026": -12.64
    },
    "open_positions": [
-    {
-     "code": "437730",
-     "name": "Samhyun Co., Ltd.",
-     "group": "Building Products",
-     "pattern": "flag",
-     "entry_date": "2026-11-19",
-     "entry": 52858.1,
-     "stop": 49158.03,
-     "shares": 22,
-     "bars_held": 20,
-     "last_close": 79700.0,
-     "unrealized_pct": 50.78
-    },
     {
      "code": "319400",
      "name": null,
@@ -651,9 +625,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 68,
-     "bars_held": 16,
-     "last_close": 18470.0,
-     "unrealized_pct": 9.61
+     "bars_held": 17,
+     "last_close": 18330.0,
+     "unrealized_pct": 8.78
     },
     {
      "code": "263860",
@@ -664,9 +638,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 28,
-     "bars_held": 15,
-     "last_close": 60500.0,
-     "unrealized_pct": 49.68
+     "bars_held": 16,
+     "last_close": 64700.0,
+     "unrealized_pct": 60.07
     },
     {
      "code": "027360",
@@ -677,39 +651,65 @@
      "entry": 4067.16,
      "stop": 3782.46,
      "shares": 329,
-     "bars_held": 2,
-     "last_close": 3995.0,
-     "unrealized_pct": -1.77
+     "bars_held": 3,
+     "last_close": 4145.0,
+     "unrealized_pct": 1.91
+    },
+    {
+     "code": "100790",
+     "name": "Mirae Asset Venture Investment Co., Ltd.",
+     "group": "Investment Managers",
+     "pattern": "flag",
+     "entry_date": "2026-12-17",
+     "entry": 21965.7,
+     "stop": 20428.1,
+     "shares": 55,
+     "bars_held": 1,
+     "last_close": 22300.0,
+     "unrealized_pct": 1.52
+    },
+    {
+     "code": "036540",
+     "name": "SFA Semicon Co., Ltd.",
+     "group": "Semiconductors",
+     "pattern": "triangle",
+     "entry_date": "2026-12-17",
+     "entry": 10040.03,
+     "stop": 9337.23,
+     "shares": 122,
+     "bars_held": 1,
+     "last_close": 9870.0,
+     "unrealized_pct": -1.69
     }
    ]
   },
   "hold_10": {
    "label": "동조 + 패턴, 보유 10일",
-   "signals": 76,
-   "trades": 31,
+   "signals": 79,
+   "trades": 32,
    "wins": 5,
-   "win_rate": 16.13,
+   "win_rate": 15.62,
    "avg_win_pct": 20.67,
-   "avg_loss_pct": -6.47,
-   "payoff": 3.06,
-   "profit_factor": 0.59,
-   "total_return_pct": -7.87,
-   "equity_final": 9212502,
+   "avg_loss_pct": -6.5,
+   "payoff": 3.04,
+   "profit_factor": 0.56,
+   "total_return_pct": -7.13,
+   "equity_final": 9286554,
    "max_drawdown_pct": 12.95,
-   "avg_hold_days": 5.06,
+   "avg_hold_days": 5,
    "skipped": {
     "gap": 0,
-    "limit": 37,
-    "cooldown": 8,
+    "limit": 39,
+    "cooldown": 10,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
    },
    "by_pattern": {
     "flag": {
-     "n": 13,
+     "n": 14,
      "wins": 1,
-     "pnl_krw": -341849
+     "pnl_krw": -440781
     },
     "cup_handle": {
      "n": 4,
@@ -729,16 +729,16 @@
    },
    "by_sync": {
     "day": {
-     "n": 31,
+     "n": 32,
      "wins": 5,
-     "pnl_krw": -915007
+     "pnl_krw": -1013939
     }
    },
    "by_exit": {
     "stop": {
-     "n": 22,
+     "n": 23,
      "wins": 0,
-     "pnl_krw": -2146062
+     "pnl_krw": -2244994
     },
     "hold10": {
      "n": 9,
@@ -748,13 +748,13 @@
    },
    "by_year": {
     "2026": {
-     "n": 31,
+     "n": 32,
      "wins": 5,
-     "pnl_krw": -915007
+     "pnl_krw": -1013939
     }
    },
    "yearly_return_pct": {
-    "2026": -7.87
+    "2026": -7.13
    },
    "open_positions": [
     {
@@ -766,9 +766,9 @@
      "entry": 456365.0,
      "stop": 424419.45,
      "shares": 2,
-     "bars_held": 4,
-     "last_close": 485500.0,
-     "unrealized_pct": 6.38
+     "bars_held": 5,
+     "last_close": 474500.0,
+     "unrealized_pct": 3.97
     },
     {
      "code": "0039P0",
@@ -779,9 +779,9 @@
      "entry": 12276.72,
      "stop": 11417.35,
      "shares": 109,
-     "bars_held": 4,
-     "last_close": 13810.0,
-     "unrealized_pct": 12.49
+     "bars_held": 5,
+     "last_close": 14290.0,
+     "unrealized_pct": 16.4
     },
     {
      "code": "027360",
@@ -792,28 +792,28 @@
      "entry": 4067.16,
      "stop": 3782.46,
      "shares": 327,
-     "bars_held": 2,
-     "last_close": 3995.0,
-     "unrealized_pct": -1.77
+     "bars_held": 3,
+     "last_close": 4145.0,
+     "unrealized_pct": 1.91
     },
     {
-     "code": "012860",
-     "name": "MOBASE ELECTRONICS CO., LTD.",
-     "group": "Auto Parts: OEM",
+     "code": "100790",
+     "name": "Mirae Asset Venture Investment Co., Ltd.",
+     "group": "Investment Managers",
      "pattern": "flag",
-     "entry_date": "2026-12-15",
-     "entry": 2672.99,
-     "stop": 2485.89,
-     "shares": 497,
-     "bars_held": 2,
-     "last_close": 2525.0,
-     "unrealized_pct": -5.54
+     "entry_date": "2026-12-17",
+     "entry": 21965.7,
+     "stop": 20428.1,
+     "shares": 60,
+     "bars_held": 1,
+     "last_close": 22300.0,
+     "unrealized_pct": 1.52
     }
    ]
   },
   "risk_2": {
    "label": "동조 + 패턴, 위험 2% (명목 상한 30%)",
-   "signals": 81,
+   "signals": 84,
    "trades": 16,
    "wins": 2,
    "win_rate": 12.5,
@@ -821,15 +821,15 @@
    "avg_loss_pct": -7.3,
    "payoff": 2.99,
    "profit_factor": 0.43,
-   "total_return_pct": -3.04,
-   "equity_final": 9696254,
+   "total_return_pct": 0.7,
+   "equity_final": 10069904,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 5.06,
    "skipped": {
     "gap": 1,
     "limit": 0,
     "cooldown": 1,
-    "size": 58,
+    "size": 61,
     "no_bar": 0,
     "pattern": 0
    },
@@ -887,7 +887,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -3.04
+    "2026": 0.7
    },
    "open_positions": [
     {
@@ -899,9 +899,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 18,
-     "bars_held": 19,
-     "last_close": 138800.0,
-     "unrealized_pct": -2.34
+     "bars_held": 20,
+     "last_close": 138100.0,
+     "unrealized_pct": -2.83
     },
     {
      "code": "263860",
@@ -912,9 +912,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 65,
-     "bars_held": 15,
-     "last_close": 60500.0,
-     "unrealized_pct": 49.68
+     "bars_held": 16,
+     "last_close": 64700.0,
+     "unrealized_pct": 60.07
     },
     {
      "code": "027360",
@@ -925,15 +925,15 @@
      "entry": 4067.16,
      "stop": 3782.46,
      "shares": 755,
-     "bars_held": 2,
-     "last_close": 3995.0,
-     "unrealized_pct": -1.77
+     "bars_held": 3,
+     "last_close": 4145.0,
+     "unrealized_pct": 1.91
     }
    ]
   },
   "no_flag": {
    "label": "동조 + 패턴, 깃발형 제외",
-   "signals": 40,
+   "signals": 41,
    "trades": 18,
    "wins": 2,
    "win_rate": 11.11,
@@ -941,9 +941,9 @@
    "avg_loss_pct": -7.35,
    "payoff": 3.15,
    "profit_factor": 0.39,
-   "total_return_pct": -4.27,
-   "equity_final": 9573431,
-   "max_drawdown_pct": 9.23,
+   "total_return_pct": -4.89,
+   "equity_final": 9511021,
+   "max_drawdown_pct": 9.82,
    "avg_hold_days": 6.89,
    "skipped": {
     "gap": 1,
@@ -951,7 +951,7 @@
     "cooldown": 3,
     "size": 0,
     "no_bar": 0,
-    "pattern": 11
+    "pattern": 13
    },
    "by_pattern": {
     "cup_handle": {
@@ -1002,7 +1002,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -4.27
+    "2026": -4.89
    },
    "open_positions": [
     {
@@ -1014,9 +1014,9 @@
      "entry": 142125.1,
      "stop": 132176.34,
      "shares": 9,
-     "bars_held": 19,
-     "last_close": 138800.0,
-     "unrealized_pct": -2.34
+     "bars_held": 20,
+     "last_close": 138100.0,
+     "unrealized_pct": -2.83
     },
     {
      "code": "319400",
@@ -1027,22 +1027,22 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 81,
-     "bars_held": 16,
-     "last_close": 18470.0,
-     "unrealized_pct": 9.61
+     "bars_held": 17,
+     "last_close": 18330.0,
+     "unrealized_pct": 8.78
     },
     {
      "code": "125490",
-     "name": "Hallacast Co., Ltd.",
+     "name": null,
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 121,
-     "bars_held": 16,
-     "last_close": 14710.0,
-     "unrealized_pct": 30.83
+     "bars_held": 17,
+     "last_close": 14340.0,
+     "unrealized_pct": 27.54
     }
    ]
   }
@@ -2347,6 +2347,28 @@
     "pnl_pct": -7.45,
     "hold_days": 1,
     "gap": false
+   },
+   {
+    "code": "437730",
+    "name": "Samhyun Co., Ltd.",
+    "group": "Building Products",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "sync_by": null,
+    "signal_date": "2026-11-18",
+    "entry_date": "2026-11-19",
+    "entry": 52858.1,
+    "stop": 49158.03,
+    "exit_date": "2026-12-17",
+    "exit": 78862.7,
+    "why": "hold20",
+    "shares": 22,
+    "pnl_krw": 569064,
+    "pnl_pct": 48.93,
+    "hold_days": 20,
+    "gap": false
    }
   ],
   "hold_10": [
@@ -2821,6 +2843,28 @@
     "gap": false
    },
    {
+    "code": "125490",
+    "name": null,
+    "group": "Industrial Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-24",
+    "entry_date": "2026-11-25",
+    "entry": 11243.63,
+    "stop": 10456.58,
+    "exit_date": "2026-12-09",
+    "exit": 11964.0,
+    "why": "hold10",
+    "shares": 114,
+    "pnl_krw": 79679,
+    "pnl_pct": 6.22,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
     "code": "319400",
     "name": null,
     "group": "Industrial Machinery",
@@ -2839,28 +2883,6 @@
     "shares": 76,
     "pnl_krw": 168574,
     "pnl_pct": 13.16,
-    "hold_days": 10,
-    "gap": false
-   },
-   {
-    "code": "125490",
-    "name": "Hallacast Co., Ltd.",
-    "group": "Industrial Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-24",
-    "entry_date": "2026-11-25",
-    "entry": 11243.63,
-    "stop": 10456.58,
-    "exit_date": "2026-12-09",
-    "exit": 11964.0,
-    "why": "hold10",
-    "shares": 114,
-    "pnl_krw": 79679,
-    "pnl_pct": 6.22,
     "hold_days": 10,
     "gap": false
    },
@@ -2888,28 +2910,6 @@
     "gap": false
    },
    {
-    "code": "263860",
-    "name": "GENIANS, INC.",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-25",
-    "entry_date": "2026-11-26",
-    "entry": 40420.9,
-    "stop": 37591.44,
-    "exit_date": "2026-12-10",
-    "exit": 64306.5,
-    "why": "hold10",
-    "shares": 31,
-    "pnl_krw": 736976,
-    "pnl_pct": 58.81,
-    "hold_days": 10,
-    "gap": false
-   },
-   {
     "code": "192820",
     "name": null,
     "group": "Household/Personal Care",
@@ -2928,6 +2928,28 @@
     "shares": 3,
     "pnl_krw": -182,
     "pnl_pct": -0.02,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
+    "code": "263860",
+    "name": "GENIANS, INC.",
+    "group": "Packaged Software",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-25",
+    "entry_date": "2026-11-26",
+    "entry": 40420.9,
+    "stop": 37591.44,
+    "exit_date": "2026-12-10",
+    "exit": 64306.5,
+    "why": "hold10",
+    "shares": 31,
+    "pnl_krw": 736976,
+    "pnl_pct": 58.81,
     "hold_days": 10,
     "gap": false
    },
@@ -3042,6 +3064,28 @@
     "pnl_krw": -100321,
     "pnl_pct": -7.45,
     "hold_days": 1,
+    "gap": false
+   },
+   {
+    "code": "012860",
+    "name": "MOBASE ELECTRONICS CO., LTD.",
+    "group": "Auto Parts: OEM",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-12-14",
+    "entry_date": "2026-12-15",
+    "entry": 2672.99,
+    "stop": 2485.89,
+    "exit_date": "2026-12-17",
+    "exit": 2478.43,
+    "why": "stop",
+    "shares": 497,
+    "pnl_krw": -98932,
+    "pnl_pct": -7.45,
+    "hold_days": 3,
     "gap": false
    }
   ],
