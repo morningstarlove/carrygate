@@ -1,6 +1,6 @@
 {
- "date": "2026-12-17",
- "generated_at_utc": "2026-12-17T13:54:52Z",
+ "date": "2026-12-18",
+ "generated_at_utc": "2026-12-18T07:15:21Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -74,64 +74,53 @@
   }
  },
  "forward": {
-  "days": 52,
+  "days": 53,
   "from": "2026-10-05",
-  "to": "2026-12-17",
-  "codes": 439,
+  "to": "2026-12-18",
+  "codes": 443,
   "bar_errors": 0,
   "stale_codes": 0,
   "by_source": {
-   "yahoo+naver_api": 106,
-   "yahoo": 332,
-   "yahoo+gapfill": 1
+   "yahoo+naver_api": 107,
+   "yahoo": 336
   },
   "skipped_days": [
    "2026-10-05"
   ],
-  "gap_filled": 1,
-  "gap_filled_codes": {
-   "345290": [
-    "2026-11-18",
-    "2026-11-19",
-    "2026-11-20",
-    "2026-11-23",
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
-   ]
-  },
+  "gap_filled": 0,
+  "gap_filled_codes": {},
   "gap_unfilled": 0,
   "note": null
  },
  "signals_today": {
   "base": [
    {
-    "code": "064400",
-    "name": "LG CNS Co., Ltd.",
-    "group": "Information Technology Services",
+    "code": "028050",
+    "name": "SAMSUNG E&A CO. LTD.",
+    "group": "Engineering & Construction",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 71800.0,
+    "pattern_low": 56300.0,
+    "sync_by": "week",
+    "entry_plan": "내일 시가 (시가가 77544 이상이면 포기)",
+    "stop_plan": "max(56300, 진입가×0.93)"
+   },
+   {
+    "code": "034020",
+    "name": "Doosan Enerbility Co., Ltd.",
+    "group": "Trucks/Construction/Farm Machinery",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 98500.0,
-    "pattern_low": 88600.0,
+    "signal_close": 50400.0,
+    "pattern_low": 45850.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 106380 이상이면 포기)",
-    "stop_plan": "max(88600, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 54432 이상이면 포기)",
+    "stop_plan": "max(45850, 진입가×0.93)"
    },
    {
     "code": "136540",
@@ -141,41 +130,85 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 23700.0,
+    "signal_close": 25150.0,
     "pattern_low": 17060.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 25596 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 27162 이상이면 포기)",
     "stop_plan": "max(17060, 진입가×0.93)"
    },
    {
-    "code": "232140",
-    "name": "YC Corporation",
-    "group": "Electronic Equipment/Instruments",
+    "code": "329180",
+    "name": "HD Hyundai Heavy Industries Co., Ltd.",
+    "group": "Trucks/Construction/Farm Machinery",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 17090.0,
-    "pattern_low": 12540.0,
+    "signal_close": 275000.0,
+    "pattern_low": 235500.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 18457 이상이면 포기)",
-    "stop_plan": "max(12540, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 297000 이상이면 포기)",
+    "stop_plan": "max(235500, 진입가×0.93)"
+   },
+   {
+    "code": "062970",
+    "name": "KOREA ADVANCED MATERIALS Co.,Ltd.",
+    "group": "Computer Communications",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 2740.0,
+    "pattern_low": 2305.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 2959 이상이면 포기)",
+    "stop_plan": "max(2305, 진입가×0.93)"
    }
   ],
   "no_sector": [
    {
-    "code": "064400",
-    "name": "LG CNS Co., Ltd.",
-    "group": "Information Technology Services",
+    "code": "012330",
+    "name": "Hyundai Mobis Co., Ltd",
+    "group": "Auto Parts: OEM",
+    "pattern": "flag",
+    "patterns": [
+     "box",
+     "flag",
+     "cup_handle"
+    ],
+    "signal_close": 412000.0,
+    "pattern_low": 371000.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 444960 이상이면 포기)",
+    "stop_plan": "max(371000, 진입가×0.93)"
+   },
+   {
+    "code": "028050",
+    "name": "SAMSUNG E&A CO. LTD.",
+    "group": "Engineering & Construction",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 71800.0,
+    "pattern_low": 56300.0,
+    "sync_by": "week",
+    "entry_plan": "내일 시가 (시가가 77544 이상이면 포기)",
+    "stop_plan": "max(56300, 진입가×0.93)"
+   },
+   {
+    "code": "034020",
+    "name": "Doosan Enerbility Co., Ltd.",
+    "group": "Trucks/Construction/Farm Machinery",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 98500.0,
-    "pattern_low": 88600.0,
+    "signal_close": 50400.0,
+    "pattern_low": 45850.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 106380 이상이면 포기)",
-    "stop_plan": "max(88600, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 54432 이상이면 포기)",
+    "stop_plan": "max(45850, 진입가×0.93)"
    },
    {
     "code": "136540",
@@ -185,69 +218,97 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 23700.0,
+    "signal_close": 25150.0,
     "pattern_low": 17060.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 25596 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 27162 이상이면 포기)",
     "stop_plan": "max(17060, 진입가×0.93)"
    },
    {
-    "code": "001450",
-    "name": "Hyundai Marine & Fire Insurance Co., Ltd.",
-    "group": "Property/Casualty Insurance",
+    "code": "329180",
+    "name": "HD Hyundai Heavy Industries Co., Ltd.",
+    "group": "Trucks/Construction/Farm Machinery",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 44500.0,
-    "pattern_low": 30900.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 48060 이상이면 포기)",
-    "stop_plan": "max(30900, 진입가×0.93)"
-   },
-   {
-    "code": "232140",
-    "name": "YC Corporation",
-    "group": "Electronic Equipment/Instruments",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 17090.0,
-    "pattern_low": 12540.0,
+    "signal_close": 275000.0,
+    "pattern_low": 235500.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 18457 이상이면 포기)",
-    "stop_plan": "max(12540, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 297000 이상이면 포기)",
+    "stop_plan": "max(235500, 진입가×0.93)"
    },
    {
-    "code": "310210",
-    "name": "Voronoi, Inc.",
-    "group": "Pharmaceuticals: Major",
+    "code": "115440",
+    "name": "WooriNet, Inc.",
+    "group": "Telecommunications Equipment",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 201000.0,
-    "pattern_low": 141000.0,
+    "signal_close": 13880.0,
+    "pattern_low": 10170.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 217080 이상이면 포기)",
-    "stop_plan": "max(141000, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 14990 이상이면 포기)",
+    "stop_plan": "max(10170, 진입가×0.93)"
+   },
+   {
+    "code": "012210",
+    "name": "Sammi Metal Products Co., Ltd.",
+    "group": "Metal Fabrication",
+    "pattern": "triangle",
+    "patterns": [
+     "triangle"
+    ],
+    "signal_close": 8490.0,
+    "pattern_low": 6515.91,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 9169 이상이면 포기)",
+    "stop_plan": "max(6516, 진입가×0.93)"
+   },
+   {
+    "code": "062970",
+    "name": "KOREA ADVANCED MATERIALS Co.,Ltd.",
+    "group": "Computer Communications",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 2740.0,
+    "pattern_low": 2305.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 2959 이상이면 포기)",
+    "stop_plan": "max(2305, 진입가×0.93)"
    }
   ],
   "hold_10": [
    {
-    "code": "064400",
-    "name": "LG CNS Co., Ltd.",
-    "group": "Information Technology Services",
+    "code": "028050",
+    "name": "SAMSUNG E&A CO. LTD.",
+    "group": "Engineering & Construction",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 71800.0,
+    "pattern_low": 56300.0,
+    "sync_by": "week",
+    "entry_plan": "내일 시가 (시가가 77544 이상이면 포기)",
+    "stop_plan": "max(56300, 진입가×0.93)"
+   },
+   {
+    "code": "034020",
+    "name": "Doosan Enerbility Co., Ltd.",
+    "group": "Trucks/Construction/Farm Machinery",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 98500.0,
-    "pattern_low": 88600.0,
+    "signal_close": 50400.0,
+    "pattern_low": 45850.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 106380 이상이면 포기)",
-    "stop_plan": "max(88600, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 54432 이상이면 포기)",
+    "stop_plan": "max(45850, 진입가×0.93)"
    },
    {
     "code": "136540",
@@ -257,41 +318,69 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 23700.0,
+    "signal_close": 25150.0,
     "pattern_low": 17060.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 25596 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 27162 이상이면 포기)",
     "stop_plan": "max(17060, 진입가×0.93)"
    },
    {
-    "code": "232140",
-    "name": "YC Corporation",
-    "group": "Electronic Equipment/Instruments",
+    "code": "329180",
+    "name": "HD Hyundai Heavy Industries Co., Ltd.",
+    "group": "Trucks/Construction/Farm Machinery",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 17090.0,
-    "pattern_low": 12540.0,
+    "signal_close": 275000.0,
+    "pattern_low": 235500.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 18457 이상이면 포기)",
-    "stop_plan": "max(12540, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 297000 이상이면 포기)",
+    "stop_plan": "max(235500, 진입가×0.93)"
+   },
+   {
+    "code": "062970",
+    "name": "KOREA ADVANCED MATERIALS Co.,Ltd.",
+    "group": "Computer Communications",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 2740.0,
+    "pattern_low": 2305.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 2959 이상이면 포기)",
+    "stop_plan": "max(2305, 진입가×0.93)"
    }
   ],
   "risk_2": [
    {
-    "code": "064400",
-    "name": "LG CNS Co., Ltd.",
-    "group": "Information Technology Services",
+    "code": "028050",
+    "name": "SAMSUNG E&A CO. LTD.",
+    "group": "Engineering & Construction",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 71800.0,
+    "pattern_low": 56300.0,
+    "sync_by": "week",
+    "entry_plan": "내일 시가 (시가가 77544 이상이면 포기)",
+    "stop_plan": "max(56300, 진입가×0.93)"
+   },
+   {
+    "code": "034020",
+    "name": "Doosan Enerbility Co., Ltd.",
+    "group": "Trucks/Construction/Farm Machinery",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 98500.0,
-    "pattern_low": 88600.0,
+    "signal_close": 50400.0,
+    "pattern_low": 45850.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 106380 이상이면 포기)",
-    "stop_plan": "max(88600, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 54432 이상이면 포기)",
+    "stop_plan": "max(45850, 진입가×0.93)"
    },
    {
     "code": "136540",
@@ -301,46 +390,74 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 23700.0,
+    "signal_close": 25150.0,
     "pattern_low": 17060.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 25596 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 27162 이상이면 포기)",
     "stop_plan": "max(17060, 진입가×0.93)"
    },
    {
-    "code": "232140",
-    "name": "YC Corporation",
-    "group": "Electronic Equipment/Instruments",
+    "code": "329180",
+    "name": "HD Hyundai Heavy Industries Co., Ltd.",
+    "group": "Trucks/Construction/Farm Machinery",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 17090.0,
-    "pattern_low": 12540.0,
+    "signal_close": 275000.0,
+    "pattern_low": 235500.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 18457 이상이면 포기)",
-    "stop_plan": "max(12540, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 297000 이상이면 포기)",
+    "stop_plan": "max(235500, 진입가×0.93)"
+   },
+   {
+    "code": "062970",
+    "name": "KOREA ADVANCED MATERIALS Co.,Ltd.",
+    "group": "Computer Communications",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 2740.0,
+    "pattern_low": 2305.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 2959 이상이면 포기)",
+    "stop_plan": "max(2305, 진입가×0.93)"
    }
   ],
   "no_flag": [
    {
-    "code": "232140",
-    "name": "YC Corporation",
-    "group": "Electronic Equipment/Instruments",
+    "code": "028050",
+    "name": "SAMSUNG E&A CO. LTD.",
+    "group": "Engineering & Construction",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 17090.0,
-    "pattern_low": 12540.0,
+    "signal_close": 71800.0,
+    "pattern_low": 56300.0,
+    "sync_by": "week",
+    "entry_plan": "내일 시가 (시가가 77544 이상이면 포기)",
+    "stop_plan": "max(56300, 진입가×0.93)"
+   },
+   {
+    "code": "329180",
+    "name": "HD Hyundai Heavy Industries Co., Ltd.",
+    "group": "Trucks/Construction/Farm Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 275000.0,
+    "pattern_low": 235500.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 18457 이상이면 포기)",
-    "stop_plan": "max(12540, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 297000 이상이면 포기)",
+    "stop_plan": "max(235500, 진입가×0.93)"
    }
   ]
  },
- "signal_date": "2026-12-17",
- "signals_frozen": true,
+ "signal_date": "2026-12-18",
+ "signals_frozen": false,
  "frozen_dates": [
   "2026-10-06",
   "2026-10-07",
@@ -389,21 +506,21 @@
  "variants": {
   "base": {
    "label": "동조 업종 + 패턴 돌파 (기본)",
-   "signals": 80,
-   "trades": 20,
+   "signals": 85,
+   "trades": 21,
    "wins": 2,
-   "win_rate": 10.0,
+   "win_rate": 9.52,
    "avg_win_pct": 23.1,
-   "avg_loss_pct": -7.36,
-   "payoff": 3.03,
-   "profit_factor": 0.34,
-   "total_return_pct": 1.13,
-   "equity_final": 10113289,
+   "avg_loss_pct": -7.11,
+   "payoff": 3.14,
+   "profit_factor": 0.33,
+   "total_return_pct": 0.1,
+   "equity_final": 10010489,
    "max_drawdown_pct": 10.79,
-   "avg_hold_days": 6.1,
+   "avg_hold_days": 6.76,
    "skipped": {
     "gap": 1,
-    "limit": 50,
+    "limit": 52,
     "cooldown": 5,
     "size": 1,
     "no_bar": 0,
@@ -426,16 +543,16 @@
      "pnl_krw": -321308
     },
     "triangle": {
-     "n": 2,
+     "n": 3,
      "wins": 1,
-     "pnl_krw": 36532
+     "pnl_krw": 3299
     }
    },
    "by_sync": {
     "day": {
-     "n": 19,
+     "n": 20,
      "wins": 2,
-     "pnl_krw": -1036093
+     "pnl_krw": -1069326
     },
     "week": {
      "n": 1,
@@ -450,35 +567,22 @@
      "pnl_krw": -1713422
     },
     "hold20": {
-     "n": 2,
+     "n": 3,
      "wins": 2,
-     "pnl_krw": 576822
+     "pnl_krw": 543589
     }
    },
    "by_year": {
     "2026": {
-     "n": 20,
+     "n": 21,
      "wins": 2,
-     "pnl_krw": -1136600
+     "pnl_krw": -1169833
     }
    },
    "yearly_return_pct": {
-    "2026": 1.13
+    "2026": 0.1
    },
    "open_positions": [
-    {
-     "code": "090430",
-     "name": "Amorepacific Corp.",
-     "group": "Household/Personal Care",
-     "pattern": "triangle",
-     "entry_date": "2026-11-20",
-     "entry": 142125.1,
-     "stop": 132176.34,
-     "shares": 9,
-     "bars_held": 20,
-     "last_close": 138100.0,
-     "unrealized_pct": -2.83
-    },
     {
      "code": "319400",
      "name": null,
@@ -488,9 +592,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 78,
-     "bars_held": 17,
-     "last_close": 18440.0,
-     "unrealized_pct": 9.43
+     "bars_held": 18,
+     "last_close": 18320.0,
+     "unrealized_pct": 8.72
     },
     {
      "code": "125490",
@@ -501,9 +605,9 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 116,
-     "bars_held": 17,
-     "last_close": 14340.0,
-     "unrealized_pct": 27.54
+     "bars_held": 18,
+     "last_close": 14160.0,
+     "unrealized_pct": 25.94
     },
     {
      "code": "263860",
@@ -514,9 +618,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 32,
-     "bars_held": 16,
-     "last_close": 64700.0,
-     "unrealized_pct": 60.07
+     "bars_held": 17,
+     "last_close": 64900.0,
+     "unrealized_pct": 60.56
     },
     {
      "code": "027360",
@@ -527,15 +631,28 @@
      "entry": 4067.16,
      "stop": 3782.46,
      "shares": 371,
-     "bars_held": 3,
-     "last_close": 4140.0,
-     "unrealized_pct": 1.79
+     "bars_held": 4,
+     "last_close": 3915.0,
+     "unrealized_pct": -3.74
+    },
+    {
+     "code": "064400",
+     "name": "LG CNS Co., Ltd.",
+     "group": "Information Technology Services",
+     "pattern": "flag",
+     "entry_date": "2026-12-18",
+     "entry": 97090.4,
+     "stop": 90294.07,
+     "shares": 14,
+     "bars_held": 1,
+     "last_close": 97200.0,
+     "unrealized_pct": 0.11
     }
    ]
   },
   "no_sector": {
    "label": "패턴 돌파만 (업종 동조 없음, 대조군)",
-   "signals": 204,
+   "signals": 212,
    "trades": 39,
    "wins": 4,
    "win_rate": 10.26,
@@ -543,14 +660,14 @@
    "avg_loss_pct": -7.21,
    "payoff": 3.09,
    "profit_factor": 0.35,
-   "total_return_pct": -12.56,
-   "equity_final": 8744486,
+   "total_return_pct": -14.54,
+   "equity_final": 8546051,
    "max_drawdown_pct": 20.82,
    "avg_hold_days": 5.08,
    "skipped": {
     "gap": 1,
-    "limit": 153,
-    "cooldown": 30,
+    "limit": 158,
+    "cooldown": 33,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
@@ -614,7 +731,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -12.56
+    "2026": -14.54
    },
    "open_positions": [
     {
@@ -626,9 +743,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 68,
-     "bars_held": 17,
-     "last_close": 18440.0,
-     "unrealized_pct": 9.43
+     "bars_held": 18,
+     "last_close": 18320.0,
+     "unrealized_pct": 8.72
     },
     {
      "code": "263860",
@@ -639,9 +756,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 28,
-     "bars_held": 16,
-     "last_close": 64700.0,
-     "unrealized_pct": 60.07
+     "bars_held": 17,
+     "last_close": 64900.0,
+     "unrealized_pct": 60.56
     },
     {
      "code": "027360",
@@ -652,9 +769,9 @@
      "entry": 4067.16,
      "stop": 3782.46,
      "shares": 329,
-     "bars_held": 3,
-     "last_close": 4140.0,
-     "unrealized_pct": 1.79
+     "bars_held": 4,
+     "last_close": 3915.0,
+     "unrealized_pct": -3.74
     },
     {
      "code": "100790",
@@ -665,9 +782,9 @@
      "entry": 21965.7,
      "stop": 20428.1,
      "shares": 55,
-     "bars_held": 1,
-     "last_close": 22350.0,
-     "unrealized_pct": 1.75
+     "bars_held": 2,
+     "last_close": 20800.0,
+     "unrealized_pct": -5.31
     },
     {
      "code": "036540",
@@ -678,15 +795,15 @@
      "entry": 10040.03,
      "stop": 9337.23,
      "shares": 122,
-     "bars_held": 1,
-     "last_close": 9870.0,
-     "unrealized_pct": -1.69
+     "bars_held": 2,
+     "last_close": 9570.0,
+     "unrealized_pct": -4.68
     }
    ]
   },
   "hold_10": {
    "label": "동조 + 패턴, 보유 10일",
-   "signals": 79,
+   "signals": 84,
    "trades": 32,
    "wins": 5,
    "win_rate": 15.62,
@@ -694,14 +811,14 @@
    "avg_loss_pct": -6.5,
    "payoff": 3.04,
    "profit_factor": 0.56,
-   "total_return_pct": -7.12,
-   "equity_final": 9287919,
+   "total_return_pct": -8.64,
+   "equity_final": 9136469,
    "max_drawdown_pct": 12.95,
    "avg_hold_days": 5,
    "skipped": {
     "gap": 0,
-    "limit": 39,
-    "cooldown": 8,
+    "limit": 41,
+    "cooldown": 9,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
@@ -755,7 +872,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -7.12
+    "2026": -8.64
    },
    "open_positions": [
     {
@@ -767,9 +884,9 @@
      "entry": 456365.0,
      "stop": 424419.45,
      "shares": 2,
-     "bars_held": 5,
-     "last_close": 474500.0,
-     "unrealized_pct": 3.97
+     "bars_held": 6,
+     "last_close": 470000.0,
+     "unrealized_pct": 2.99
     },
     {
      "code": "0039P0",
@@ -780,9 +897,9 @@
      "entry": 12276.72,
      "stop": 11417.35,
      "shares": 109,
-     "bars_held": 5,
-     "last_close": 14290.0,
-     "unrealized_pct": 16.4
+     "bars_held": 6,
+     "last_close": 14500.0,
+     "unrealized_pct": 18.11
     },
     {
      "code": "027360",
@@ -793,9 +910,9 @@
      "entry": 4067.16,
      "stop": 3782.46,
      "shares": 327,
-     "bars_held": 3,
-     "last_close": 4140.0,
-     "unrealized_pct": 1.79
+     "bars_held": 4,
+     "last_close": 3915.0,
+     "unrealized_pct": -3.74
     },
     {
      "code": "100790",
@@ -806,31 +923,44 @@
      "entry": 21965.7,
      "stop": 20428.1,
      "shares": 60,
+     "bars_held": 2,
+     "last_close": 20800.0,
+     "unrealized_pct": -5.31
+    },
+    {
+     "code": "064400",
+     "name": "LG CNS Co., Ltd.",
+     "group": "Information Technology Services",
+     "pattern": "flag",
+     "entry_date": "2026-12-18",
+     "entry": 97090.4,
+     "stop": 90294.07,
+     "shares": 13,
      "bars_held": 1,
-     "last_close": 22350.0,
-     "unrealized_pct": 1.75
+     "last_close": 97200.0,
+     "unrealized_pct": 0.11
     }
    ]
   },
   "risk_2": {
    "label": "동조 + 패턴, 위험 2% (명목 상한 30%)",
-   "signals": 84,
-   "trades": 16,
+   "signals": 89,
+   "trades": 17,
    "wins": 2,
-   "win_rate": 12.5,
+   "win_rate": 11.76,
    "avg_win_pct": 23.1,
-   "avg_loss_pct": -7.3,
-   "payoff": 2.99,
-   "profit_factor": 0.43,
-   "total_return_pct": 0.66,
-   "equity_final": 10066129,
+   "avg_loss_pct": -6.99,
+   "payoff": 3.13,
+   "profit_factor": 0.42,
+   "total_return_pct": -0.84,
+   "equity_final": 9915623,
    "max_drawdown_pct": 16.49,
-   "avg_hold_days": 5.06,
+   "avg_hold_days": 5.94,
    "skipped": {
     "gap": 1,
     "limit": 0,
     "cooldown": 1,
-    "size": 61,
+    "size": 64,
     "no_bar": 0,
     "pattern": 0
    },
@@ -851,16 +981,16 @@
      "pnl_krw": -704095
     },
     "triangle": {
-     "n": 1,
+     "n": 2,
      "wins": 1,
-     "pnl_krw": 266315
+     "pnl_krw": 199849
     }
    },
    "by_sync": {
     "day": {
-     "n": 14,
+     "n": 15,
      "wins": 2,
-     "pnl_krw": -1190449
+     "pnl_krw": -1256915
     },
     "week": {
      "n": 2,
@@ -875,35 +1005,22 @@
      "pnl_krw": -2608985
     },
     "hold20": {
-     "n": 2,
+     "n": 3,
      "wins": 2,
-     "pnl_krw": 1115671
+     "pnl_krw": 1049205
     }
    },
    "by_year": {
     "2026": {
-     "n": 16,
+     "n": 17,
      "wins": 2,
-     "pnl_krw": -1493314
+     "pnl_krw": -1559780
     }
    },
    "yearly_return_pct": {
-    "2026": 0.66
+    "2026": -0.84
    },
    "open_positions": [
-    {
-     "code": "090430",
-     "name": "Amorepacific Corp.",
-     "group": "Household/Personal Care",
-     "pattern": "triangle",
-     "entry_date": "2026-11-20",
-     "entry": 142125.1,
-     "stop": 132176.34,
-     "shares": 18,
-     "bars_held": 20,
-     "last_close": 138100.0,
-     "unrealized_pct": -2.83
-    },
     {
      "code": "263860",
      "name": "GENIANS, INC.",
@@ -913,9 +1030,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 65,
-     "bars_held": 16,
-     "last_close": 64700.0,
-     "unrealized_pct": 60.07
+     "bars_held": 17,
+     "last_close": 64900.0,
+     "unrealized_pct": 60.56
     },
     {
      "code": "027360",
@@ -926,33 +1043,33 @@
      "entry": 4067.16,
      "stop": 3782.46,
      "shares": 755,
-     "bars_held": 3,
-     "last_close": 4140.0,
-     "unrealized_pct": 1.79
+     "bars_held": 4,
+     "last_close": 3915.0,
+     "unrealized_pct": -3.74
     }
    ]
   },
   "no_flag": {
    "label": "동조 + 패턴, 깃발형 제외",
-   "signals": 41,
-   "trades": 18,
+   "signals": 43,
+   "trades": 19,
    "wins": 2,
-   "win_rate": 11.11,
+   "win_rate": 10.53,
    "avg_win_pct": 23.1,
-   "avg_loss_pct": -7.35,
-   "payoff": 3.15,
+   "avg_loss_pct": -7.07,
+   "payoff": 3.28,
    "profit_factor": 0.39,
-   "total_return_pct": -4.8,
-   "equity_final": 9519931,
-   "max_drawdown_pct": 9.74,
-   "avg_hold_days": 6.89,
+   "total_return_pct": -5.48,
+   "equity_final": 9452156,
+   "max_drawdown_pct": 10.38,
+   "avg_hold_days": 7.58,
    "skipped": {
     "gap": 1,
     "limit": 18,
     "cooldown": 3,
     "size": 0,
     "no_bar": 0,
-    "pattern": 11
+    "pattern": 14
    },
    "by_pattern": {
     "cup_handle": {
@@ -966,16 +1083,16 @@
      "pnl_krw": -415944
     },
     "triangle": {
-     "n": 4,
+     "n": 5,
      "wins": 1,
-     "pnl_krw": -118197
+     "pnl_krw": -151430
     }
    },
    "by_sync": {
     "day": {
-     "n": 17,
+     "n": 18,
      "wins": 2,
-     "pnl_krw": -839872
+     "pnl_krw": -873105
     },
     "week": {
      "n": 1,
@@ -990,35 +1107,22 @@
      "pnl_krw": -1561162
     },
     "hold20": {
-     "n": 2,
+     "n": 3,
      "wins": 2,
-     "pnl_krw": 614501
+     "pnl_krw": 581268
     }
    },
    "by_year": {
     "2026": {
-     "n": 18,
+     "n": 19,
      "wins": 2,
-     "pnl_krw": -946661
+     "pnl_krw": -979894
     }
    },
    "yearly_return_pct": {
-    "2026": -4.8
+    "2026": -5.48
    },
    "open_positions": [
-    {
-     "code": "090430",
-     "name": "Amorepacific Corp.",
-     "group": "Household/Personal Care",
-     "pattern": "triangle",
-     "entry_date": "2026-11-20",
-     "entry": 142125.1,
-     "stop": 132176.34,
-     "shares": 9,
-     "bars_held": 20,
-     "last_close": 138100.0,
-     "unrealized_pct": -2.83
-    },
     {
      "code": "319400",
      "name": null,
@@ -1028,9 +1132,9 @@
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 81,
-     "bars_held": 17,
-     "last_close": 18440.0,
-     "unrealized_pct": 9.43
+     "bars_held": 18,
+     "last_close": 18320.0,
+     "unrealized_pct": 8.72
     },
     {
      "code": "125490",
@@ -1041,9 +1145,22 @@
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 121,
-     "bars_held": 17,
-     "last_close": 14340.0,
-     "unrealized_pct": 27.54
+     "bars_held": 18,
+     "last_close": 14160.0,
+     "unrealized_pct": 25.94
+    },
+    {
+     "code": "232140",
+     "name": "YC Corporation",
+     "group": "Electronic Equipment/Instruments",
+     "pattern": "box",
+     "entry_date": "2026-12-18",
+     "entry": 16950.7,
+     "stop": 15764.15,
+     "shares": 80,
+     "bars_held": 1,
+     "last_close": 16460.0,
+     "unrealized_pct": -2.89
     }
    ]
   }
@@ -1389,7 +1506,7 @@
    },
    {
     "code": "232140",
-    "name": "YC Corporation",
+    "name": null,
     "group": "Electronic Equipment/Instruments",
     "pattern": "flag",
     "patterns": [
@@ -1495,6 +1612,29 @@
     "pnl_krw": -105829,
     "pnl_pct": -7.45,
     "hold_days": 4,
+    "gap": false
+   },
+   {
+    "code": "090430",
+    "name": "Amorepacific Corp.",
+    "group": "Household/Personal Care",
+    "pattern": "triangle",
+    "patterns": [
+     "box",
+     "triangle"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-19",
+    "entry_date": "2026-11-20",
+    "entry": 142125.1,
+    "stop": 132176.34,
+    "exit_date": "2026-12-18",
+    "exit": 138682.7,
+    "why": "hold20",
+    "shares": 9,
+    "pnl_krw": -33233,
+    "pnl_pct": -2.6,
+    "hold_days": 20,
     "gap": false
    }
   ],
@@ -2170,7 +2310,7 @@
    },
    {
     "code": "232140",
-    "name": "YC Corporation",
+    "name": null,
     "group": "Electronic Equipment/Instruments",
     "pattern": "flag",
     "patterns": [
@@ -2756,7 +2896,7 @@
    },
    {
     "code": "232140",
-    "name": "YC Corporation",
+    "name": null,
     "group": "Electronic Equipment/Instruments",
     "pattern": "flag",
     "patterns": [
@@ -2911,28 +3051,6 @@
     "gap": false
    },
    {
-    "code": "192820",
-    "name": null,
-    "group": "Household/Personal Care",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-25",
-    "entry_date": "2026-11-26",
-    "entry": 327981.0,
-    "stop": 305022.33,
-    "exit_date": "2026-12-10",
-    "exit": 328511.5,
-    "why": "hold10",
-    "shares": 3,
-    "pnl_krw": -182,
-    "pnl_pct": -0.02,
-    "hold_days": 10,
-    "gap": false
-   },
-   {
     "code": "263860",
     "name": "GENIANS, INC.",
     "group": "Packaged Software",
@@ -2951,6 +3069,28 @@
     "shares": 31,
     "pnl_krw": 736976,
     "pnl_pct": 58.81,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
+    "code": "192820",
+    "name": null,
+    "group": "Household/Personal Care",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-25",
+    "entry_date": "2026-11-26",
+    "entry": 327981.0,
+    "stop": 305022.33,
+    "exit_date": "2026-12-10",
+    "exit": 328511.5,
+    "why": "hold10",
+    "shares": 3,
+    "pnl_krw": -182,
+    "pnl_pct": -0.02,
     "hold_days": 10,
     "gap": false
    },
@@ -3339,7 +3479,7 @@
    },
    {
     "code": "232140",
-    "name": "YC Corporation",
+    "name": null,
     "group": "Electronic Equipment/Instruments",
     "pattern": "flag",
     "patterns": [
@@ -3445,6 +3585,29 @@
     "pnl_krw": -223964,
     "pnl_pct": -7.45,
     "hold_days": 4,
+    "gap": false
+   },
+   {
+    "code": "090430",
+    "name": "Amorepacific Corp.",
+    "group": "Household/Personal Care",
+    "pattern": "triangle",
+    "patterns": [
+     "box",
+     "triangle"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-19",
+    "entry_date": "2026-11-20",
+    "entry": 142125.1,
+    "stop": 132176.34,
+    "exit_date": "2026-12-18",
+    "exit": 138682.7,
+    "why": "hold20",
+    "shares": 18,
+    "pnl_krw": -66466,
+    "pnl_pct": -2.6,
+    "hold_days": 20,
     "gap": false
    }
   ],
@@ -3853,6 +4016,29 @@
     "pnl_krw": -104233,
     "pnl_pct": -7.45,
     "hold_days": 2,
+    "gap": false
+   },
+   {
+    "code": "090430",
+    "name": "Amorepacific Corp.",
+    "group": "Household/Personal Care",
+    "pattern": "triangle",
+    "patterns": [
+     "box",
+     "triangle"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-19",
+    "entry_date": "2026-11-20",
+    "entry": 142125.1,
+    "stop": 132176.34,
+    "exit_date": "2026-12-18",
+    "exit": 138682.7,
+    "why": "hold20",
+    "shares": 9,
+    "pnl_krw": -33233,
+    "pnl_pct": -2.6,
+    "hold_days": 20,
     "gap": false
    }
   ]

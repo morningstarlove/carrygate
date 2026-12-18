@@ -1,29 +1,29 @@
 {
   "schema": "carrygate-verdict/1",
   "date": "2026-12-18",
-  "generated_at_utc": "2026-12-18T05:48:47Z",
+  "generated_at_utc": "2026-12-18T07:15:27Z",
   "criteria_sealed": "2026-11-18",
   "tracks": {
     "kr_breakout": {
       "variant": "base",
-      "forward_days": 52,
+      "forward_days": 53,
       "rule_fixed": "2026-10-05",
-      "trades": 20,
+      "trades": 21,
       "wins": 2,
-      "win_rate_pct": 10.0,
-      "total_return_pct": 1.13,
+      "win_rate_pct": 9.52,
+      "total_return_pct": 0.1,
       "max_drawdown_pct": 10.79,
-      "signals": 80,
-      "skipped_no_slot": 50,
+      "signals": 85,
+      "skipped_no_slot": 52,
       "backtest_win_rate_pct": 29.35,
       "luck": {
-        "expected_wins": 5.87,
+        "expected_wins": 6.16,
         "actual_wins": 2,
-        "z": -1.9
+        "z": -2.0
       },
       "checks": {
         "win_rate": {
-          "value": 10.0,
+          "value": 9.52,
           "fail_below": 15.0,
           "pass_at_least": 20.0,
           "ok": false,
@@ -36,9 +36,9 @@
           "ok": true
         },
         "hold20_win_share": {
-          "trades": 2,
+          "trades": 3,
           "wins": 2,
-          "share": 1.0,
+          "share": 0.67,
           "fail_below": 0.6,
           "applies": false,
           "fail": false
@@ -54,11 +54,11 @@
         "variant": "no_sector",
         "trades": 39,
         "win_rate_pct": 10.26,
-        "total_return_pct": -12.56,
-        "return_delta_pct": 13.69
+        "total_return_pct": -14.54,
+        "return_delta_pct": 14.64
       },
       "status": "FAIL",
-      "reason": "승률 10.0% < 15% — 사전 등록 기준 미달"
+      "reason": "승률 9.5% < 15% — 사전 등록 기준 미달"
     },
     "turtle": {
       "rule_fixed": "2026-10-02",
