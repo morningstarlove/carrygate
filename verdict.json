@@ -1,7 +1,7 @@
 {
   "schema": "carrygate-verdict/1",
-  "date": "2026-12-18",
-  "generated_at_utc": "2026-12-18T13:31:51Z",
+  "date": "2026-12-19",
+  "generated_at_utc": "2026-12-19T05:37:50Z",
   "criteria_sealed": "2026-11-18",
   "tracks": {
     "kr_breakout": {
@@ -63,8 +63,8 @@
     "turtle": {
       "rule_fixed": "2026-10-02",
       "status": "NOT_YET",
-      "reason": "순방향 합계 8건: upbit=NOT_YET, okx=NOT_YET",
-      "forward_trades_total": 8,
+      "reason": "순방향 합계 9건: upbit=NOT_YET, okx=NOT_YET",
+      "forward_trades_total": 9,
       "venues": {
         "upbit": {
           "trades": 1,
@@ -74,7 +74,7 @@
           "profit_factor": 0.0,
           "avg_r": -2.11,
           "backtest_win_rate_pct": 35.1351,
-          "backtest_profit_factor": 1.5653,
+          "backtest_profit_factor": 1.566,
           "backtest_trades": 111,
           "luck": {
             "expected_wins": 0.35,
@@ -97,7 +97,7 @@
           },
           "warnings": [],
           "interpretation": {
-            "false_pass_pct": 41.16,
+            "false_pass_pct": 41.13,
             "miss_pct": 24.14,
             "wins_needed": 6,
             "per_trade_sharpe": 0.2,
@@ -109,19 +109,19 @@
           "reason": "순방향 1건 — 최소 20건 전에는 판단하지 않는다"
         },
         "okx": {
-          "trades": 7,
-          "wins": 4,
-          "win_rate_pct": 57.14,
-          "net_pct": 3.3246,
-          "profit_factor": 1.941,
+          "trades": 8,
+          "wins": 5,
+          "win_rate_pct": 62.5,
+          "net_pct": 3.7586,
+          "profit_factor": 2.063,
           "avg_r": 0.48,
-          "backtest_win_rate_pct": 34.8936,
-          "backtest_profit_factor": 1.2678,
-          "backtest_trades": 235,
+          "backtest_win_rate_pct": 35.3448,
+          "backtest_profit_factor": 1.2841,
+          "backtest_trades": 232,
           "luck": {
-            "expected_wins": 2.44,
-            "actual_wins": 4,
-            "z": 1.24
+            "expected_wins": 2.83,
+            "actual_wins": 5,
+            "z": 1.61
           },
           "variants": {
             "s2_55_20": {
@@ -139,16 +139,16 @@
           },
           "warnings": [],
           "interpretation": {
-            "false_pass_pct": 38.1,
-            "miss_pct": 42.06,
+            "false_pass_pct": 38.66,
+            "miss_pct": 40.4,
             "wins_needed": 7,
             "per_trade_sharpe": 0.11,
-            "min_trades_95": 230,
-            "min_trades_t3": 762,
+            "min_trades_95": 206,
+            "min_trades_t3": 684,
             "note": "false_pass = 실력 0 규칙이 이 합격선을 넘을 확률, miss = 백테스트만큼 실력이어도 못 넘을 확률, min_trades_95 = 샤프>0 을 95% 확신하는 데 필요한 건수(MinTRL), min_trades_t3 = t>3 기준 건수. PASS = 소액 시험 후보"
           },
           "status": "NOT_YET",
-          "reason": "순방향 7건 — 최소 20건 전에는 판단하지 않는다"
+          "reason": "순방향 8건 — 최소 20건 전에는 판단하지 않는다"
         }
       }
     },
@@ -165,13 +165,13 @@
           "net_pct": -9.8576,
           "profit_factor": 0.0,
           "avg_r": -0.79,
-          "backtest_win_rate_pct": 33.1169,
-          "backtest_profit_factor": 2.0174,
-          "backtest_trades": 154,
+          "backtest_win_rate_pct": 33.3333,
+          "backtest_profit_factor": 2.0408,
+          "backtest_trades": 153,
           "luck": {
-            "expected_wins": 4.31,
+            "expected_wins": 4.33,
             "actual_wins": 0,
-            "z": -2.54
+            "z": -2.55
           },
           "variants": {
             "no_vol": {
@@ -188,15 +188,15 @@
             }
           },
           "warnings": [
-            "운 보정 z -2.54 — 백테스트 승률대로면 4.3승 기대, 실제 0승"
+            "운 보정 z -2.55 — 백테스트 승률대로면 4.3승 기대, 실제 0승"
           ],
           "interpretation": {
-            "false_pass_pct": 18.63,
-            "miss_pct": 30.44,
+            "false_pass_pct": 18.54,
+            "miss_pct": 29.72,
             "wins_needed": 6,
-            "per_trade_sharpe": 0.28,
-            "min_trades_95": 34,
-            "min_trades_t3": 111,
+            "per_trade_sharpe": 0.29,
+            "min_trades_95": 33,
+            "min_trades_t3": 108,
             "note": "false_pass = 실력 0 규칙이 이 합격선을 넘을 확률, miss = 백테스트만큼 실력이어도 못 넘을 확률, min_trades_95 = 샤프>0 을 95% 확신하는 데 필요한 건수(MinTRL), min_trades_t3 = t>3 기준 건수. PASS = 소액 시험 후보"
           },
           "status": "NOT_YET",
@@ -209,13 +209,13 @@
           "net_pct": -13.3088,
           "profit_factor": 0.0,
           "avg_r": -0.79,
-          "backtest_win_rate_pct": 28.2209,
-          "backtest_profit_factor": 0.9006,
-          "backtest_trades": 163,
+          "backtest_win_rate_pct": 28.3951,
+          "backtest_profit_factor": 0.9054,
+          "backtest_trades": 162,
           "luck": {
-            "expected_wins": 5.08,
+            "expected_wins": 5.11,
             "actual_wins": 0,
-            "z": -2.66
+            "z": -2.67
           },
           "variants": {
             "no_vol": {
@@ -232,11 +232,11 @@
             }
           },
           "warnings": [
-            "운 보정 z -2.66 — 백테스트 승률대로면 5.1승 기대, 실제 0승"
+            "운 보정 z -2.67 — 백테스트 승률대로면 5.1승 기대, 실제 0승"
           ],
           "interpretation": {
-            "false_pass_pct": 23.97,
-            "miss_pct": 82.34,
+            "false_pass_pct": 24.19,
+            "miss_pct": 81.87,
             "wins_needed": 8,
             "per_trade_sharpe": -0.05,
             "min_trades_95": null,
@@ -519,171 +519,171 @@
       }
     },
     "scalp": {
-      "history_days": 81,
+      "history_days": 82,
       "combos": 810,
       "candidates": 3,
       "top": [
         {
           "key": "hyperliquid:LINK:30m:vwap_fade_lim",
-          "net_pct": 15.244,
-          "days": 66,
+          "net_pct": 11.972,
+          "days": 67,
           "pos_days": 41,
-          "trades": 102
+          "trades": 103
         },
         {
           "key": "hyperliquid:LINK:30m:vwap_fade",
-          "net_pct": 13.068,
-          "days": 66,
+          "net_pct": 9.749,
+          "days": 67,
           "pos_days": 41,
-          "trades": 102
+          "trades": 103
         },
         {
           "key": "okx:XRP:30m:mr_z20_lim",
-          "net_pct": 7.942,
-          "days": 66,
-          "pos_days": 40,
-          "trades": 128
+          "net_pct": 8.968,
+          "days": 67,
+          "pos_days": 41,
+          "trades": 130
         }
       ],
       "warnings": [],
       "noise_floor": {
         "sims": 500,
         "seed": 7,
-        "median": 12,
-        "p95": 18,
-        "max": 24,
+        "median": 9,
+        "p95": 15,
+        "max": 21,
         "note": "부호 뒤집기(실력 0) 기록에 같은 후보 규칙을 적용했을 때 뜨는 후보 수. 실제 후보 수가 median 이하면 운으로 설명된다"
       },
       "status": "NOT_YET",
-      "reason": "누적 81일, 후보 3개 ≤ 잡음 바닥 중앙값 12개 (실력 0 이어도 조합 810개 중 이만큼 뜬다) — 운으로 설명된다, 판단 보류"
+      "reason": "누적 82일, 후보 3개 ≤ 잡음 바닥 중앙값 9개 (실력 0 이어도 조합 810개 중 이만큼 뜬다) — 운으로 설명된다, 판단 보류"
     },
     "forecast": {
-      "days": 39,
-      "points": 468,
+      "days": 40,
+      "points": 480,
       "first_date": "2026-11-09",
-      "last_date": "2026-12-17",
+      "last_date": "2026-12-18",
       "missing_days": 0,
-      "base_up_rate": 0.4295,
+      "base_up_rate": 0.4417,
       "size": {
         "all": {
           "n": {
-            "low": 113,
-            "mid": 168,
-            "high": 187
+            "low": 114,
+            "mid": 171,
+            "high": 195
           },
           "mean_abs_pct": {
-            "low": 1.6186,
-            "mid": 1.832,
-            "high": 3.045
+            "low": 1.6182,
+            "mid": 1.8148,
+            "high": 3.0041
           },
-          "ratio_high_low": 1.8813
+          "ratio_high_low": 1.8564
         },
         "first_half": {
           "n": {
-            "low": 29,
-            "mid": 92,
+            "low": 32,
+            "mid": 101,
             "high": 107
           },
           "mean_abs_pct": {
-            "low": 1.7668,
-            "mid": 2.0387,
+            "low": 1.705,
+            "mid": 2.0,
             "high": 2.8054
           },
-          "ratio_high_low": 1.5878
+          "ratio_high_low": 1.6454
         },
         "second_half": {
           "n": {
-            "low": 84,
-            "mid": 76,
-            "high": 80
+            "low": 82,
+            "mid": 70,
+            "high": 88
           },
           "mean_abs_pct": {
-            "low": 1.5674,
-            "mid": 1.5817,
-            "high": 3.3654
+            "low": 1.5844,
+            "mid": 1.5476,
+            "high": 3.2458
           },
-          "ratio_high_low": 2.1471
+          "ratio_high_low": 2.0486
         }
       },
       "direction": {
         "all": {
           "D1": {
-            "n": 468,
-            "decisive": 457,
-            "hits": 262,
-            "hit_rate": 0.5733,
-            "brier": 0.2497
+            "n": 480,
+            "decisive": 469,
+            "hits": 265,
+            "hit_rate": 0.565,
+            "brier": 0.2508
           },
           "D2": {
-            "n": 468,
-            "decisive": 451,
-            "hits": 251,
-            "hit_rate": 0.5565,
-            "brier": 0.2656
+            "n": 480,
+            "decisive": 463,
+            "hits": 254,
+            "hit_rate": 0.5486,
+            "brier": 0.2661
           },
           "D3": {
-            "n": 468,
-            "decisive": 467,
-            "hits": 264,
-            "hit_rate": 0.5653,
-            "brier": 0.2473
+            "n": 480,
+            "decisive": 478,
+            "hits": 265,
+            "hit_rate": 0.5544,
+            "brier": 0.2486
           }
         },
         "first_half": {
           "D1": {
-            "n": 228,
-            "decisive": 223,
-            "hits": 129,
-            "hit_rate": 0.5785,
-            "brier": 0.2527
+            "n": 240,
+            "decisive": 235,
+            "hits": 138,
+            "hit_rate": 0.5872,
+            "brier": 0.2512
           },
           "D2": {
-            "n": 228,
-            "decisive": 225,
-            "hits": 127,
-            "hit_rate": 0.5644,
-            "brier": 0.269
+            "n": 240,
+            "decisive": 236,
+            "hits": 136,
+            "hit_rate": 0.5763,
+            "brier": 0.265
           },
           "D3": {
-            "n": 228,
-            "decisive": 228,
-            "hits": 123,
-            "hit_rate": 0.5395,
-            "brier": 0.2543
+            "n": 240,
+            "decisive": 240,
+            "hits": 135,
+            "hit_rate": 0.5625,
+            "brier": 0.2506
           }
         },
         "second_half": {
           "D1": {
             "n": 240,
             "decisive": 234,
-            "hits": 133,
-            "hit_rate": 0.5684,
-            "brier": 0.2469
+            "hits": 127,
+            "hit_rate": 0.5427,
+            "brier": 0.2504
           },
           "D2": {
             "n": 240,
-            "decisive": 226,
-            "hits": 124,
-            "hit_rate": 0.5487,
-            "brier": 0.2624
+            "decisive": 227,
+            "hits": 118,
+            "hit_rate": 0.5198,
+            "brier": 0.2672
           },
           "D3": {
             "n": 240,
-            "decisive": 239,
-            "hits": 141,
-            "hit_rate": 0.59,
-            "brier": 0.2408
+            "decisive": 238,
+            "hits": 130,
+            "hit_rate": 0.5462,
+            "brier": 0.2466
           }
         }
       },
       "predictors": {
         "D1": {
           "status": "NOT_YET",
-          "reason": "채점 39일 — 최소 60일 전에는 판단하지 않는다"
+          "reason": "채점 40일 — 최소 60일 전에는 판단하지 않는다"
         },
         "D2": {
           "status": "NOT_YET",
-          "reason": "채점 39일 — 최소 60일 전에는 판단하지 않는다"
+          "reason": "채점 40일 — 최소 60일 전에는 판단하지 않는다"
         }
       },
       "warnings": [],
@@ -691,35 +691,35 @@
         "sims": 500,
         "seed": 7,
         "hit_rate_median": {
-          "D1": 0.5427,
-          "D2": 0.5344,
-          "D3": 0.5696
+          "D1": 0.5352,
+          "D2": 0.527,
+          "D3": 0.5565
         },
         "hit_rate_p95": {
-          "D1": 0.5711,
-          "D2": 0.5654,
-          "D3": 0.5782
+          "D1": 0.5672,
+          "D2": 0.5659,
+          "D3": 0.5649
         }
       },
       "status": "NOT_YET",
-      "reason": "채점 39일 468건 — 최소 60일 전에는 판단하지 않는다"
+      "reason": "채점 40일 480건 — 최소 60일 전에는 판단하지 않는다"
     },
     "cycle": {
-      "forward_days": 35,
-      "bar_date": "2026-12-17",
-      "close": 44770.96,
-      "dd_pct": -64.11,
+      "forward_days": 36,
+      "bar_date": "2026-12-18",
+      "close": 45700.0,
+      "dd_pct": -63.36,
       "ladder_n": 2,
       "ladder_avg": 52474.14,
-      "ladder_mtm_pct": -14.81,
-      "dca_n": 5,
-      "dca_avg": 54614.18,
-      "dca_mtm_pct": -18.15,
-      "avg_cost_ratio": 0.9608,
+      "ladder_mtm_pct": -13.04,
+      "dca_n": 6,
+      "dca_avg": 52909.88,
+      "dca_mtm_pct": -13.76,
+      "avg_cost_ratio": 0.9918,
       "cycle_end": false,
       "warnings": [],
       "status": "NOT_YET",
-      "reason": "순방향 35일 — 최소 180일 전에는 판단하지 않는다 (분할매수 2/4)"
+      "reason": "순방향 36일 — 최소 180일 전에는 판단하지 않는다 (분할매수 2/4)"
     }
   },
   "errors": {},
