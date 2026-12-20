@@ -1,6 +1,6 @@
 {
- "date": "2026-12-19",
- "generated_at_kst": "2026-12-19 14:36",
+ "date": "2026-12-20",
+ "generated_at_kst": "2026-12-20 14:25",
  "source": "bitstamp",
  "rules": {
   "source": "bitstamp btcusd 1d close (fallback okx BTC-USDT 1Dutc)",
@@ -33,18 +33,18 @@
   "exit": "none; cycle ends on close > ath_close",
   "rule_fixed": "2026-11-13"
  },
- "bar_date": "2026-12-18",
- "close": 45700.0,
- "dd_pct": -63.36,
- "days_since_ath": 438,
- "sma200": 68996.41,
+ "bar_date": "2026-12-19",
+ "close": 47043.62,
+ "dd_pct": -62.28,
+ "days_since_ath": 439,
+ "sma200": 68898.29,
  "above_sma200": false,
- "forward_days": 36,
+ "forward_days": 37,
  "ladder": {
   "n": 2,
   "invested": 0.5,
   "avg_cost": 52474.14,
-  "mtm_pct": -13.04,
+  "mtm_pct": -10.48,
   "fills": [
    {
     "name": "L50",
@@ -65,7 +65,7 @@
   "n": 6,
   "invested": 6.0,
   "avg_cost": 52909.88,
-  "mtm_pct": -13.76,
+  "mtm_pct": -11.22,
   "last_buy": {
    "date": "2026-12-18",
    "price": 45700.0
@@ -80,14 +80,14 @@
   {
    "name": "T200",
    "rule": "종가가 200일 평균을 위로 건너는 날(낙폭 ≤ −30%)",
-   "sma200": 68996.41
+   "sma200": 68898.29
   }
  ],
  "cycle_end": null,
  "analog": {
   "2013": {
    "ath_date": "2013-11-29",
-   "dd_same_day_pct": -80.53,
+   "dd_same_day_pct": -80.61,
    "min_so_far_pct": -84.86,
    "min_day": 411,
    "cycle_min_pct": -84.86,
@@ -95,7 +95,7 @@
   },
   "2017": {
    "ath_date": "2017-12-16",
-   "dd_same_day_pct": -80.2,
+   "dd_same_day_pct": -80.24,
    "min_so_far_pct": -83.43,
    "min_day": 364,
    "cycle_min_pct": -83.43,
@@ -103,12 +103,12 @@
   },
   "2021": {
    "ath_date": "2021-11-08",
-   "dd_same_day_pct": -66.43,
+   "dd_same_day_pct": -66.28,
    "min_so_far_pct": -76.66,
    "min_day": 378,
    "cycle_min_pct": -76.66,
    "cycle_min_day": 378
   }
  },
- "summary": "2026-12-18 종가 45,700, 고점 대비 -63.36% (438일째). 분할매수 2/4 묶음 평균 52,474 평가 -13.04% | DCA 6회 평균 52,910 평가 -13.76%"
+ "summary": "2026-12-19 종가 47,044, 고점 대비 -62.28% (439일째). 분할매수 2/4 묶음 평균 52,474 평가 -10.48% | DCA 6회 평균 52,910 평가 -11.22%"
 }
