@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "generated_at_utc": "2026-12-18T13:31:45Z",
+ "date": "2026-12-21",
+ "generated_at_utc": "2026-12-21T07:15:04Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -74,183 +74,97 @@
   }
  },
  "forward": {
-  "days": 53,
+  "days": 54,
   "from": "2026-10-05",
-  "to": "2026-12-18",
-  "codes": 443,
+  "to": "2026-12-21",
+  "codes": 448,
   "bar_errors": 0,
-  "stale_codes": 0,
+  "stale_codes": 1,
   "by_source": {
-   "yahoo": 336,
-   "yahoo+naver_api": 107
+   "yahoo+naver_api": 107,
+   "yahoo": 341
   },
   "skipped_days": [
    "2026-10-05"
   ],
   "gap_filled": 0,
   "gap_filled_codes": {},
-  "gap_unfilled": 0,
+  "gap_unfilled": 1,
   "note": null
  },
  "signals_today": {
   "base": [
    {
-    "code": "028050",
-    "name": "SAMSUNG E&A CO. LTD.",
-    "group": "Engineering & Construction",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 71800.0,
-    "pattern_low": 56300.0,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 77544 이상이면 포기)",
-    "stop_plan": "max(56300, 진입가×0.93)"
-   },
-   {
-    "code": "034020",
-    "name": "Doosan Enerbility Co., Ltd.",
-    "group": "Trucks/Construction/Farm Machinery",
+    "code": "307950",
+    "name": "Hyundai Autoever Corp.",
+    "group": "Information Technology Services",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 50400.0,
-    "pattern_low": 45850.0,
+    "signal_close": 473500.0,
+    "pattern_low": 369000.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 54432 이상이면 포기)",
-    "stop_plan": "max(45850, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 511380 이상이면 포기)",
+    "stop_plan": "max(369000, 진입가×0.93)"
    },
    {
-    "code": "136540",
-    "name": "WINS Technet Co. Ltd",
+    "code": "050890",
+    "name": "SOLiD Inc.",
     "group": "Computer Communications",
+    "pattern": "cup_handle",
+    "patterns": [
+     "cup_handle"
+    ],
+    "signal_close": 11100.0,
+    "pattern_low": 9840.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 11988 이상이면 포기)",
+    "stop_plan": "max(9840, 진입가×0.93)"
+   },
+   {
+    "code": "272210",
+    "name": "Hanwha Systems Co., Ltd.",
+    "group": "Aerospace & Defense",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 25150.0,
-    "pattern_low": 17060.0,
+    "signal_close": 71500.0,
+    "pattern_low": 60900.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 27162 이상이면 포기)",
-    "stop_plan": "max(17060, 진입가×0.93)"
-   },
-   {
-    "code": "329180",
-    "name": "HD Hyundai Heavy Industries Co., Ltd.",
-    "group": "Trucks/Construction/Farm Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 275000.0,
-    "pattern_low": 235500.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 297000 이상이면 포기)",
-    "stop_plan": "max(235500, 진입가×0.93)"
-   },
-   {
-    "code": "062970",
-    "name": "KOREA ADVANCED MATERIALS Co.,Ltd.",
-    "group": "Computer Communications",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 2740.0,
-    "pattern_low": 2305.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 2959 이상이면 포기)",
-    "stop_plan": "max(2305, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 77220 이상이면 포기)",
+    "stop_plan": "max(60900, 진입가×0.93)"
    }
   ],
   "no_sector": [
    {
-    "code": "012330",
-    "name": "Hyundai Mobis Co., Ltd",
-    "group": "Auto Parts: OEM",
-    "pattern": "flag",
-    "patterns": [
-     "box",
-     "flag",
-     "cup_handle"
-    ],
-    "signal_close": 412000.0,
-    "pattern_low": 371000.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 444960 이상이면 포기)",
-    "stop_plan": "max(371000, 진입가×0.93)"
-   },
-   {
-    "code": "028050",
-    "name": "SAMSUNG E&A CO. LTD.",
-    "group": "Engineering & Construction",
+    "code": "066570",
+    "name": "LG Electronics Inc.",
+    "group": "Electronics/Appliances",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 71800.0,
-    "pattern_low": 56300.0,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 77544 이상이면 포기)",
-    "stop_plan": "max(56300, 진입가×0.93)"
-   },
-   {
-    "code": "034020",
-    "name": "Doosan Enerbility Co., Ltd.",
-    "group": "Trucks/Construction/Farm Machinery",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 50400.0,
-    "pattern_low": 45850.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 54432 이상이면 포기)",
-    "stop_plan": "max(45850, 진입가×0.93)"
-   },
-   {
-    "code": "136540",
-    "name": "WINS Technet Co. Ltd",
-    "group": "Computer Communications",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 25150.0,
-    "pattern_low": 17060.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 27162 이상이면 포기)",
-    "stop_plan": "max(17060, 진입가×0.93)"
-   },
-   {
-    "code": "329180",
-    "name": "HD Hyundai Heavy Industries Co., Ltd.",
-    "group": "Trucks/Construction/Farm Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 275000.0,
-    "pattern_low": 235500.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 297000 이상이면 포기)",
-    "stop_plan": "max(235500, 진입가×0.93)"
-   },
-   {
-    "code": "115440",
-    "name": "WooriNet, Inc.",
-    "group": "Telecommunications Equipment",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 13880.0,
-    "pattern_low": 10170.0,
+    "signal_close": 168600.0,
+    "pattern_low": 130300.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 14990 이상이면 포기)",
-    "stop_plan": "max(10170, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 182088 이상이면 포기)",
+    "stop_plan": "max(130300, 진입가×0.93)"
+   },
+   {
+    "code": "307950",
+    "name": "Hyundai Autoever Corp.",
+    "group": "Information Technology Services",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 473500.0,
+    "pattern_low": 369000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 511380 이상이면 포기)",
+    "stop_plan": "max(369000, 진입가×0.93)"
    },
    {
     "code": "012210",
@@ -260,204 +174,219 @@
     "patterns": [
      "triangle"
     ],
-    "signal_close": 8490.0,
-    "pattern_low": 6515.91,
+    "signal_close": 10080.0,
+    "pattern_low": 6547.27,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 9169 이상이면 포기)",
-    "stop_plan": "max(6516, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 10886 이상이면 포기)",
+    "stop_plan": "max(6547, 진입가×0.93)"
    },
    {
-    "code": "062970",
-    "name": "KOREA ADVANCED MATERIALS Co.,Ltd.",
+    "code": "050890",
+    "name": "SOLiD Inc.",
     "group": "Computer Communications",
+    "pattern": "cup_handle",
+    "patterns": [
+     "cup_handle"
+    ],
+    "signal_close": 11100.0,
+    "pattern_low": 9840.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 11988 이상이면 포기)",
+    "stop_plan": "max(9840, 진입가×0.93)"
+   },
+   {
+    "code": "272210",
+    "name": "Hanwha Systems Co., Ltd.",
+    "group": "Aerospace & Defense",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 2740.0,
-    "pattern_low": 2305.0,
+    "signal_close": 71500.0,
+    "pattern_low": 60900.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 2959 이상이면 포기)",
-    "stop_plan": "max(2305, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 77220 이상이면 포기)",
+    "stop_plan": "max(60900, 진입가×0.93)"
+   },
+   {
+    "code": "059210",
+    "name": "Meta Biomed Co., Ltd.",
+    "group": "Medical Specialties",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 5060.0,
+    "pattern_low": 4200.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 5465 이상이면 포기)",
+    "stop_plan": "max(4200, 진입가×0.93)"
+   },
+   {
+    "code": "046970",
+    "name": "WOORIRO CO., LTD.",
+    "group": "Telecommunications Equipment",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 7670.0,
+    "pattern_low": 6180.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 8284 이상이면 포기)",
+    "stop_plan": "max(6180, 진입가×0.93)"
+   },
+   {
+    "code": "394800",
+    "name": "3billion, Inc.",
+    "group": "Miscellaneous Commercial Services",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 13220.0,
+    "pattern_low": 7160.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 14278 이상이면 포기)",
+    "stop_plan": "max(7160, 진입가×0.93)"
+   },
+   {
+    "code": "073490",
+    "name": "LIG Accuver Co.Ltd.",
+    "group": "Electronic Equipment/Instruments",
+    "pattern": "box",
+    "patterns": [
+     "box",
+     "flag"
+    ],
+    "signal_close": 51400.0,
+    "pattern_low": 39900.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 55512 이상이면 포기)",
+    "stop_plan": "max(39900, 진입가×0.93)"
+   },
+   {
+    "code": "065350",
+    "name": "Shinsung Delta Tech Co., Ltd.",
+    "group": "Electronic Components",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 39450.0,
+    "pattern_low": 33750.0,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 42606 이상이면 포기)",
+    "stop_plan": "max(33750, 진입가×0.93)"
    }
   ],
   "hold_10": [
    {
-    "code": "028050",
-    "name": "SAMSUNG E&A CO. LTD.",
-    "group": "Engineering & Construction",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 71800.0,
-    "pattern_low": 56300.0,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 77544 이상이면 포기)",
-    "stop_plan": "max(56300, 진입가×0.93)"
-   },
-   {
-    "code": "034020",
-    "name": "Doosan Enerbility Co., Ltd.",
-    "group": "Trucks/Construction/Farm Machinery",
+    "code": "307950",
+    "name": "Hyundai Autoever Corp.",
+    "group": "Information Technology Services",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 50400.0,
-    "pattern_low": 45850.0,
+    "signal_close": 473500.0,
+    "pattern_low": 369000.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 54432 이상이면 포기)",
-    "stop_plan": "max(45850, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 511380 이상이면 포기)",
+    "stop_plan": "max(369000, 진입가×0.93)"
    },
    {
-    "code": "136540",
-    "name": "WINS Technet Co. Ltd",
+    "code": "050890",
+    "name": "SOLiD Inc.",
     "group": "Computer Communications",
+    "pattern": "cup_handle",
+    "patterns": [
+     "cup_handle"
+    ],
+    "signal_close": 11100.0,
+    "pattern_low": 9840.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 11988 이상이면 포기)",
+    "stop_plan": "max(9840, 진입가×0.93)"
+   },
+   {
+    "code": "272210",
+    "name": "Hanwha Systems Co., Ltd.",
+    "group": "Aerospace & Defense",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 25150.0,
-    "pattern_low": 17060.0,
+    "signal_close": 71500.0,
+    "pattern_low": 60900.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 27162 이상이면 포기)",
-    "stop_plan": "max(17060, 진입가×0.93)"
-   },
-   {
-    "code": "329180",
-    "name": "HD Hyundai Heavy Industries Co., Ltd.",
-    "group": "Trucks/Construction/Farm Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 275000.0,
-    "pattern_low": 235500.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 297000 이상이면 포기)",
-    "stop_plan": "max(235500, 진입가×0.93)"
-   },
-   {
-    "code": "062970",
-    "name": "KOREA ADVANCED MATERIALS Co.,Ltd.",
-    "group": "Computer Communications",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 2740.0,
-    "pattern_low": 2305.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 2959 이상이면 포기)",
-    "stop_plan": "max(2305, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 77220 이상이면 포기)",
+    "stop_plan": "max(60900, 진입가×0.93)"
    }
   ],
   "risk_2": [
    {
-    "code": "028050",
-    "name": "SAMSUNG E&A CO. LTD.",
-    "group": "Engineering & Construction",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 71800.0,
-    "pattern_low": 56300.0,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 77544 이상이면 포기)",
-    "stop_plan": "max(56300, 진입가×0.93)"
-   },
-   {
-    "code": "034020",
-    "name": "Doosan Enerbility Co., Ltd.",
-    "group": "Trucks/Construction/Farm Machinery",
+    "code": "307950",
+    "name": "Hyundai Autoever Corp.",
+    "group": "Information Technology Services",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 50400.0,
-    "pattern_low": 45850.0,
+    "signal_close": 473500.0,
+    "pattern_low": 369000.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 54432 이상이면 포기)",
-    "stop_plan": "max(45850, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 511380 이상이면 포기)",
+    "stop_plan": "max(369000, 진입가×0.93)"
    },
    {
-    "code": "136540",
-    "name": "WINS Technet Co. Ltd",
+    "code": "050890",
+    "name": "SOLiD Inc.",
     "group": "Computer Communications",
+    "pattern": "cup_handle",
+    "patterns": [
+     "cup_handle"
+    ],
+    "signal_close": 11100.0,
+    "pattern_low": 9840.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 11988 이상이면 포기)",
+    "stop_plan": "max(9840, 진입가×0.93)"
+   },
+   {
+    "code": "272210",
+    "name": "Hanwha Systems Co., Ltd.",
+    "group": "Aerospace & Defense",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 25150.0,
-    "pattern_low": 17060.0,
+    "signal_close": 71500.0,
+    "pattern_low": 60900.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 27162 이상이면 포기)",
-    "stop_plan": "max(17060, 진입가×0.93)"
-   },
-   {
-    "code": "329180",
-    "name": "HD Hyundai Heavy Industries Co., Ltd.",
-    "group": "Trucks/Construction/Farm Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 275000.0,
-    "pattern_low": 235500.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 297000 이상이면 포기)",
-    "stop_plan": "max(235500, 진입가×0.93)"
-   },
-   {
-    "code": "062970",
-    "name": "KOREA ADVANCED MATERIALS Co.,Ltd.",
-    "group": "Computer Communications",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 2740.0,
-    "pattern_low": 2305.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 2959 이상이면 포기)",
-    "stop_plan": "max(2305, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 77220 이상이면 포기)",
+    "stop_plan": "max(60900, 진입가×0.93)"
    }
   ],
   "no_flag": [
    {
-    "code": "028050",
-    "name": "SAMSUNG E&A CO. LTD.",
-    "group": "Engineering & Construction",
-    "pattern": "box",
+    "code": "050890",
+    "name": "SOLiD Inc.",
+    "group": "Computer Communications",
+    "pattern": "cup_handle",
     "patterns": [
-     "box"
+     "cup_handle"
     ],
-    "signal_close": 71800.0,
-    "pattern_low": 56300.0,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 77544 이상이면 포기)",
-    "stop_plan": "max(56300, 진입가×0.93)"
-   },
-   {
-    "code": "329180",
-    "name": "HD Hyundai Heavy Industries Co., Ltd.",
-    "group": "Trucks/Construction/Farm Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 275000.0,
-    "pattern_low": 235500.0,
+    "signal_close": 11100.0,
+    "pattern_low": 9840.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 297000 이상이면 포기)",
-    "stop_plan": "max(235500, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 11988 이상이면 포기)",
+    "stop_plan": "max(9840, 진입가×0.93)"
    }
   ]
  },
- "signal_date": "2026-12-18",
- "signals_frozen": true,
+ "signal_date": "2026-12-21",
+ "signals_frozen": false,
  "frozen_dates": [
   "2026-10-06",
   "2026-10-07",
@@ -507,7 +436,7 @@
  "variants": {
   "base": {
    "label": "동조 업종 + 패턴 돌파 (기본)",
-   "signals": 85,
+   "signals": 88,
    "trades": 21,
    "wins": 2,
    "win_rate": 9.52,
@@ -515,13 +444,13 @@
    "avg_loss_pct": -7.11,
    "payoff": 3.14,
    "profit_factor": 0.33,
-   "total_return_pct": 0.02,
-   "equity_final": 10002479,
+   "total_return_pct": 0.92,
+   "equity_final": 10092184,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 6.76,
    "skipped": {
     "gap": 1,
-    "limit": 52,
+    "limit": 57,
     "cooldown": 5,
     "size": 1,
     "no_bar": 0,
@@ -581,34 +510,34 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 0.02
+    "2026": 0.92
    },
    "open_positions": [
     {
      "code": "319400",
-     "name": null,
+     "name": "HUYNDAI MOVEX Co. Ltd.",
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 78,
-     "bars_held": 18,
-     "last_close": 18360.0,
-     "unrealized_pct": 8.96
+     "bars_held": 19,
+     "last_close": 19520.0,
+     "unrealized_pct": 15.84
     },
     {
      "code": "125490",
-     "name": null,
+     "name": "Hallacast Co., Ltd.",
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 116,
-     "bars_held": 18,
-     "last_close": 14160.0,
-     "unrealized_pct": 25.94
+     "bars_held": 19,
+     "last_close": 14840.0,
+     "unrealized_pct": 31.99
     },
     {
      "code": "263860",
@@ -619,9 +548,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 32,
-     "bars_held": 17,
-     "last_close": 64900.0,
-     "unrealized_pct": 60.56
+     "bars_held": 18,
+     "last_close": 61900.0,
+     "unrealized_pct": 53.14
     },
     {
      "code": "027360",
@@ -632,9 +561,9 @@
      "entry": 4067.16,
      "stop": 3782.46,
      "shares": 371,
-     "bars_held": 4,
-     "last_close": 3885.0,
-     "unrealized_pct": -4.48
+     "bars_held": 5,
+     "last_close": 3880.0,
+     "unrealized_pct": -4.6
     },
     {
      "code": "064400",
@@ -645,39 +574,39 @@
      "entry": 97090.4,
      "stop": 90294.07,
      "shares": 14,
-     "bars_held": 1,
-     "last_close": 97200.0,
-     "unrealized_pct": 0.11
+     "bars_held": 2,
+     "last_close": 98500.0,
+     "unrealized_pct": 1.45
     }
    ]
   },
   "no_sector": {
    "label": "패턴 돌파만 (업종 동조 없음, 대조군)",
-   "signals": 212,
-   "trades": 39,
+   "signals": 222,
+   "trades": 40,
    "wins": 4,
-   "win_rate": 10.26,
+   "win_rate": 10.0,
    "avg_win_pct": 23.75,
-   "avg_loss_pct": -7.21,
+   "avg_loss_pct": -7.22,
    "payoff": 3.09,
-   "profit_factor": 0.35,
-   "total_return_pct": -14.58,
-   "equity_final": 8541651,
+   "profit_factor": 0.34,
+   "total_return_pct": -14.91,
+   "equity_final": 8508903,
    "max_drawdown_pct": 20.82,
-   "avg_hold_days": 5.08,
+   "avg_hold_days": 5.03,
    "skipped": {
     "gap": 1,
-    "limit": 158,
-    "cooldown": 30,
+    "limit": 166,
+    "cooldown": 33,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
    },
    "by_pattern": {
     "flag": {
-     "n": 12,
+     "n": 13,
      "wins": 2,
-     "pnl_krw": -303623
+     "pnl_krw": -393591
     },
     "cup_handle": {
      "n": 4,
@@ -705,13 +634,18 @@
      "n": 28,
      "wins": 3,
      "pnl_krw": -1571078
+    },
+    "week": {
+     "n": 1,
+     "wins": 0,
+     "pnl_krw": -89968
     }
    },
    "by_exit": {
     "stop": {
-     "n": 34,
+     "n": 35,
      "wins": 0,
-     "pnl_krw": -3159844
+     "pnl_krw": -3249812
     },
     "low10": {
      "n": 2,
@@ -726,27 +660,27 @@
    },
    "by_year": {
     "2026": {
-     "n": 39,
+     "n": 40,
      "wins": 4,
-     "pnl_krw": -2066873
+     "pnl_krw": -2156841
     }
    },
    "yearly_return_pct": {
-    "2026": -14.58
+    "2026": -14.91
    },
    "open_positions": [
     {
      "code": "319400",
-     "name": null,
+     "name": "HUYNDAI MOVEX Co. Ltd.",
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 68,
-     "bars_held": 18,
-     "last_close": 18360.0,
-     "unrealized_pct": 8.96
+     "bars_held": 19,
+     "last_close": 19520.0,
+     "unrealized_pct": 15.84
     },
     {
      "code": "263860",
@@ -757,9 +691,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 28,
-     "bars_held": 17,
-     "last_close": 64900.0,
-     "unrealized_pct": 60.56
+     "bars_held": 18,
+     "last_close": 61900.0,
+     "unrealized_pct": 53.14
     },
     {
      "code": "027360",
@@ -770,22 +704,9 @@
      "entry": 4067.16,
      "stop": 3782.46,
      "shares": 329,
-     "bars_held": 4,
-     "last_close": 3885.0,
-     "unrealized_pct": -4.48
-    },
-    {
-     "code": "100790",
-     "name": "Mirae Asset Venture Investment Co., Ltd.",
-     "group": "Investment Managers",
-     "pattern": "flag",
-     "entry_date": "2026-12-17",
-     "entry": 21965.7,
-     "stop": 20428.1,
-     "shares": 55,
-     "bars_held": 2,
-     "last_close": 20850.0,
-     "unrealized_pct": -5.08
+     "bars_held": 5,
+     "last_close": 3880.0,
+     "unrealized_pct": -4.6
     },
     {
      "code": "036540",
@@ -796,39 +717,39 @@
      "entry": 10040.03,
      "stop": 9337.23,
      "shares": 122,
-     "bars_held": 2,
-     "last_close": 9570.0,
-     "unrealized_pct": -4.68
+     "bars_held": 3,
+     "last_close": 9590.0,
+     "unrealized_pct": -4.48
     }
    ]
   },
   "hold_10": {
    "label": "동조 + 패턴, 보유 10일",
-   "signals": 84,
-   "trades": 32,
+   "signals": 87,
+   "trades": 33,
    "wins": 5,
-   "win_rate": 15.62,
+   "win_rate": 15.15,
    "avg_win_pct": 20.67,
-   "avg_loss_pct": -6.5,
-   "payoff": 3.04,
-   "profit_factor": 0.56,
-   "total_return_pct": -8.7,
-   "equity_final": 9129659,
+   "avg_loss_pct": -6.54,
+   "payoff": 3.02,
+   "profit_factor": 0.54,
+   "total_return_pct": -9.38,
+   "equity_final": 9061597,
    "max_drawdown_pct": 12.95,
-   "avg_hold_days": 5,
+   "avg_hold_days": 4.94,
    "skipped": {
     "gap": 0,
-    "limit": 41,
-    "cooldown": 8,
+    "limit": 46,
+    "cooldown": 10,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
    },
    "by_pattern": {
     "flag": {
-     "n": 14,
+     "n": 15,
      "wins": 1,
-     "pnl_krw": -440781
+     "pnl_krw": -538928
     },
     "cup_handle": {
      "n": 4,
@@ -851,13 +772,18 @@
      "n": 32,
      "wins": 5,
      "pnl_krw": -1013939
+    },
+    "week": {
+     "n": 1,
+     "wins": 0,
+     "pnl_krw": -98147
     }
    },
    "by_exit": {
     "stop": {
-     "n": 23,
+     "n": 24,
      "wins": 0,
-     "pnl_krw": -2244994
+     "pnl_krw": -2343141
     },
     "hold10": {
      "n": 9,
@@ -867,13 +793,13 @@
    },
    "by_year": {
     "2026": {
-     "n": 32,
+     "n": 33,
      "wins": 5,
-     "pnl_krw": -1013939
+     "pnl_krw": -1112086
     }
    },
    "yearly_return_pct": {
-    "2026": -8.7
+    "2026": -9.38
    },
    "open_positions": [
     {
@@ -885,7 +811,7 @@
      "entry": 456365.0,
      "stop": 424419.45,
      "shares": 2,
-     "bars_held": 6,
+     "bars_held": 7,
      "last_close": 470000.0,
      "unrealized_pct": 2.99
     },
@@ -898,9 +824,9 @@
      "entry": 12276.72,
      "stop": 11417.35,
      "shares": 109,
-     "bars_held": 6,
-     "last_close": 14500.0,
-     "unrealized_pct": 18.11
+     "bars_held": 7,
+     "last_close": 14020.0,
+     "unrealized_pct": 14.2
     },
     {
      "code": "027360",
@@ -911,22 +837,9 @@
      "entry": 4067.16,
      "stop": 3782.46,
      "shares": 327,
-     "bars_held": 4,
-     "last_close": 3885.0,
-     "unrealized_pct": -4.48
-    },
-    {
-     "code": "100790",
-     "name": "Mirae Asset Venture Investment Co., Ltd.",
-     "group": "Investment Managers",
-     "pattern": "flag",
-     "entry_date": "2026-12-17",
-     "entry": 21965.7,
-     "stop": 20428.1,
-     "shares": 60,
-     "bars_held": 2,
-     "last_close": 20850.0,
-     "unrealized_pct": -5.08
+     "bars_held": 5,
+     "last_close": 3880.0,
+     "unrealized_pct": -4.6
     },
     {
      "code": "064400",
@@ -937,15 +850,15 @@
      "entry": 97090.4,
      "stop": 90294.07,
      "shares": 13,
-     "bars_held": 1,
-     "last_close": 97200.0,
-     "unrealized_pct": 0.11
+     "bars_held": 2,
+     "last_close": 98500.0,
+     "unrealized_pct": 1.45
     }
    ]
   },
   "risk_2": {
    "label": "동조 + 패턴, 위험 2% (명목 상한 30%)",
-   "signals": 89,
+   "signals": 92,
    "trades": 17,
    "wins": 2,
    "win_rate": 11.76,
@@ -953,15 +866,15 @@
    "avg_loss_pct": -6.99,
    "payoff": 3.13,
    "profit_factor": 0.42,
-   "total_return_pct": -1.07,
-   "equity_final": 9892973,
+   "total_return_pct": -3.06,
+   "equity_final": 9694198,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 5.94,
    "skipped": {
     "gap": 1,
     "limit": 0,
     "cooldown": 1,
-    "size": 64,
+    "size": 69,
     "no_bar": 0,
     "pattern": 0
    },
@@ -1019,7 +932,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -1.07
+    "2026": -3.06
    },
    "open_positions": [
     {
@@ -1031,9 +944,9 @@
      "entry": 40420.9,
      "stop": 37591.44,
      "shares": 65,
-     "bars_held": 17,
-     "last_close": 64900.0,
-     "unrealized_pct": 60.56
+     "bars_held": 18,
+     "last_close": 61900.0,
+     "unrealized_pct": 53.14
     },
     {
      "code": "027360",
@@ -1044,15 +957,15 @@
      "entry": 4067.16,
      "stop": 3782.46,
      "shares": 755,
-     "bars_held": 4,
-     "last_close": 3885.0,
-     "unrealized_pct": -4.48
+     "bars_held": 5,
+     "last_close": 3880.0,
+     "unrealized_pct": -4.6
     }
    ]
   },
   "no_flag": {
    "label": "동조 + 패턴, 깃발형 제외",
-   "signals": 43,
+   "signals": 44,
    "trades": 19,
    "wins": 2,
    "win_rate": 10.53,
@@ -1060,9 +973,9 @@
    "avg_loss_pct": -7.07,
    "payoff": 3.28,
    "profit_factor": 0.39,
-   "total_return_pct": -5.45,
-   "equity_final": 9455396,
-   "max_drawdown_pct": 10.35,
+   "total_return_pct": -3.4,
+   "equity_final": 9659894,
+   "max_drawdown_pct": 10.41,
    "avg_hold_days": 7.58,
    "skipped": {
     "gap": 1,
@@ -1070,7 +983,7 @@
     "cooldown": 3,
     "size": 0,
     "no_bar": 0,
-    "pattern": 11
+    "pattern": 13
    },
    "by_pattern": {
     "cup_handle": {
@@ -1121,34 +1034,34 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -5.45
+    "2026": -3.4
    },
    "open_positions": [
     {
      "code": "319400",
-     "name": null,
+     "name": "HUYNDAI MOVEX Co. Ltd.",
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 16850.4,
      "stop": 15670.87,
      "shares": 81,
-     "bars_held": 18,
-     "last_close": 18360.0,
-     "unrealized_pct": 8.96
+     "bars_held": 19,
+     "last_close": 19520.0,
+     "unrealized_pct": 15.84
     },
     {
      "code": "125490",
-     "name": null,
+     "name": "Hallacast Co., Ltd.",
      "group": "Industrial Machinery",
      "pattern": "box",
      "entry_date": "2026-11-25",
      "entry": 11243.63,
      "stop": 10456.58,
      "shares": 121,
-     "bars_held": 18,
-     "last_close": 14160.0,
-     "unrealized_pct": 25.94
+     "bars_held": 19,
+     "last_close": 14840.0,
+     "unrealized_pct": 31.99
     },
     {
      "code": "232140",
@@ -1159,9 +1072,35 @@
      "entry": 16950.7,
      "stop": 15764.15,
      "shares": 80,
+     "bars_held": 2,
+     "last_close": 16790.0,
+     "unrealized_pct": -0.95
+    },
+    {
+     "code": "028050",
+     "name": "SAMSUNG E&A CO. LTD.",
+     "group": "Engineering & Construction",
+     "pattern": "box",
+     "entry_date": "2026-12-21",
+     "entry": 72115.7,
+     "stop": 67067.6,
+     "shares": 18,
      "bars_held": 1,
-     "last_close": 16460.0,
-     "unrealized_pct": -2.89
+     "last_close": 72200.0,
+     "unrealized_pct": 0.12
+    },
+    {
+     "code": "329180",
+     "name": "HD Hyundai Heavy Industries Co., Ltd.",
+     "group": "Trucks/Construction/Farm Machinery",
+     "pattern": "box",
+     "entry_date": "2026-12-21",
+     "entry": 275825.0,
+     "stop": 256517.25,
+     "shares": 4,
+     "bars_held": 1,
+     "last_close": 276000.0,
+     "unrealized_pct": 0.06
     }
    ]
   }
@@ -2511,6 +2450,28 @@
     "pnl_pct": 48.93,
     "hold_days": 20,
     "gap": false
+   },
+   {
+    "code": "100790",
+    "name": "Mirae Asset Venture Investment Co., Ltd.",
+    "group": "Investment Managers",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "sync_by": "week",
+    "signal_date": "2026-12-16",
+    "entry_date": "2026-12-17",
+    "entry": 21965.7,
+    "stop": 20428.1,
+    "exit_date": "2026-12-21",
+    "exit": 20366.82,
+    "why": "stop",
+    "shares": 55,
+    "pnl_krw": -89968,
+    "pnl_pct": -7.45,
+    "hold_days": 3,
+    "gap": false
    }
   ],
   "hold_10": [
@@ -2985,30 +2946,8 @@
     "gap": false
    },
    {
-    "code": "125490",
-    "name": null,
-    "group": "Industrial Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-24",
-    "entry_date": "2026-11-25",
-    "entry": 11243.63,
-    "stop": 10456.58,
-    "exit_date": "2026-12-09",
-    "exit": 11964.0,
-    "why": "hold10",
-    "shares": 114,
-    "pnl_krw": 79679,
-    "pnl_pct": 6.22,
-    "hold_days": 10,
-    "gap": false
-   },
-   {
     "code": "319400",
-    "name": null,
+    "name": "HUYNDAI MOVEX Co. Ltd.",
     "group": "Industrial Machinery",
     "pattern": "box",
     "patterns": [
@@ -3025,6 +2964,28 @@
     "shares": 76,
     "pnl_krw": 168574,
     "pnl_pct": 13.16,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
+    "code": "125490",
+    "name": "Hallacast Co., Ltd.",
+    "group": "Industrial Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-24",
+    "entry_date": "2026-11-25",
+    "entry": 11243.63,
+    "stop": 10456.58,
+    "exit_date": "2026-12-09",
+    "exit": 11964.0,
+    "why": "hold10",
+    "shares": 114,
+    "pnl_krw": 79679,
+    "pnl_pct": 6.22,
     "hold_days": 10,
     "gap": false
    },
@@ -3052,28 +3013,6 @@
     "gap": false
    },
    {
-    "code": "263860",
-    "name": "GENIANS, INC.",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-25",
-    "entry_date": "2026-11-26",
-    "entry": 40420.9,
-    "stop": 37591.44,
-    "exit_date": "2026-12-10",
-    "exit": 64306.5,
-    "why": "hold10",
-    "shares": 31,
-    "pnl_krw": 736976,
-    "pnl_pct": 58.81,
-    "hold_days": 10,
-    "gap": false
-   },
-   {
     "code": "192820",
     "name": null,
     "group": "Household/Personal Care",
@@ -3092,6 +3031,28 @@
     "shares": 3,
     "pnl_krw": -182,
     "pnl_pct": -0.02,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
+    "code": "263860",
+    "name": "GENIANS, INC.",
+    "group": "Packaged Software",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-25",
+    "entry_date": "2026-11-26",
+    "entry": 40420.9,
+    "stop": 37591.44,
+    "exit_date": "2026-12-10",
+    "exit": 64306.5,
+    "why": "hold10",
+    "shares": 31,
+    "pnl_krw": 736976,
+    "pnl_pct": 58.81,
     "hold_days": 10,
     "gap": false
    },
@@ -3226,6 +3187,28 @@
     "why": "stop",
     "shares": 497,
     "pnl_krw": -98932,
+    "pnl_pct": -7.45,
+    "hold_days": 3,
+    "gap": false
+   },
+   {
+    "code": "100790",
+    "name": "Mirae Asset Venture Investment Co., Ltd.",
+    "group": "Investment Managers",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "sync_by": "week",
+    "signal_date": "2026-12-16",
+    "entry_date": "2026-12-17",
+    "entry": 21965.7,
+    "stop": 20428.1,
+    "exit_date": "2026-12-21",
+    "exit": 20366.82,
+    "why": "stop",
+    "shares": 60,
+    "pnl_krw": -98147,
     "pnl_pct": -7.45,
     "hold_days": 3,
     "gap": false
@@ -4045,5 +4028,7 @@
   ]
  },
  "errors": {},
- "stale": []
+ "stale": [
+  "000490"
+ ]
 }
