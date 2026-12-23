@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated_at_utc": "2026-12-23T07:15:08Z",
+ "generated_at_utc": "2026-12-23T14:30:35Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -77,11 +77,11 @@
   "days": 56,
   "from": "2026-10-05",
   "to": "2026-12-23",
-  "codes": 456,
+  "codes": 454,
   "bar_errors": 0,
   "stale_codes": 1,
   "by_source": {
-   "yahoo": 349,
+   "yahoo": 347,
    "yahoo+naver_api": 107
   },
   "skipped_days": [
@@ -119,24 +119,9 @@
     ],
     "signal_close": 84000.0,
     "pattern_low": 68452.02,
-    "sync_by": "day",
+    "sync_by": "week",
     "entry_plan": "내일 시가 (시가가 90720 이상이면 포기)",
     "stop_plan": "max(68452, 진입가×0.93)"
-   },
-   {
-    "code": "140410",
-    "name": "Mezzion Pharma Co., Ltd.",
-    "group": "Pharmaceuticals: Major",
-    "pattern": "triangle",
-    "patterns": [
-     "box",
-     "triangle"
-    ],
-    "signal_close": 73500.0,
-    "pattern_low": 60943.52,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 79380 이상이면 포기)",
-    "stop_plan": "max(60944, 진입가×0.93)"
    }
   ],
   "no_sector": [
@@ -202,6 +187,20 @@
     "stop_plan": "max(948000, 진입가×0.93)"
    },
    {
+    "code": "052690",
+    "name": "KEPCO Engineering & Construction Co., Inc.",
+    "group": "Engineering & Construction",
+    "pattern": "triangle",
+    "patterns": [
+     "triangle"
+    ],
+    "signal_close": 84000.0,
+    "pattern_low": 68452.02,
+    "sync_by": "week",
+    "entry_plan": "내일 시가 (시가가 90720 이상이면 포기)",
+    "stop_plan": "max(68452, 진입가×0.93)"
+   },
+   {
     "code": "018880",
     "name": "Hanon Systems",
     "group": "Auto Parts: OEM",
@@ -219,20 +218,6 @@
     "stop_plan": "max(3458, 진입가×0.93)"
    },
    {
-    "code": "052690",
-    "name": "KEPCO Engineering & Construction Co., Inc.",
-    "group": "Engineering & Construction",
-    "pattern": "triangle",
-    "patterns": [
-     "triangle"
-    ],
-    "signal_close": 84000.0,
-    "pattern_low": 68452.02,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 90720 이상이면 포기)",
-    "stop_plan": "max(68452, 진입가×0.93)"
-   },
-   {
     "code": "127120",
     "name": "JS Link, Inc.",
     "group": "Medical/Nursing Services",
@@ -245,21 +230,6 @@
     "sync_by": null,
     "entry_plan": "내일 시가 (시가가 29700 이상이면 포기)",
     "stop_plan": "max(19800, 진입가×0.93)"
-   },
-   {
-    "code": "140410",
-    "name": "Mezzion Pharma Co., Ltd.",
-    "group": "Pharmaceuticals: Major",
-    "pattern": "triangle",
-    "patterns": [
-     "box",
-     "triangle"
-    ],
-    "signal_close": 73500.0,
-    "pattern_low": 60943.52,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 79380 이상이면 포기)",
-    "stop_plan": "max(60944, 진입가×0.93)"
    }
   ],
   "hold_10": [
@@ -279,20 +249,6 @@
     "stop_plan": "max(45850, 진입가×0.93)"
    },
    {
-    "code": "0126Z0",
-    "name": "Samsung Epis Holdings Co., Ltd.",
-    "group": "Pharmaceuticals: Major",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 412000.0,
-    "pattern_low": 304500.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 444960 이상이면 포기)",
-    "stop_plan": "max(304500, 진입가×0.93)"
-   },
-   {
     "code": "052690",
     "name": "KEPCO Engineering & Construction Co., Inc.",
     "group": "Engineering & Construction",
@@ -302,24 +258,9 @@
     ],
     "signal_close": 84000.0,
     "pattern_low": 68452.02,
-    "sync_by": "day",
+    "sync_by": "week",
     "entry_plan": "내일 시가 (시가가 90720 이상이면 포기)",
     "stop_plan": "max(68452, 진입가×0.93)"
-   },
-   {
-    "code": "140410",
-    "name": "Mezzion Pharma Co., Ltd.",
-    "group": "Pharmaceuticals: Major",
-    "pattern": "triangle",
-    "patterns": [
-     "box",
-     "triangle"
-    ],
-    "signal_close": 73500.0,
-    "pattern_low": 60943.52,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 79380 이상이면 포기)",
-    "stop_plan": "max(60944, 진입가×0.93)"
    }
   ],
   "risk_2": [
@@ -339,20 +280,6 @@
     "stop_plan": "max(45850, 진입가×0.93)"
    },
    {
-    "code": "0126Z0",
-    "name": "Samsung Epis Holdings Co., Ltd.",
-    "group": "Pharmaceuticals: Major",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 412000.0,
-    "pattern_low": 304500.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 444960 이상이면 포기)",
-    "stop_plan": "max(304500, 진입가×0.93)"
-   },
-   {
     "code": "052690",
     "name": "KEPCO Engineering & Construction Co., Inc.",
     "group": "Engineering & Construction",
@@ -362,24 +289,9 @@
     ],
     "signal_close": 84000.0,
     "pattern_low": 68452.02,
-    "sync_by": "day",
+    "sync_by": "week",
     "entry_plan": "내일 시가 (시가가 90720 이상이면 포기)",
     "stop_plan": "max(68452, 진입가×0.93)"
-   },
-   {
-    "code": "140410",
-    "name": "Mezzion Pharma Co., Ltd.",
-    "group": "Pharmaceuticals: Major",
-    "pattern": "triangle",
-    "patterns": [
-     "box",
-     "triangle"
-    ],
-    "signal_close": 73500.0,
-    "pattern_low": 60943.52,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 79380 이상이면 포기)",
-    "stop_plan": "max(60944, 진입가×0.93)"
    }
   ],
   "no_flag": [
@@ -393,24 +305,9 @@
     ],
     "signal_close": 84000.0,
     "pattern_low": 68452.02,
-    "sync_by": "day",
+    "sync_by": "week",
     "entry_plan": "내일 시가 (시가가 90720 이상이면 포기)",
     "stop_plan": "max(68452, 진입가×0.93)"
-   },
-   {
-    "code": "140410",
-    "name": "Mezzion Pharma Co., Ltd.",
-    "group": "Pharmaceuticals: Major",
-    "pattern": "triangle",
-    "patterns": [
-     "box",
-     "triangle"
-    ],
-    "signal_close": 73500.0,
-    "pattern_low": 60943.52,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 79380 이상이면 포기)",
-    "stop_plan": "max(60944, 진입가×0.93)"
    }
   ]
  },
@@ -465,7 +362,7 @@
  "variants": {
   "base": {
    "label": "동조 업종 + 패턴 돌파 (기본)",
-   "signals": 91,
+   "signals": 90,
    "trades": 23,
    "wins": 4,
    "win_rate": 17.39,
@@ -473,8 +370,8 @@
    "avg_loss_pct": -7.11,
    "payoff": 2.85,
    "profit_factor": 0.6,
-   "total_return_pct": 1.25,
-   "equity_final": 10125475,
+   "total_return_pct": 1.57,
+   "equity_final": 10157010,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 7.91,
    "skipped": {
@@ -539,7 +436,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 1.25
+    "2026": 1.57
    },
    "open_positions": [
     {
@@ -565,8 +462,8 @@
      "stop": 3782.46,
      "shares": 371,
      "bars_held": 7,
-     "last_close": 4105.0,
-     "unrealized_pct": 0.93
+     "last_close": 4190.0,
+     "unrealized_pct": 3.02
     },
     {
      "code": "064400",
@@ -598,7 +495,7 @@
   },
   "no_sector": {
    "label": "패턴 돌파만 (업종 동조 없음, 대조군)",
-   "signals": 233,
+   "signals": 232,
    "trades": 43,
    "wins": 5,
    "win_rate": 11.63,
@@ -606,8 +503,8 @@
    "avg_loss_pct": -7.23,
    "payoff": 2.76,
    "profit_factor": 0.36,
-   "total_return_pct": -14.89,
-   "equity_final": 8511111,
+   "total_return_pct": -14.61,
+   "equity_final": 8539076,
    "max_drawdown_pct": 20.82,
    "avg_hold_days": 5.26,
    "skipped": {
@@ -682,7 +579,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -14.89
+    "2026": -14.61
    },
    "open_positions": [
     {
@@ -708,8 +605,8 @@
      "stop": 3782.46,
      "shares": 329,
      "bars_held": 7,
-     "last_close": 4105.0,
-     "unrealized_pct": 0.93
+     "last_close": 4190.0,
+     "unrealized_pct": 3.02
     },
     {
      "code": "066570",
@@ -741,7 +638,7 @@
   },
   "hold_10": {
    "label": "동조 + 패턴, 보유 10일",
-   "signals": 91,
+   "signals": 89,
    "trades": 33,
    "wins": 5,
    "win_rate": 15.15,
@@ -749,8 +646,8 @@
    "avg_loss_pct": -6.54,
    "payoff": 3.02,
    "profit_factor": 0.54,
-   "total_return_pct": -9.36,
-   "equity_final": 9064315,
+   "total_return_pct": -9.08,
+   "equity_final": 9092110,
    "max_drawdown_pct": 12.95,
    "avg_hold_days": 4.94,
    "skipped": {
@@ -815,7 +712,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -9.36
+    "2026": -9.08
    },
    "open_positions": [
     {
@@ -854,8 +751,8 @@
      "stop": 3782.46,
      "shares": 327,
      "bars_held": 7,
-     "last_close": 4105.0,
-     "unrealized_pct": 0.93
+     "last_close": 4190.0,
+     "unrealized_pct": 3.02
     },
     {
      "code": "064400",
@@ -887,7 +784,7 @@
   },
   "risk_2": {
    "label": "동조 + 패턴, 위험 2% (명목 상한 30%)",
-   "signals": 96,
+   "signals": 94,
    "trades": 17,
    "wins": 2,
    "win_rate": 11.76,
@@ -895,8 +792,8 @@
    "avg_loss_pct": -6.99,
    "payoff": 3.13,
    "profit_factor": 0.42,
-   "total_return_pct": 0.33,
-   "equity_final": 10032615,
+   "total_return_pct": 0.97,
+   "equity_final": 10096790,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 5.94,
    "skipped": {
@@ -961,7 +858,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 0.33
+    "2026": 0.97
    },
    "open_positions": [
     {
@@ -987,8 +884,8 @@
      "stop": 3782.46,
      "shares": 755,
      "bars_held": 7,
-     "last_close": 4105.0,
-     "unrealized_pct": 0.93
+     "last_close": 4190.0,
+     "unrealized_pct": 3.02
     },
     {
      "code": "307950",
@@ -1007,7 +904,7 @@
   },
   "no_flag": {
    "label": "동조 + 패턴, 깃발형 제외",
-   "signals": 47,
+   "signals": 46,
    "trades": 22,
    "wins": 4,
    "win_rate": 18.18,
@@ -1594,28 +1491,6 @@
     "gap": false
    },
    {
-    "code": "125490",
-    "name": null,
-    "group": "Industrial Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-24",
-    "entry_date": "2026-11-25",
-    "entry": 11243.63,
-    "stop": 10456.58,
-    "exit_date": "2026-12-23",
-    "exit": 14027.79,
-    "why": "hold20",
-    "shares": 116,
-    "pnl_krw": 320082,
-    "pnl_pct": 24.54,
-    "hold_days": 20,
-    "gap": false
-   },
-   {
     "code": "319400",
     "name": null,
     "group": "Industrial Machinery",
@@ -1634,6 +1509,28 @@
     "shares": 78,
     "pnl_krw": 151271,
     "pnl_pct": 11.51,
+    "hold_days": 20,
+    "gap": false
+   },
+   {
+    "code": "125490",
+    "name": null,
+    "group": "Industrial Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-24",
+    "entry_date": "2026-11-25",
+    "entry": 11243.63,
+    "stop": 10456.58,
+    "exit_date": "2026-12-23",
+    "exit": 14027.79,
+    "why": "hold20",
+    "shares": 116,
+    "pnl_krw": 320082,
+    "pnl_pct": 24.54,
     "hold_days": 20,
     "gap": false
    }
@@ -3072,28 +2969,6 @@
     "gap": false
    },
    {
-    "code": "125490",
-    "name": null,
-    "group": "Industrial Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-24",
-    "entry_date": "2026-11-25",
-    "entry": 11243.63,
-    "stop": 10456.58,
-    "exit_date": "2026-12-09",
-    "exit": 11964.0,
-    "why": "hold10",
-    "shares": 114,
-    "pnl_krw": 79679,
-    "pnl_pct": 6.22,
-    "hold_days": 10,
-    "gap": false
-   },
-   {
     "code": "319400",
     "name": null,
     "group": "Industrial Machinery",
@@ -3112,6 +2987,28 @@
     "shares": 76,
     "pnl_krw": 168574,
     "pnl_pct": 13.16,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
+    "code": "125490",
+    "name": null,
+    "group": "Industrial Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-24",
+    "entry_date": "2026-11-25",
+    "entry": 11243.63,
+    "stop": 10456.58,
+    "exit_date": "2026-12-09",
+    "exit": 11964.0,
+    "why": "hold10",
+    "shares": 114,
+    "pnl_krw": 79679,
+    "pnl_pct": 6.22,
     "hold_days": 10,
     "gap": false
    },
@@ -4174,28 +4071,6 @@
     "gap": false
    },
    {
-    "code": "125490",
-    "name": null,
-    "group": "Industrial Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-24",
-    "entry_date": "2026-11-25",
-    "entry": 11243.63,
-    "stop": 10456.58,
-    "exit_date": "2026-12-23",
-    "exit": 14027.79,
-    "why": "hold20",
-    "shares": 121,
-    "pnl_krw": 333879,
-    "pnl_pct": 24.54,
-    "hold_days": 20,
-    "gap": false
-   },
-   {
     "code": "319400",
     "name": null,
     "group": "Industrial Machinery",
@@ -4214,6 +4089,28 @@
     "shares": 81,
     "pnl_krw": 157089,
     "pnl_pct": 11.51,
+    "hold_days": 20,
+    "gap": false
+   },
+   {
+    "code": "125490",
+    "name": null,
+    "group": "Industrial Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-24",
+    "entry_date": "2026-11-25",
+    "entry": 11243.63,
+    "stop": 10456.58,
+    "exit_date": "2026-12-23",
+    "exit": 14027.79,
+    "why": "hold20",
+    "shares": 121,
+    "pnl_krw": 333879,
+    "pnl_pct": 24.54,
     "hold_days": 20,
     "gap": false
    }
