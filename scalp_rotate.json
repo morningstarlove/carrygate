@@ -9,12 +9,12 @@
    "all": {
     "label": "P35(18시장)",
     "forward": {
-     "days": 29,
+     "days": 30,
      "active_days": 15,
      "net_pct": -233.008,
      "plus_days": 8,
-     "rev_only_pct": -311.147,
-     "skipped_rev_pct": -78.139,
+     "rev_only_pct": -299.331,
+     "skipped_rev_pct": -66.323,
      "full_day_net_pct": -549.725
     },
     "forward_days": [
@@ -249,19 +249,27 @@
       "rev_pct": -4.246,
       "rev_full_pct": 20.8886,
       "prev_rev_pct": -76.9022
+     },
+     {
+      "eval_day": "2026-12-23",
+      "active": false,
+      "net_pct": 0.0,
+      "rev_pct": 11.816,
+      "rev_full_pct": 37.0677,
+      "prev_rev_pct": 20.8886
      }
     ]
    },
    "offshore": {
     "label": "P39(OKX·하이퍼리퀴드 12시장)",
     "forward": {
-     "days": 29,
-     "active_days": 16,
-     "net_pct": -161.523,
-     "plus_days": 9,
-     "rev_only_pct": -210.564,
+     "days": 30,
+     "active_days": 17,
+     "net_pct": -153.187,
+     "plus_days": 10,
+     "rev_only_pct": -202.228,
      "skipped_rev_pct": -49.041,
-     "full_day_net_pct": -360.729
+     "full_day_net_pct": -327.141
     },
     "forward_days": [
      {
@@ -495,6 +503,14 @@
       "rev_pct": -29.4009,
       "rev_full_pct": -11.37,
       "prev_rev_pct": -49.4926
+     },
+     {
+      "eval_day": "2026-12-23",
+      "active": true,
+      "net_pct": 8.336,
+      "rev_pct": 8.336,
+      "rev_full_pct": 33.5877,
+      "prev_rev_pct": -11.37
      }
     ]
    }
@@ -516,21 +532,14 @@
    "picked_rev": 17
   },
   "forward": {
-   "days": 45,
-   "net_pct": -349.886,
-   "plus_days": 18,
-   "rev_only_pct": -354.835,
-   "brk_only_pct": -156.485,
-   "picked_rev": 29
+   "days": 46,
+   "net_pct": -340.157,
+   "plus_days": 19,
+   "rev_only_pct": -345.106,
+   "brk_only_pct": -157.068,
+   "picked_rev": 30
   },
   "forward_days": [
-   {
-    "eval_day": "2026-11-23",
-    "pick": "brk",
-    "net_pct": -35.0399,
-    "rev_pct": 0.0498,
-    "brk_pct": -35.0399
-   },
    {
     "eval_day": "2026-11-24",
     "pick": "rev",
@@ -733,6 +742,13 @@
     "net_pct": 6.1991,
     "rev_pct": 45.8007,
     "brk_pct": 6.1991
+   },
+   {
+    "eval_day": "2026-12-23",
+    "pick": "rev",
+    "net_pct": 9.7297,
+    "rev_pct": 9.7297,
+    "brk_pct": -0.5836
    }
   ]
  },
@@ -750,21 +766,14 @@
    "skipped_rev_pct": -310.708
   },
   "forward": {
-   "days": 41,
+   "days": 42,
    "active_days": 19,
    "net_pct": -225.26,
    "plus_days": 12,
-   "rev_only_pct": -779.27,
-   "skipped_rev_pct": -554.01
+   "rev_only_pct": -742.202,
+   "skipped_rev_pct": -516.942
   },
   "forward_days": [
-   {
-    "eval_day": "2026-11-23",
-    "active": true,
-    "net_pct": 38.0507,
-    "rev_pct": 38.0507,
-    "prev_rev_pct": -4.7848
-   },
    {
     "eval_day": "2026-11-24",
     "active": false,
@@ -967,6 +976,13 @@
     "net_pct": 20.8886,
     "rev_pct": 20.8886,
     "prev_rev_pct": -76.9022
+   },
+   {
+    "eval_day": "2026-12-23",
+    "active": false,
+    "net_pct": 0.0,
+    "rev_pct": 37.0677,
+    "prev_rev_pct": 20.8886
    }
   ]
  },
@@ -978,7 +994,7 @@
    "hyperliquid"
   ],
   "method": "P39 보조: P35 를 OKX·하이퍼리퀴드 12시장 합만으로(전날 12시장 되돌림 합 < 0 이면 오늘 12시장 되돌림을 씀)",
-  "next_active": true,
+  "next_active": false,
   "backtest": {
    "days": 35,
    "active_days": 14,
@@ -988,21 +1004,14 @@
    "skipped_rev_pct": -156.818
   },
   "forward": {
-   "days": 35,
-   "active_days": 18,
-   "net_pct": -188.253,
-   "plus_days": 9,
-   "rev_only_pct": -377.031,
+   "days": 36,
+   "active_days": 19,
+   "net_pct": -154.665,
+   "plus_days": 10,
+   "rev_only_pct": -343.443,
    "skipped_rev_pct": -188.778
   },
   "forward_days": [
-   {
-    "eval_day": "2026-11-23",
-    "active": true,
-    "net_pct": 31.5969,
-    "rev_pct": 31.5969,
-    "prev_rev_pct": -7.7363
-   },
    {
     "eval_day": "2026-11-24",
     "active": false,
@@ -1205,6 +1214,13 @@
     "net_pct": -11.37,
     "rev_pct": -11.37,
     "prev_rev_pct": -49.4926
+   },
+   {
+    "eval_day": "2026-12-23",
+    "active": true,
+    "net_pct": 33.5877,
+    "rev_pct": 33.5877,
+    "prev_rev_pct": -11.37
    }
   ]
  },
@@ -1229,7 +1245,7 @@
      "rev_only_pct": -680.108,
      "skipped_rev_pct": -234.686
     },
-    "last_eval_day": "2026-12-22"
+    "last_eval_day": "2026-12-23"
    },
    "P39": {
     "label": "P39(OKX·하이퍼리퀴드 12시장)",
@@ -1249,14 +1265,14 @@
      "rev_only_pct": -305.687,
      "skipped_rev_pct": -107.607
     },
-    "last_eval_day": "2026-12-22"
+    "last_eval_day": "2026-12-23"
    }
   },
   "method": "P45: P35·P39 의 세 조건을 28일 창으로 다시 본다. PASS 유지, FAIL 탈락(P43 접음), 창 끝 기록 전 WAIT"
  },
  "method": "전날 18시장 합계가 큰 묶음(되돌림=30·60분 VWAP 지정가+평균회귀 지정가, 돌파=30·60분 20봉 돌파; 같으면 되돌림)의 오늘 합계",
- "date": "2026-12-23",
- "next_pick": "brk",
+ "date": "2026-12-24",
+ "next_pick": "rev",
  "backtest": {
   "days": 23,
   "net_pct": 101.126,
@@ -1266,21 +1282,14 @@
   "picked_rev": 16
  },
  "forward": {
-  "days": 47,
-  "net_pct": -965.671,
+  "days": 48,
+  "net_pct": -983.704,
   "plus_days": 17,
-  "rev_only_pct": -841.086,
-  "brk_only_pct": -255.805,
+  "rev_only_pct": -804.018,
+  "brk_only_pct": -273.837,
   "picked_rev": 28
  },
  "forward_days": [
-  {
-   "eval_day": "2026-11-23",
-   "pick": "rev",
-   "net_pct": 38.0507,
-   "rev_pct": 38.0507,
-   "brk_pct": -46.8024
-  },
   {
    "eval_day": "2026-11-24",
    "pick": "rev",
@@ -1483,6 +1492,13 @@
    "net_pct": 27.3028,
    "rev_pct": 20.8886,
    "brk_pct": 27.3028
+  },
+  {
+   "eval_day": "2026-12-23",
+   "pick": "brk",
+   "net_pct": -18.0323,
+   "rev_pct": 37.0677,
+   "brk_pct": -18.0323
   }
  ],
  "min_forward_days": 14
