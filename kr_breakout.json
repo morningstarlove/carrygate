@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "generated_at_utc": "2026-12-24T14:32:03Z",
+ "date": "2026-12-25",
+ "generated_at_utc": "2026-12-25T07:23:11Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -76,21 +76,21 @@
  "forward": {
   "days": 57,
   "from": "2026-10-05",
-  "to": "2026-12-24",
+  "to": "2026-12-25",
   "codes": 457,
   "bar_errors": 0,
-  "stale_codes": 1,
+  "stale_codes": 457,
   "by_source": {
-   "yahoo+naver_api": 107,
-   "yahoo": 350
+   "yahoo": 457
   },
   "skipped_days": [
-   "2026-10-05"
+   "2026-10-05",
+   "2026-12-25"
   ],
   "gap_filled": 0,
   "gap_filled_codes": {},
-  "gap_unfilled": 1,
-  "note": null
+  "gap_unfilled": 0,
+  "note": "마지막 기록일(2026-12-25)의 봉이 없다 — 휴장일이거나 자료가 아직 안 왔다. 매매일로 세지 않았다"
  },
  "signals_today": {
   "base": [
@@ -205,10 +205,10 @@
     "patterns": [
      "triangle"
     ],
-    "signal_close": 10420.0,
+    "signal_close": 10480.0,
     "pattern_low": 8511.51,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 11254 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 11318 이상이면 포기)",
     "stop_plan": "max(8512, 진입가×0.93)"
    }
   ],
@@ -306,7 +306,7 @@
    }
   ]
  },
- "signal_date": "2026-12-24",
+ "signal_date": null,
  "signals_frozen": false,
  "frozen_dates": [
   "2026-10-06",
@@ -365,8 +365,8 @@
    "avg_loss_pct": -7.11,
    "payoff": 3.91,
    "profit_factor": 1.03,
-   "total_return_pct": 4.47,
-   "equity_final": 10446535,
+   "total_return_pct": 4.73,
+   "equity_final": 10472505,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 8.42,
    "skipped": {
@@ -431,7 +431,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 4.47
+    "2026": 4.73
    },
    "open_positions": [
     {
@@ -444,8 +444,8 @@
      "stop": 3782.46,
      "shares": 371,
      "bars_held": 8,
-     "last_close": 5090.0,
-     "unrealized_pct": 25.15
+     "last_close": 5160.0,
+     "unrealized_pct": 26.87
     },
     {
      "code": "064400",
@@ -511,8 +511,8 @@
    "avg_loss_pct": -7.23,
    "payoff": 3.5,
    "profit_factor": 0.55,
-   "total_return_pct": -11.91,
-   "equity_final": 8809321,
+   "total_return_pct": -11.68,
+   "equity_final": 8832351,
    "max_drawdown_pct": 20.82,
    "avg_hold_days": 5.59,
    "skipped": {
@@ -587,7 +587,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -11.91
+    "2026": -11.68
    },
    "open_positions": [
     {
@@ -600,8 +600,8 @@
      "stop": 3782.46,
      "shares": 329,
      "bars_held": 8,
-     "last_close": 5090.0,
-     "unrealized_pct": 25.15
+     "last_close": 5160.0,
+     "unrealized_pct": 26.87
     },
     {
      "code": "066570",
@@ -667,8 +667,8 @@
    "avg_loss_pct": -6.5,
    "payoff": 3.07,
    "profit_factor": 0.53,
-   "total_return_pct": -6.78,
-   "equity_final": 9322215,
+   "total_return_pct": -6.55,
+   "equity_final": 9345105,
    "max_drawdown_pct": 12.95,
    "avg_hold_days": 5.06,
    "skipped": {
@@ -738,7 +738,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -6.78
+    "2026": -6.55
    },
    "open_positions": [
     {
@@ -764,8 +764,8 @@
      "stop": 3782.46,
      "shares": 327,
      "bars_held": 8,
-     "last_close": 5090.0,
-     "unrealized_pct": 25.15
+     "last_close": 5160.0,
+     "unrealized_pct": 26.87
     },
     {
      "code": "064400",
@@ -818,8 +818,8 @@
    "avg_loss_pct": -6.99,
    "payoff": 4.92,
    "profit_factor": 0.98,
-   "total_return_pct": 7.91,
-   "equity_final": 10791338,
+   "total_return_pct": 8.44,
+   "equity_final": 10844188,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 6.72,
    "skipped": {
@@ -884,7 +884,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 7.91
+    "2026": 8.44
    },
    "open_positions": [
     {
@@ -897,8 +897,8 @@
      "stop": 3782.46,
      "shares": 755,
      "bars_held": 8,
-     "last_close": 5090.0,
-     "unrealized_pct": 25.15
+     "last_close": 5160.0,
+     "unrealized_pct": 26.87
     },
     {
      "code": "307950",
@@ -1530,28 +1530,6 @@
     "gap": false
    },
    {
-    "code": "319400",
-    "name": null,
-    "group": "Industrial Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-24",
-    "entry_date": "2026-11-25",
-    "entry": 16850.4,
-    "stop": 15670.87,
-    "exit_date": "2026-12-23",
-    "exit": 18823.36,
-    "why": "hold20",
-    "shares": 78,
-    "pnl_krw": 151271,
-    "pnl_pct": 11.51,
-    "hold_days": 20,
-    "gap": false
-   },
-   {
     "code": "125490",
     "name": "Hallacast Co., Ltd.",
     "group": "Industrial Machinery",
@@ -1570,6 +1548,28 @@
     "shares": 116,
     "pnl_krw": 320082,
     "pnl_pct": 24.54,
+    "hold_days": 20,
+    "gap": false
+   },
+   {
+    "code": "319400",
+    "name": null,
+    "group": "Industrial Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-24",
+    "entry_date": "2026-11-25",
+    "entry": 16850.4,
+    "stop": 15670.87,
+    "exit_date": "2026-12-23",
+    "exit": 18823.36,
+    "why": "hold20",
+    "shares": 78,
+    "pnl_krw": 151271,
+    "pnl_pct": 11.51,
     "hold_days": 20,
     "gap": false
    },
@@ -4198,28 +4198,6 @@
     "gap": false
    },
    {
-    "code": "319400",
-    "name": null,
-    "group": "Industrial Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-24",
-    "entry_date": "2026-11-25",
-    "entry": 16850.4,
-    "stop": 15670.87,
-    "exit_date": "2026-12-23",
-    "exit": 18823.36,
-    "why": "hold20",
-    "shares": 81,
-    "pnl_krw": 157089,
-    "pnl_pct": 11.51,
-    "hold_days": 20,
-    "gap": false
-   },
-   {
     "code": "125490",
     "name": "Hallacast Co., Ltd.",
     "group": "Industrial Machinery",
@@ -4240,11 +4218,52 @@
     "pnl_pct": 24.54,
     "hold_days": 20,
     "gap": false
+   },
+   {
+    "code": "319400",
+    "name": null,
+    "group": "Industrial Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-24",
+    "entry_date": "2026-11-25",
+    "entry": 16850.4,
+    "stop": 15670.87,
+    "exit_date": "2026-12-23",
+    "exit": 18823.36,
+    "why": "hold20",
+    "shares": 81,
+    "pnl_krw": 157089,
+    "pnl_pct": 11.51,
+    "hold_days": 20,
+    "gap": false
    }
   ]
  },
  "errors": {},
  "stale": [
-  "000490"
+  "000100",
+  "000150",
+  "000250",
+  "000270",
+  "000490",
+  "000500",
+  "000650",
+  "000660",
+  "000700",
+  "000720",
+  "000810",
+  "000880",
+  "000990",
+  "001040",
+  "0011A0",
+  "001210",
+  "0012G0",
+  "0013Y0",
+  "001440",
+  "001450"
  ]
 }
