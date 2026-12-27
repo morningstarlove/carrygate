@@ -42,6 +42,7 @@
 | 매크로 달력 갱신 | 매주 월 11:10 | Routine trig_01CBFoNkLZyBHafCjmsAK5Jp |
 | 초단타 전략·가설 일일 보고 (판정·어제 성적·전략 현황·가설 1개; 사용자 요청 11/2) | 매일 17:10 | Routine trig_01Sq7GkfWcgjfZfiRQsfrrhJ → 세션 session_01NW6d8yMKTBLhW7RdeHRgsq |
 | 바이낸스 1분봉 중계 (4일치 → `/var/www/carrygate/binance_1m/`, Caddy `/carrygate/*`) | 매일 09:05 | **사용자 Vultr 서버** cron `/root/carrygate-relay/vps_relay.py`, 로그 `relay.log`. 끄기: `crontab -l \| grep -v vps_relay.py \| crontab -` |
+| 청산 수집기 0건 감시 (15분째 기록 없으면 재시작, 1시간 3번 한도) — **설치 대기 (12/27)** | 5분마다 | **사용자 Vultr 서버** cron `/root/hq/liq_watchdog.py`, 로그 `/var/log/liq_watchdog.log`. 설치·근본 수정 기준 `docs/LIQ_COLLECTOR_FIX.md` |
 | ~~초단타 표본 밖 재확인 (P19)~~ | 2026-11-04 16:31 — **실행 끝(NO)** | trig_01Lzq3K3xahcKnRc4mbmauQV (1회용) |
 
 세션 session_01WP7a8oLwaHMUj5MimZSF6k 를 보관(archive)하면 그 세션으로 배달되는 Routine 2개가 멈춘다. 세션 session_01UBXi3SEnxJwqCj4dY5q4J5(마일스톤 15 작업 세션)를 보관하면 현황판 갱신 루틴이 멈춘다.
