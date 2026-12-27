@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-CARRYGATE — 스테이지 1 → 2 전환 매수 (스탠 와인스타인 "Ideal Buy for Investor" 그림, 제안함 P46)
+CARRYGATE — 스테이지 1 → 2 전환 매수 (스탠 와인스타인 "Ideal Buy for Investor" 그림, 제안함 P47)
 
 그림의 말: 긴 하락(Stage 4, 200일선 아래) → 옆으로 기는 바닥 상자(Stage 1, 200일선이 누워서 가격에 붙음)
           → 상자 윗선과 200일선을 함께 넘음 → **첫 되돌림이 윗선에 닿는 곳(A)** 에서 산다 → Stage 2 상승.

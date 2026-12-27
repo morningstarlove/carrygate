@@ -1,6 +1,6 @@
-"""P46 스테이지 1→2 카드 재료 만들기: 실데이터 일봉 → 카드용 봉 CSV + 설명 JSON(200일선·윗선·진입·청산은 stage.py 가 실제로 낸 것).
+"""P47 스테이지 1→2 카드 재료 만들기: 실데이터 일봉 → 카드용 봉 CSV + 설명 JSON(200일선·윗선·진입·청산은 stage.py 가 실제로 낸 것).
 재현: python scripts/stage_card.py
-      python track_card.py --bars docs/cards/data/krx_005930_1d.csv --spec docs/cards/p46_stage.json --out docs/cards/p46_stage.svg
+      python track_card.py --bars docs/cards/data/krx_005930_1d.csv --spec docs/cards/p47_stage.json --out docs/cards/p47_stage.svg
 표준 라이브러리만, 인터넷 불필요. 규칙은 바꾸지 않는다.
 예시 구간은 '실패 1건 + 성공 1건'이 함께 보이는 곳으로 골랐다(가장 좋았던 +248% 구간이 아니다).
 """
@@ -14,7 +14,7 @@ import stage as S
 SYM, FROM, TO, COST = "KRX_005930", "2022-03-02", "2024-08-30", 0.25
 SRC = os.path.join(ROOT, "data", "bb_reentry", SYM + ".csv")
 BARS_OUT = os.path.join(ROOT, "docs", "cards", "data", "krx_005930_1d.csv")
-SPEC_OUT = os.path.join(ROOT, "docs", "cards", "p46_stage.json")
+SPEC_OUT = os.path.join(ROOT, "docs", "cards", "p47_stage.json")
 
 
 def ts(d):
@@ -44,7 +44,7 @@ def main():
         why = {"fail": "상자 안으로 되돌아가 손절", "ma": "200일선 이탈 청산", "open": "보유 중"}[t["why"]]
         notes.append("%d) %s 매수 %s → %s %s %+.1f%%" % (n, t["date_in"][2:], format(int(t["px_in"]), ","), t["date_out"][2:], why, t["net_pct"]))
     spec = {
-        "title": "P46 스테이지 1 → 2 전환 매수 — 바닥 상자를 넘은 뒤 첫 되돌림 A 에서 산다 (삼성전자 일봉, 실데이터)",
+        "title": "P47 스테이지 1 → 2 전환 매수 — 바닥 상자를 넘은 뒤 첫 되돌림 A 에서 산다 (삼성전자 일봉, 실데이터)",
         "subtitle": "%s ~ %s. 회색 점선 = 200일선, 빨간 점선 = 코드가 잡은 바닥 상자 윗선(직전 60봉 최고 고가). 회색 원 = 돌파 봉, 초록 세모 = 매수(A), 초록 원 = 청산. 주문 없음."
                     % (bars[a]["date"], bars[z]["date"]),
         "venue": "krx",
@@ -57,7 +57,7 @@ def main():
         "expected": "실데이터 15종목(2010~2026-11) 닫힌 34건: 건당 평균 +11.5%, 중앙값 −5.8%, 승률 29%, PF 3.21, t +1.31. 같은 일수 그냥 보유 대비 건당 +0.44%.",
         "prediction": "10번 중 7번은 −5~−10% 손절. 이익은 드문 큰 추세(삼성전자 +249%·SK하이닉스 +144%)에서 나온다 — 최고 1건을 빼면 합 +390% → +141%. 코인 16건은 평균 −1.1%.",
         "risk": "t 1.31 — 우연과 구별 안 됨(기준 3). 한 종목에 6년에 1번꼴이라 종목이 많아야 한다. 거래량 조건은 자료에 거래량이 없어 미확인. 갭 하락 손절 최악 −15.9%.",
-        "next_check": "아직 트랙 아님 — 사용자 결정 대기(제안함 P46, docs/STAGE_PLAN.md 6절). A 면 한국 약 180종목 + 코인 12시장 순방향 20건에서 첫 판정.",
+        "next_check": "없음 — 사용자 결정 2026-12-27 B: 기록만, 트랙 아님(제안함 P47, docs/STAGE_PLAN.md 7절). 순방향 기록은 쌓지 않는다.",
         "markers": markers, "lines": lines,
     }
     with open(SPEC_OUT, "w", encoding="utf-8") as fp:

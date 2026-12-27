@@ -405,7 +405,7 @@ def current_rules():
                       "variants": {k: R.variant_kwargs(v) for k, v in R.VARIANTS.items()},
                       "fees": {k: v["fee_pct"] for k, v in R.VENUES.items()}}
     scalp_rules = {"strategies": [{"key": s["key"], "max_hold": s["max_hold"], "exec": s["exec"]} for s in S.STRATEGIES],
-                   "baseline": S.BASELINE, "spread_ticks": S.SPREAD_TICKS, "limit_ttl": S.LIMIT_TTL,
+                   "baseline": S.BASELINE, "spread_ticks": S.SPREAD_TICKS, "limit_ttl": S.LIMIT_TTL, "engine_fixed": S.ENGINE_FIXED,
                    "fees": {k: {"taker_pct": v["taker_pct"], "maker_pct": v["maker_pct"]} for k, v in S.VENUES.items()}}
     return {
         "kr_breakout": {"rule_fixed": KB.RULE_FIXED, "rules": KB.rules_dict()},

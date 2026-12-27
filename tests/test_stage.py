@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""스테이지 1→2 전환 매수(stage.py, 제안함 P46) 단위시험. 인터넷 불필요."""
+"""스테이지 1→2 전환 매수(stage.py, 제안함 P47) 단위시험. 인터넷 불필요."""
 import os, sys, glob, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 import stage as S

@@ -1,6 +1,6 @@
 {
   "_comment": "규칙 잠금. 트랙 코드의 규칙 상수와 criteria.json 지문을 적어 둔다. tests/test_verdict.py 가 매번 대조하므로, 규칙을 바꾸면 반드시 (1) proposals.md 에 근거 (2) 그 트랙의 RULE_FIXED 를 새 날짜로 (3) `python verdict.py --lock` 순서로 간다.",
-  "_locked_at": "2026-11-27T11:47:33Z",
+  "_locked_at": "2026-12-16T04:08:04Z",
   "criteria_sha256": "845a356b049db438985f26ba0669ee27553e6eb788952e832fe21aedafb5475d",
   "cycle": {
     "rule_fixed": "2026-11-13",
@@ -259,6 +259,7 @@
   "scalp": {
     "rules": {
       "baseline": "baseline_hold5",
+      "engine_fixed": "2026-12-16",
       "fees": {
         "binance": {
           "maker_pct": 0.02,

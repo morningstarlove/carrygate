@@ -37,6 +37,10 @@ NIGHT_KST = (21, 22, 23, 0, 1, 2)   # '밤' 필터: 보조 연구 A1 에서 15�
 LATE_START_SEC = 7200  # P41(2026-11-24 고정): '늦게 시작' 기록 — 평가일 UTC 0시 + 2시간 이후 진입한 매매만 따로 합산(late_net_pct). 판단·규칙엔 안 쓰고 기록만
 SPREAD_TICKS = 1.0    # 시장가 체결 시 왕복으로 잃는 호가 폭 (틱 단위). 1틱 = 매수호가·매도호가 차이가 최소일 때
 LIMIT_TTL = 3         # 지정가 주문을 기다리는 최대 봉 수. 넘으면 진입은 취소, 청산은 시장가
+ENGINE_FIXED = "2026-12-16"   # P46(사용자 결정 "a"): 청산 지정가도 진입처럼 LIMIT_TTL 봉만 기다린다 — 시간이 다 된 봉은
+                              # 시가에 시장가로 먼저 닫는다(전에는 그 봉의 고가·저가를 보고 지정가 체결을 먼저 골랐다, 낙관 편향).
+                              # 준비 구간이 덜 찬 시장(하이퍼리퀴드 1분봉 최근 5000개 제한)은 warmup_short 로 표시한다.
+WARMUP_SHORT_MIN = 60         # 첫 봉이 준비 시작보다 이만큼(분) 넘게 늦으면 표시만 한다(결과는 그대로 계산)
 
 # --- 거래소별 수수료 (1회 체결, %) ------------------------------------------
 # taker = 시장가(바로 체결), maker = 지정가(대기 후 체결).
@@ -503,11 +507,12 @@ def backtest(ctx, strat, short_ok):
             held = i - pos["entry_i"]
             if exit_order is not None:
                 # 청산 지정가가 걸려 있다. 이 봉에서 체결되나?
-                if limit_filled(ctx, i, -pos["side"], exit_order["px"]):
-                    trades.append(close_trade(pos, exit_order["px"], i, True, False))
-                    pos, exit_order = None, None
-                elif held >= strat["max_hold"] or i - exit_order["placed_i"] >= LIMIT_TTL:
+                # P46: 시간이 다 된 봉은 봉이 열릴 때 이미 안다 → 시가에 시장가로 먼저 닫는다(그 봉 고가·저가를 보지 않는다)
+                if held >= strat["max_hold"] or i - exit_order["placed_i"] >= LIMIT_TTL:
                     trades.append(close_trade(pos, ctx.o[i], i, False, False))
+                    pos, exit_order = None, None
+                elif limit_filled(ctx, i, -pos["side"], exit_order["px"]):
+                    trades.append(close_trade(pos, exit_order["px"], i, True, False))
                     pos, exit_order = None, None
             elif held >= strat["max_hold"]:
                 trades.append(close_trade(pos, ctx.o[i], i, False, False))
@@ -541,6 +546,13 @@ def backtest(ctx, strat, short_ok):
     if pos is not None:
         trades.append(close_trade(pos, ctx.c[n - 1], n - 1, False, True))
     return trades
+
+
+def warmup_gap_min(bars, start):
+    """준비 구간 시작(start, UTC 초)보다 첫 1분봉이 몇 분 늦게 시작하나(0 이상). P46 표시용."""
+    if not bars:
+        return 0
+    return max(0, int((bars[0]["t"] - start) // 60))
 
 
 def close_trade(pos, px, i, exit_maker, forced):
@@ -694,6 +706,7 @@ def write_history(out, path):
     s = out["summary"]
     slim = {k: s[k] for k in ("rows_total", "rows_positive", "rows_robust", "markets", "verdict") if k in s}
     rec = {"date": out["date"], "eval_day_utc": out["eval_day_utc"], "summary": slim,
+           "engine": out.get("engine_fixed"), "warmup_short": out.get("warmup_short") or {},
            "rows": {history_key(r): {"n": r["trades"], "g": r["gross_pct"], "f": r["fee_pct"],
                                      "nt": r["net_pct"], "rb": r["robust"], "ntl": r.get("late_net_pct")} for r in out["rows"]},
            "hurdle": {k: dict([("h%d_needed_win_rate_pct" % h,
@@ -755,6 +768,8 @@ def print_day(out):
                  r["net_pct"], "O" if r["beats_baseline"] else "X", "O" if r["robust"] else "X"))
     print()
     print("판정:", s["verdict"])
+    if out.get("warmup_short"):
+        print("준비 구간 부족(분, P46 표시만): " + ", ".join("%s %d" % kv for kv in sorted(out["warmup_short"].items())))
 
 
 def missing_days(rows, n, today):
@@ -871,6 +886,8 @@ def main(argv=None):
     fees = {k: dict(v) for k, v in VENUES.items()}
     data, failed = {}, {}
     d0 = None
+    start = None
+    warmup_short = {}
 
     if a.fixture:
         data = load_fixture(a.fixture)
@@ -930,6 +947,10 @@ def main(argv=None):
                 failed["%s/%s" % (venue, coin)] = "평가 구간 봉 부족 (%d)" % (len(bars) - eval_start)
                 continue
             rs, cost, hz = evaluate(venue, coin, bars, eval_start, fees[venue])
+            if not a.fixture and start is not None:
+                gap = warmup_gap_min(bars, start)
+                if gap > WARMUP_SHORT_MIN:
+                    warmup_short["%s:%s" % (venue, coin)] = gap
             markets["%s:%s" % (venue, coin)] = {
                 "venue": venue, "coin": coin, "bars": len(bars), "eval_bars": len(bars) - eval_start,
                 "first_bar_utc": datetime.fromtimestamp(bars[0]["t"], timezone.utc).strftime("%Y-%m-%d %H:%M"),
@@ -993,6 +1014,8 @@ def main(argv=None):
         "markets": markets,
         "rows": rows,
         "failed": failed,
+        "engine_fixed": ENGINE_FIXED,
+        "warmup_short": warmup_short,
         "summary": {"rows_total": len(real), "rows_positive": pos, "rows_robust": rob,
                     "markets": len(markets), "by_tf_strategy": by, "top": top,
                     "history_days": hist_days, "verdict": verdict},

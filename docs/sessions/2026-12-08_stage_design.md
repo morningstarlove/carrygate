@@ -1,4 +1,4 @@
-# 2026-12-08 P46 — 스테이지 1→2 전환 매수 설계
+# 2026-12-08 P47 — 스테이지 1→2 전환 매수 설계
 
 ## 무슨 일
 - 사용자가 그림 "Ideal Buy for Investor"(와인스타인 스테이지 분석)를 공유: "이 진입 구간을 찾아 진입하고 싶어, 설계해봐".
@@ -8,8 +8,8 @@
 1. 규칙을 결과 보기 전에 고정 → `stage.py` (`RULE_FIXED` 2026-12-08). 숫자는 `docs/STAGE_PLAN.md` 1절 표.
 2. 실데이터 측정 `scripts/stage_check.py` (`data/bb_reentry` 15종목, 2010-01~2026-11-03).
 3. 단위시험 `tests/test_stage.py` 12건(인공 봉으로 돌파·되돌림·취소·손절·200일선 청산·거래량 변형, 실데이터로 앞날 안 봄·건수 고정).
-4. 카드 `docs/cards/p46_stage.{json,svg}`, 봉 `docs/cards/data/krx_005930_1d.csv`, 생성 `scripts/stage_card.py`. 예시는 실패 1건 + 성공 1건이 함께 보이는 삼성전자 2022-03~2024-08.
-5. 설계서 `docs/STAGE_PLAN.md`, 제안함 P46(대기), `HANDOVER.md` 0절, `CLAUDE.md` 시험 목록.
+4. 카드 `docs/cards/p47_stage.{json,svg}`, 봉 `docs/cards/data/krx_005930_1d.csv`, 생성 `scripts/stage_card.py`. 예시는 실패 1건 + 성공 1건이 함께 보이는 삼성전자 2022-03~2024-08.
+5. 설계서 `docs/STAGE_PLAN.md`, 제안함 P47(대기), `HANDOVER.md` 0절, `CLAUDE.md` 시험 목록.
 
 ## 숫자 (수수료 뺀 뒤, 닫힌 매매)
 - retest ★ 34건: 평균 +11.48%, 중앙값 −5.83%, 승률 29%, PF 3.21, t +1.31, 매수보유 대비 +0.44%/건, 평균 보유 101봉.
@@ -21,9 +21,11 @@
 - 이 세션은 시세 서버에 못 나갔다: 야후·네이버·업비트·OKX 프록시 403, 트레이딩뷰 MCP 일일 한도 초과. → 거래량 변형, 한국 개별주 유니버스, 11/3 이후 봉은 미확인.
 - 워크플로(`carrygate.yml`)의 단위시험 줄에는 `tests.test_stage` 를 넣지 않았다(트랙 결정 전). A 결정 때 함께 넣는다.
 
-## 사용자 결정 대기
-- A 순방향 종이 기록 + 현황판 "오늘 A 신호" 카드(권고) / B 기록만 / C 한국 주식만.
-- A·C 면 할 일: `stage_track.py`, daily(또는 한국 주식 워크플로) 단계, `criteria.json stage` 봉인 + `python verdict.py --lock`, `selfcheck`, 현황판 `FILES` + 갱신 Routine 파일 목록, 워크플로 시험 줄.
+## 사용자 결정 (2026-12-27) — "B"
+- 기록만. 트랙은 만들지 않는다. 워크플로·판정 기준·잠금·현황판·Routine 변경 없음.
+- 번호: 처음 P46 으로 적었으나 그 사이 main 이 P46(초단타 엔진 수정, 12/16)을 써서 **P47** 로 바꿈. 카드 파일도 `p47_stage.*`.
+- main 을 이 브랜치에 합치며 `HANDOVER.md`·`proposals.md`·`docs/cards/README.md` 충돌은 양쪽 줄을 모두 남김.
+- 다시 열면 할 일: `stage_track.py`, 워크플로 단계와 시험 줄, `criteria.json stage` 봉인 + `python verdict.py --lock`, `selfcheck`, 현황판 `FILES` + 갱신 Routine 파일 목록.
 
 ## Routine
 - 변경 없음.

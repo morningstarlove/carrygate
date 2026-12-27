@@ -251,6 +251,38 @@ class LimitOrders(unittest.TestCase):
             self.assertLess(ctx.l[t["entry_i"]], ctx.c[t["entry_i"] - 1])
 
 
+class ExitTimingP46(unittest.TestCase):
+    """P46: 청산 지정가는 LIMIT_TTL 봉만 기다리고, 시간이 다 된 봉은 시가에 시장가로 닫는다(그 봉 고가를 보고 지정가를 고르지 않는다)."""
+
+    def test_exit_limit_expires_before_peeking(self):
+        # 봉 0~2 준비, 봉 3 신호(롱 진입 지정가) → 봉 4 체결, 봉 5 청산 신호 → 봉 5~7 청산 지정가 미체결,
+        # 봉 8 은 고가가 지정가를 넘지만 시간이 다 된 봉 → 시가(100.2)에 시장가
+        o = [100, 100, 100, 100, 99.5, 99.8, 99.8, 99.8, 100.2, 100.2]
+        h = [100.1, 100.1, 100.1, 100.1, 99.9, 99.9, 99.9, 99.9, 101.5, 100.3]
+        l = [99.9, 99.9, 99.9, 99.9, 98.0, 99.7, 99.7, 99.7, 100.1, 100.1]
+        c = [100, 100, 100, 99.0, 99.95, 99.8, 99.8, 99.8, 100.2, 100.2]
+        bars = [{"t": 60 * i, "o": o[i], "h": h[i], "l": l[i], "c": c[i], "v": 1.0} for i in range(10)]
+        ctx = scalp.Ctx(bars, 0)
+        calls = {"n": 0}
+        def entry(cx, i):
+            return 1 if i == 3 else 0
+        def exit_(cx, i, pos):
+            return i >= 4
+        st = {"key": "t", "exec": "limit", "max_hold": 50, "entry": entry, "exit": exit_}
+        tr = scalp.backtest(ctx, st, True)
+        self.assertEqual(len(tr), 1)
+        self.assertEqual(tr[0]["entry_i"], 4)
+        self.assertEqual(tr[0]["exit_i"], 8)
+        self.assertFalse(tr[0]["exit_maker"])                    # 시장가
+        self.assertAlmostEqual(tr[0]["gross_pct"], (100.2 / 99.0 - 1) * 100, places=6)
+        self.assertEqual(scalp.ENGINE_FIXED, "2026-12-16")
+
+    def test_warmup_gap_minutes(self):
+        self.assertEqual(scalp.warmup_gap_min([{"t": 1000 + 600}], 1000), 10)
+        self.assertEqual(scalp.warmup_gap_min([{"t": 900}], 1000), 0)
+        self.assertEqual(scalp.warmup_gap_min([], 1000), 0)
+
+
 class HistoryFile(unittest.TestCase):
     def test_same_date_overwrites(self):
         out = {"date": "2026-09-29", "eval_day_utc": "2026-09-28", "summary": {"rows_total": 1},
