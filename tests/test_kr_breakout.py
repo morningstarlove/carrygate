@@ -296,6 +296,21 @@ class GapFill(unittest.TestCase):
             self.assertEqual(s.trades[0]["exit_date"], want_date)
 
 
+class SellTax(unittest.TestCase):
+    def test_sell_tax_is_2026_rate(self):
+        """2026-01-01 부터 코스피(0.05%+농특세 0.15%)·코스닥(0.20%) 매도 거래세 합계 0.20% (P47)."""
+        self.assertEqual(KB.TAX_PCT, 0.20)
+        self.assertEqual(KB.rules_dict()["tax_pct"], 0.20)
+        s = KB.Sim("base", KB.VARIANTS["base"])
+        p = {"group": "G", "pattern": "box", "patterns": ["box"], "sync_by": "day", "signal_date": "2026-10-06", "entry_date": "2026-10-07",
+             "entry": 100.0, "stop": 93.0, "shares": 10, "cost_in": 100.0 * 10 * 1.00015, "bars_held": 3, "last_close": 110.0}
+        s.positions["A"] = p
+        cash0 = s.cash
+        s._sell("A", 110.0, "2026-10-12", "hold20", p)
+        gross = 110.0 * (1 - 0.003) * 10
+        self.assertAlmostEqual(s.cash - cash0, gross - gross * (0.015 + 0.20) / 100, places=6)
+
+
 class Selfcheck(unittest.TestCase):
     def test_check_kr_catches_wrong_pnl_and_stop(self):
         import selfcheck, tempfile, shutil
