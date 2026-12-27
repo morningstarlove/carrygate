@@ -1,7 +1,7 @@
 {
  "schema": "carrygate-funding-signal/1",
- "date": "2026-12-26",
- "generated_at_kst": "2026-12-26 15:03:40",
+ "date": "2026-12-27",
+ "generated_at_kst": "2026-12-27 14:55:09",
  "lookback_days": 180,
  "method": {
   "signal": "최근 3일 평균 일간 펀딩(%)의 과거 대비 백분위. ≥90 과열, ≤10 냉각",
@@ -13,13 +13,13 @@
    "days": 180,
    "buckets": {
     "high": {
-     "n": 12,
-     "fwd1_pct": 0.4044,
-     "fwd1_pos_pct": 66.7,
-     "fwd3_pct": -0.5518,
-     "fwd3_pos_pct": 33.3,
-     "fwd7_pct": -2.6479,
-     "fwd7_pos_pct": 8.3
+     "n": 11,
+     "fwd1_pct": 0.6145,
+     "fwd1_pos_pct": 72.7,
+     "fwd3_pct": -0.5632,
+     "fwd3_pos_pct": 36.4,
+     "fwd7_pct": -2.7083,
+     "fwd7_pos_pct": 9.1
     },
     "low": {
      "n": 22,
@@ -31,29 +31,29 @@
      "fwd7_pos_pct": 27.3
     },
     "mid": {
-     "n": 115,
-     "fwd1_pct": -0.3107,
-     "fwd1_pos_pct": 47.0,
-     "fwd3_pct": -0.5418,
-     "fwd3_pos_pct": 44.2,
-     "fwd7_pct": -0.5806,
-     "fwd7_pos_pct": 40.4
+     "n": 116,
+     "fwd1_pct": -0.3446,
+     "fwd1_pos_pct": 45.7,
+     "fwd3_pct": -0.4822,
+     "fwd3_pos_pct": 44.7,
+     "fwd7_pct": -0.5589,
+     "fwd7_pos_pct": 40.0
     }
    },
    "rule": {
-    "n": 34,
-    "net_sum_pct": 11.5969,
-    "net_avg_pct": 0.3411,
-    "gross_avg_pct": 0.436,
-    "funding_avg_pct": -0.0049,
-    "win_rate_pct": 50.0,
-    "shorts": 12,
+    "n": 33,
+    "net_sum_pct": 11.2139,
+    "net_avg_pct": 0.3398,
+    "gross_avg_pct": 0.4363,
+    "funding_avg_pct": -0.0065,
+    "win_rate_pct": 48.5,
+    "shorts": 11,
     "longs": 22
    },
    "signal_today": {
-    "date": "2026-12-25",
-    "funding_3d_avg_pct": 0.0293,
-    "percentile": 78.2,
+    "date": "2026-12-26",
+    "funding_3d_avg_pct": 0.0266,
+    "percentile": 64.2,
     "state": "중립"
    },
    "venue": "hyperliquid",
@@ -63,47 +63,47 @@
    "days": 180,
    "buckets": {
     "high": {
-     "n": 27,
-     "fwd1_pct": -0.0204,
-     "fwd1_pos_pct": 51.9,
-     "fwd3_pct": -0.5445,
-     "fwd3_pos_pct": 63.0,
-     "fwd7_pct": -1.6864,
-     "fwd7_pos_pct": 48.1
+     "n": 26,
+     "fwd1_pct": -0.0226,
+     "fwd1_pos_pct": 50.0,
+     "fwd3_pct": -0.5629,
+     "fwd3_pos_pct": 65.4,
+     "fwd7_pct": -1.8062,
+     "fwd7_pos_pct": 46.2
     },
     "low": {
-     "n": 23,
-     "fwd1_pct": -0.2955,
-     "fwd1_pos_pct": 47.8,
-     "fwd3_pct": -2.3511,
-     "fwd3_pos_pct": 21.7,
-     "fwd7_pct": -3.7579,
-     "fwd7_pos_pct": 4.3
+     "n": 29,
+     "fwd1_pct": -0.1326,
+     "fwd1_pos_pct": 48.3,
+     "fwd3_pct": -1.4999,
+     "fwd3_pos_pct": 31.0,
+     "fwd7_pct": -2.7565,
+     "fwd7_pos_pct": 20.7
     },
     "mid": {
-     "n": 99,
-     "fwd1_pct": -0.0352,
-     "fwd1_pos_pct": 52.5,
-     "fwd3_pct": 0.3476,
-     "fwd3_pos_pct": 45.4,
-     "fwd7_pct": 0.5557,
-     "fwd7_pos_pct": 45.2
+     "n": 94,
+     "fwd1_pct": -0.079,
+     "fwd1_pos_pct": 52.1,
+     "fwd3_pct": 0.3263,
+     "fwd3_pos_pct": 44.6,
+     "fwd7_pct": 0.5416,
+     "fwd7_pos_pct": 44.3
     }
    },
    "rule": {
-    "n": 50,
-    "net_sum_pct": -42.4561,
-    "net_avg_pct": -0.8491,
-    "gross_avg_pct": -0.7876,
-    "funding_avg_pct": 0.0285,
-    "win_rate_pct": 30.0,
-    "shorts": 27,
-    "longs": 23
+    "n": 55,
+    "net_sum_pct": -32.7533,
+    "net_avg_pct": -0.5955,
+    "gross_avg_pct": -0.5249,
+    "funding_avg_pct": 0.0194,
+    "win_rate_pct": 32.7,
+    "shorts": 26,
+    "longs": 29
    },
    "signal_today": {
-    "date": "2026-12-25",
-    "funding_3d_avg_pct": 0.0185,
-    "percentile": 33.0,
+    "date": "2026-12-26",
+    "funding_3d_avg_pct": 0.0163,
+    "percentile": 22.9,
     "state": "중립"
    },
    "venue": "hyperliquid",
@@ -113,47 +113,47 @@
    "days": 180,
    "buckets": {
     "high": {
-     "n": 20,
-     "fwd1_pct": 0.247,
-     "fwd1_pos_pct": 55.0,
-     "fwd3_pct": 0.1578,
-     "fwd3_pos_pct": 40.0,
-     "fwd7_pct": 2.1726,
-     "fwd7_pos_pct": 40.0
+     "n": 19,
+     "fwd1_pct": 0.1801,
+     "fwd1_pos_pct": 52.6,
+     "fwd3_pct": 0.4017,
+     "fwd3_pos_pct": 42.1,
+     "fwd7_pct": 2.184,
+     "fwd7_pos_pct": 36.8
     },
     "low": {
-     "n": 21,
-     "fwd1_pct": -0.2935,
-     "fwd1_pos_pct": 47.6,
-     "fwd3_pct": -1.6204,
-     "fwd3_pos_pct": 38.1,
-     "fwd7_pct": -1.3536,
-     "fwd7_pos_pct": 38.1
+     "n": 24,
+     "fwd1_pct": -0.3573,
+     "fwd1_pos_pct": 45.8,
+     "fwd3_pct": -1.851,
+     "fwd3_pos_pct": 33.3,
+     "fwd7_pct": -2.1039,
+     "fwd7_pos_pct": 33.3
     },
     "mid": {
-     "n": 108,
-     "fwd1_pct": -0.1488,
-     "fwd1_pos_pct": 44.4,
-     "fwd3_pct": -0.1764,
-     "fwd3_pos_pct": 35.8,
-     "fwd7_pct": -1.3538,
-     "fwd7_pos_pct": 30.4
+     "n": 106,
+     "fwd1_pct": -0.1385,
+     "fwd1_pos_pct": 44.3,
+     "fwd3_pct": -0.0739,
+     "fwd3_pos_pct": 37.5,
+     "fwd7_pct": -1.1155,
+     "fwd7_pos_pct": 33.0
     }
    },
    "rule": {
-    "n": 41,
-    "net_sum_pct": -38.7663,
-    "net_avg_pct": -0.9455,
-    "gross_avg_pct": -0.9099,
-    "funding_avg_pct": 0.0544,
-    "win_rate_pct": 48.8,
-    "shorts": 20,
-    "longs": 21
+    "n": 43,
+    "net_sum_pct": -54.0327,
+    "net_avg_pct": -1.2566,
+    "gross_avg_pct": -1.213,
+    "funding_avg_pct": 0.0464,
+    "win_rate_pct": 44.2,
+    "shorts": 19,
+    "longs": 24
    },
    "signal_today": {
-    "date": "2026-12-25",
-    "funding_3d_avg_pct": 0.0141,
-    "percentile": 37.4,
+    "date": "2026-12-26",
+    "funding_3d_avg_pct": 0.0083,
+    "percentile": 25.7,
     "state": "중립"
    },
    "venue": "hyperliquid",
@@ -172,38 +172,38 @@
      "fwd7_pos_pct": 14.3
     },
     "low": {
-     "n": 10,
-     "fwd1_pct": 0.1408,
-     "fwd1_pos_pct": 80.0,
-     "fwd3_pct": 1.4095,
-     "fwd3_pos_pct": 70.0,
-     "fwd7_pct": 1.8174,
-     "fwd7_pos_pct": 80.0
+     "n": 8,
+     "fwd1_pct": 0.0825,
+     "fwd1_pos_pct": 75.0,
+     "fwd3_pct": 1.6519,
+     "fwd3_pos_pct": 75.0,
+     "fwd7_pct": 2.1681,
+     "fwd7_pos_pct": 87.5
     },
     "mid": {
-     "n": 125,
-     "fwd1_pct": -0.0525,
+     "n": 127,
+     "fwd1_pct": -0.0532,
      "fwd1_pos_pct": 49.6,
-     "fwd3_pct": -0.2611,
+     "fwd3_pct": -0.2514,
      "fwd3_pos_pct": 49.6,
-     "fwd7_pct": -0.8021,
-     "fwd7_pos_pct": 44.5
+     "fwd7_pct": -0.7785,
+     "fwd7_pos_pct": 44.6
     }
    },
    "rule": {
-    "n": 24,
-    "net_sum_pct": 29.5782,
-    "net_avg_pct": 1.2324,
-    "gross_avg_pct": 1.3097,
-    "funding_avg_pct": 0.0127,
-    "win_rate_pct": 79.2,
+    "n": 22,
+    "net_sum_pct": 28.7088,
+    "net_avg_pct": 1.3049,
+    "gross_avg_pct": 1.3874,
+    "funding_avg_pct": 0.0075,
+    "win_rate_pct": 81.8,
     "shorts": 14,
-    "longs": 10
+    "longs": 8
    },
    "signal_today": {
-    "date": "2026-12-25",
-    "funding_3d_avg_pct": 0.018,
-    "percentile": 83.8,
+    "date": "2026-12-26",
+    "funding_3d_avg_pct": 0.011,
+    "percentile": 75.4,
     "state": "중립"
    },
    "venue": "hyperliquid",
@@ -222,38 +222,38 @@
      "fwd7_pos_pct": 28.6
     },
     "low": {
-     "n": 31,
-     "fwd1_pct": 0.4336,
-     "fwd1_pos_pct": 54.8,
-     "fwd3_pct": 0.4226,
-     "fwd3_pos_pct": 45.2,
-     "fwd7_pct": 0.8967,
-     "fwd7_pos_pct": 45.2
+     "n": 30,
+     "fwd1_pct": 0.3982,
+     "fwd1_pos_pct": 53.3,
+     "fwd3_pct": 0.544,
+     "fwd3_pos_pct": 46.7,
+     "fwd7_pct": 0.996,
+     "fwd7_pos_pct": 46.7
     },
     "mid": {
-     "n": 104,
-     "fwd1_pct": -0.1123,
-     "fwd1_pos_pct": 51.0,
-     "fwd3_pct": -0.0051,
-     "fwd3_pos_pct": 38.2,
-     "fwd7_pct": 0.1964,
-     "fwd7_pos_pct": 41.8
+     "n": 105,
+     "fwd1_pct": -0.1262,
+     "fwd1_pos_pct": 50.5,
+     "fwd3_pct": 0.0087,
+     "fwd3_pos_pct": 38.8,
+     "fwd7_pct": 0.1839,
+     "fwd7_pos_pct": 41.4
     }
    },
    "rule": {
-    "n": 45,
-    "net_sum_pct": 9.3727,
-    "net_avg_pct": 0.2083,
-    "gross_avg_pct": 0.3139,
-    "funding_avg_pct": -0.0156,
-    "win_rate_pct": 44.4,
+    "n": 44,
+    "net_sum_pct": 12.7416,
+    "net_avg_pct": 0.2896,
+    "gross_avg_pct": 0.3943,
+    "funding_avg_pct": -0.0147,
+    "win_rate_pct": 45.5,
     "shorts": 14,
-    "longs": 31
+    "longs": 30
    },
    "signal_today": {
-    "date": "2026-12-25",
-    "funding_3d_avg_pct": 0.0296,
-    "percentile": 71.5,
+    "date": "2026-12-26",
+    "funding_3d_avg_pct": 0.03,
+    "percentile": 72.1,
     "state": "중립"
    },
    "venue": "hyperliquid",
@@ -272,45 +272,45 @@
      "fwd7_pos_pct": 33.3
     },
     "low": {
-     "n": 26,
-     "fwd1_pct": -1.1493,
-     "fwd1_pos_pct": 38.5,
-     "fwd3_pct": -4.8773,
-     "fwd3_pos_pct": 26.9,
-     "fwd7_pct": -7.3835,
-     "fwd7_pos_pct": 19.2
+     "n": 28,
+     "fwd1_pct": -1.0548,
+     "fwd1_pos_pct": 39.3,
+     "fwd3_pct": -4.5837,
+     "fwd3_pos_pct": 28.6,
+     "fwd7_pct": -6.8003,
+     "fwd7_pos_pct": 21.4
     },
     "mid": {
-     "n": 96,
-     "fwd1_pct": -0.073,
-     "fwd1_pos_pct": 50.0,
-     "fwd3_pct": 0.029,
+     "n": 94,
+     "fwd1_pct": -0.1144,
+     "fwd1_pos_pct": 48.9,
+     "fwd3_pct": 0.0425,
      "fwd3_pos_pct": 45.7,
-     "fwd7_pct": 0.1084,
-     "fwd7_pos_pct": 40.0
+     "fwd7_pct": 0.0659,
+     "fwd7_pos_pct": 39.8
     }
    },
    "rule": {
-    "n": 53,
-    "net_sum_pct": -182.2801,
-    "net_avg_pct": -3.4392,
-    "gross_avg_pct": -3.4218,
-    "funding_avg_pct": 0.0725,
-    "win_rate_pct": 41.5,
+    "n": 55,
+    "net_sum_pct": -184.054,
+    "net_avg_pct": -3.3464,
+    "gross_avg_pct": -3.3252,
+    "funding_avg_pct": 0.0688,
+    "win_rate_pct": 41.8,
     "shorts": 27,
-    "longs": 26
+    "longs": 28
    },
    "signal_today": {
-    "date": "2026-12-25",
-    "funding_3d_avg_pct": 0.0299,
-    "percentile": 78.8,
+    "date": "2026-12-26",
+    "funding_3d_avg_pct": 0.0248,
+    "percentile": 54.2,
     "state": "중립"
    },
    "venue": "hyperliquid",
    "coin": "DOGE"
   },
   "okx:BTC": {
-   "days": 95,
+   "days": 96,
    "buckets": {
     "high": {
      "n": 12,
@@ -331,13 +331,13 @@
      "fwd7_pos_pct": 6.2
     },
     "mid": {
-     "n": 36,
-     "fwd1_pct": -0.7365,
-     "fwd1_pos_pct": 44.4,
-     "fwd3_pct": -2.2709,
-     "fwd3_pos_pct": 41.2,
-     "fwd7_pct": -7.8375,
-     "fwd7_pos_pct": 23.3
+     "n": 37,
+     "fwd1_pct": -0.7468,
+     "fwd1_pos_pct": 43.2,
+     "fwd3_pct": -2.0675,
+     "fwd3_pos_pct": 42.9,
+     "fwd7_pct": -7.4293,
+     "fwd7_pos_pct": 25.8
     }
    },
    "rule": {
@@ -351,16 +351,16 @@
     "longs": 16
    },
    "signal_today": {
-    "date": "2026-12-25",
-    "funding_3d_avg_pct": 0.0169,
-    "percentile": 75.5,
+    "date": "2026-12-26",
+    "funding_3d_avg_pct": 0.0088,
+    "percentile": 34.7,
     "state": "중립"
    },
    "venue": "okx",
    "coin": "BTC"
   },
   "okx:ETH": {
-   "days": 95,
+   "days": 96,
    "buckets": {
     "high": {
      "n": 6,
@@ -381,13 +381,13 @@
      "fwd7_pos_pct": 0.0
     },
     "mid": {
-     "n": 48,
-     "fwd1_pct": -0.3567,
-     "fwd1_pos_pct": 52.1,
-     "fwd3_pct": -1.6395,
-     "fwd3_pos_pct": 37.0,
-     "fwd7_pct": -4.5398,
-     "fwd7_pos_pct": 28.6
+     "n": 49,
+     "fwd1_pct": -0.362,
+     "fwd1_pos_pct": 51.0,
+     "fwd3_pct": -1.5309,
+     "fwd3_pos_pct": 38.3,
+     "fwd7_pct": -4.4118,
+     "fwd7_pos_pct": 30.2
     }
    },
    "rule": {
@@ -401,25 +401,25 @@
     "longs": 10
    },
    "signal_today": {
-    "date": "2026-12-25",
-    "funding_3d_avg_pct": 0.0144,
-    "percentile": 80.9,
+    "date": "2026-12-26",
+    "funding_3d_avg_pct": 0.0087,
+    "percentile": 49.5,
     "state": "중립"
    },
    "venue": "okx",
    "coin": "ETH"
   },
   "okx:XRP": {
-   "days": 95,
+   "days": 96,
    "buckets": {
     "high": {
-     "n": 10,
-     "fwd1_pct": -1.7856,
-     "fwd1_pos_pct": 20.0,
+     "n": 11,
+     "fwd1_pct": -1.781,
+     "fwd1_pos_pct": 18.2,
      "fwd3_pct": -3.3359,
      "fwd3_pos_pct": 20.0,
-     "fwd7_pct": -6.5425,
-     "fwd7_pos_pct": 0.0
+     "fwd7_pct": -5.6587,
+     "fwd7_pos_pct": 11.1
     },
     "low": {
      "n": 9,
@@ -434,8 +434,8 @@
      "n": 45,
      "fwd1_pct": -0.545,
      "fwd1_pos_pct": 51.1,
-     "fwd3_pct": -2.0053,
-     "fwd3_pos_pct": 44.2,
+     "fwd3_pct": -1.8735,
+     "fwd3_pos_pct": 45.5,
      "fwd7_pct": -5.5075,
      "fwd7_pos_pct": 34.1
     }
@@ -451,25 +451,25 @@
     "longs": 9
    },
    "signal_today": {
-    "date": "2026-12-25",
-    "funding_3d_avg_pct": 0.0299,
-    "percentile": 100.0,
+    "date": "2026-12-26",
+    "funding_3d_avg_pct": 0.023,
+    "percentile": 91.6,
     "state": "과열"
    },
    "venue": "okx",
    "coin": "XRP"
   },
   "okx:TRX": {
-   "days": 95,
+   "days": 96,
    "buckets": {
     "high": {
-     "n": 12,
-     "fwd1_pct": 0.1987,
-     "fwd1_pos_pct": 58.3,
+     "n": 13,
+     "fwd1_pct": 0.1748,
+     "fwd1_pos_pct": 53.8,
      "fwd3_pct": 0.8557,
      "fwd3_pos_pct": 63.6,
-     "fwd7_pct": 2.015,
-     "fwd7_pos_pct": 77.8
+     "fwd7_pct": 1.9064,
+     "fwd7_pos_pct": 80.0
     },
     "low": {
      "n": 4,
@@ -484,8 +484,8 @@
      "n": 48,
      "fwd1_pct": -0.2569,
      "fwd1_pos_pct": 43.8,
-     "fwd3_pct": -1.1151,
-     "fwd3_pos_pct": 38.3,
+     "fwd3_pct": -1.0828,
+     "fwd3_pos_pct": 39.6,
      "fwd7_pct": -2.6813,
      "fwd7_pos_pct": 26.7
     }
@@ -501,23 +501,23 @@
     "longs": 4
    },
    "signal_today": {
-    "date": "2026-12-25",
-    "funding_3d_avg_pct": 0.0192,
-    "percentile": 98.9,
-    "state": "과열"
+    "date": "2026-12-26",
+    "funding_3d_avg_pct": 0.0072,
+    "percentile": 88.4,
+    "state": "중립"
    },
    "venue": "okx",
    "coin": "TRX"
   },
   "okx:LINK": {
-   "days": 95,
+   "days": 96,
    "buckets": {
     "high": {
-     "n": 9,
-     "fwd1_pct": 0.1318,
-     "fwd1_pos_pct": 66.7,
-     "fwd3_pct": -1.2494,
-     "fwd3_pos_pct": 28.6,
+     "n": 10,
+     "fwd1_pct": -0.0475,
+     "fwd1_pos_pct": 60.0,
+     "fwd3_pct": -0.9247,
+     "fwd3_pos_pct": 37.5,
      "fwd7_pct": -10.5389,
      "fwd7_pos_pct": 0.0
     },
@@ -536,40 +536,40 @@
      "fwd1_pos_pct": 42.9,
      "fwd3_pct": -1.8006,
      "fwd3_pos_pct": 26.5,
-     "fwd7_pct": -4.1465,
-     "fwd7_pos_pct": 31.2
+     "fwd7_pct": -4.0834,
+     "fwd7_pos_pct": 30.6
     }
    },
    "rule": {
-    "n": 12,
-    "net_sum_pct": -5.1771,
-    "net_avg_pct": -0.4314,
-    "gross_avg_pct": -0.3429,
-    "funding_avg_pct": 0.0115,
-    "win_rate_pct": 58.3,
-    "shorts": 6,
+    "n": 13,
+    "net_sum_pct": -6.1458,
+    "net_avg_pct": -0.4728,
+    "gross_avg_pct": -0.3889,
+    "funding_avg_pct": 0.0161,
+    "win_rate_pct": 53.8,
+    "shorts": 7,
     "longs": 6
    },
    "signal_today": {
-    "date": "2026-12-25",
-    "funding_3d_avg_pct": 0.0238,
-    "percentile": 90.4,
-    "state": "과열"
+    "date": "2026-12-26",
+    "funding_3d_avg_pct": 0.0224,
+    "percentile": 83.2,
+    "state": "중립"
    },
    "venue": "okx",
    "coin": "LINK"
   },
   "okx:DOGE": {
-   "days": 95,
+   "days": 96,
    "buckets": {
     "high": {
-     "n": 3,
-     "fwd1_pct": 0.8093,
-     "fwd1_pos_pct": 33.3,
+     "n": 4,
+     "fwd1_pct": -0.0795,
+     "fwd1_pos_pct": 25.0,
      "fwd3_pct": 3.0923,
      "fwd3_pos_pct": 100.0,
-     "fwd7_pct": null,
-     "fwd7_pos_pct": null
+     "fwd7_pct": -2.513,
+     "fwd7_pos_pct": 0.0
     },
     "low": {
      "n": 11,
@@ -584,8 +584,8 @@
      "n": 50,
      "fwd1_pct": -1.0413,
      "fwd1_pos_pct": 40.0,
-     "fwd3_pct": -2.365,
-     "fwd3_pos_pct": 37.5,
+     "fwd3_pct": -2.3532,
+     "fwd3_pos_pct": 36.7,
      "fwd7_pct": -5.2126,
      "fwd7_pos_pct": 29.8
     }
@@ -601,10 +601,10 @@
     "longs": 11
    },
    "signal_today": {
-    "date": "2026-12-25",
-    "funding_3d_avg_pct": 0.0265,
-    "percentile": 92.6,
-    "state": "과열"
+    "date": "2026-12-26",
+    "funding_3d_avg_pct": 0.0235,
+    "percentile": 87.4,
+    "state": "중립"
    },
    "venue": "okx",
    "coin": "DOGE"
@@ -612,112 +612,109 @@
  },
  "pooled": {
   "high": {
-   "n": 166,
-   "fwd1_pct": -0.0577,
-   "fwd3_pct": -0.2786,
-   "fwd7_pct": -1.5646
+   "n": 167,
+   "fwd1_pct": -0.0927,
+   "fwd3_pct": -0.2315,
+   "fwd7_pct": -1.6362
   },
   "low": {
-   "n": 189,
-   "fwd1_pct": -0.166,
-   "fwd3_pct": -1.4685,
-   "fwd7_pct": -2.7617
+   "n": 197,
+   "fwd1_pct": -0.1662,
+   "fwd3_pct": -1.4038,
+   "fwd7_pct": -2.7144
   },
   "mid": {
-   "n": 923,
-   "fwd1_pct": -0.2673,
-   "fwd3_pct": -0.6371,
-   "fwd7_pct": -1.6986
+   "n": 920,
+   "fwd1_pct": -0.2835,
+   "fwd3_pct": -0.602,
+   "fwd7_pct": -1.6672
   },
   "rule": {
-   "n": 351,
-   "net_avg_pct": -0.7288,
-   "net_sum_pct": -255.8054
+   "n": 357,
+   "net_avg_pct": -0.7339,
+   "net_sum_pct": -261.9951
   }
  },
  "signals": {
   "hyperliquid:BTC": {
-   "date": "2026-12-25",
-   "funding_3d_avg_pct": 0.0293,
-   "percentile": 78.2,
+   "date": "2026-12-26",
+   "funding_3d_avg_pct": 0.0266,
+   "percentile": 64.2,
    "state": "중립"
   },
   "hyperliquid:ETH": {
-   "date": "2026-12-25",
-   "funding_3d_avg_pct": 0.0185,
-   "percentile": 33.0,
+   "date": "2026-12-26",
+   "funding_3d_avg_pct": 0.0163,
+   "percentile": 22.9,
    "state": "중립"
   },
   "hyperliquid:XRP": {
-   "date": "2026-12-25",
-   "funding_3d_avg_pct": 0.0141,
-   "percentile": 37.4,
+   "date": "2026-12-26",
+   "funding_3d_avg_pct": 0.0083,
+   "percentile": 25.7,
    "state": "중립"
   },
   "hyperliquid:TRX": {
-   "date": "2026-12-25",
-   "funding_3d_avg_pct": 0.018,
-   "percentile": 83.8,
+   "date": "2026-12-26",
+   "funding_3d_avg_pct": 0.011,
+   "percentile": 75.4,
    "state": "중립"
   },
   "hyperliquid:LINK": {
-   "date": "2026-12-25",
-   "funding_3d_avg_pct": 0.0296,
-   "percentile": 71.5,
+   "date": "2026-12-26",
+   "funding_3d_avg_pct": 0.03,
+   "percentile": 72.1,
    "state": "중립"
   },
   "hyperliquid:DOGE": {
-   "date": "2026-12-25",
-   "funding_3d_avg_pct": 0.0299,
-   "percentile": 78.8,
+   "date": "2026-12-26",
+   "funding_3d_avg_pct": 0.0248,
+   "percentile": 54.2,
    "state": "중립"
   },
   "okx:BTC": {
-   "date": "2026-12-25",
-   "funding_3d_avg_pct": 0.0169,
-   "percentile": 75.5,
+   "date": "2026-12-26",
+   "funding_3d_avg_pct": 0.0088,
+   "percentile": 34.7,
    "state": "중립"
   },
   "okx:ETH": {
-   "date": "2026-12-25",
-   "funding_3d_avg_pct": 0.0144,
-   "percentile": 80.9,
+   "date": "2026-12-26",
+   "funding_3d_avg_pct": 0.0087,
+   "percentile": 49.5,
    "state": "중립"
   },
   "okx:XRP": {
-   "date": "2026-12-25",
-   "funding_3d_avg_pct": 0.0299,
-   "percentile": 100.0,
+   "date": "2026-12-26",
+   "funding_3d_avg_pct": 0.023,
+   "percentile": 91.6,
    "state": "과열"
   },
   "okx:TRX": {
-   "date": "2026-12-25",
-   "funding_3d_avg_pct": 0.0192,
-   "percentile": 98.9,
-   "state": "과열"
+   "date": "2026-12-26",
+   "funding_3d_avg_pct": 0.0072,
+   "percentile": 88.4,
+   "state": "중립"
   },
   "okx:LINK": {
-   "date": "2026-12-25",
-   "funding_3d_avg_pct": 0.0238,
-   "percentile": 90.4,
-   "state": "과열"
+   "date": "2026-12-26",
+   "funding_3d_avg_pct": 0.0224,
+   "percentile": 83.2,
+   "state": "중립"
   },
   "okx:DOGE": {
-   "date": "2026-12-25",
-   "funding_3d_avg_pct": 0.0265,
-   "percentile": 92.6,
-   "state": "과열"
+   "date": "2026-12-26",
+   "funding_3d_avg_pct": 0.0235,
+   "percentile": 87.4,
+   "state": "중립"
   }
  },
  "errors": {},
  "summary": {
   "hot": [
-   "okx:XRP",
-   "okx:TRX",
-   "okx:LINK",
-   "okx:DOGE"
+   "okx:XRP"
   ],
   "cold": [],
-  "verdict": "과열 뒤 3일 -0.2786% (n=166) vs 냉각 뒤 -1.4685% (n=189) vs 중립 -0.6371%. 규칙 건당 순 -0.7288% (n=351). 오늘 과열 okx:XRP, okx:TRX, okx:LINK, okx:DOGE / 냉각 없음"
+  "verdict": "과열 뒤 3일 -0.2315% (n=167) vs 냉각 뒤 -1.4038% (n=197) vs 중립 -0.602%. 규칙 건당 순 -0.7339% (n=357). 오늘 과열 okx:XRP / 냉각 없음"
  }
 }
