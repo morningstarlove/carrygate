@@ -1,6 +1,6 @@
 {
- "date": "2026-12-28",
- "generated_at_utc": "2026-12-28T07:14:56Z",
+ "date": "2026-12-29",
+ "generated_at_utc": "2026-12-28T17:26:16Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -81,8 +81,9 @@
   "bar_errors": 0,
   "stale_codes": 1,
   "by_source": {
-   "yahoo": 354,
-   "yahoo+naver_api": 107
+   "yahoo": 1,
+   "naver_api": 3,
+   "yahoo+naver_api": 457
   },
   "skipped_days": [
    "2026-10-05",
@@ -96,20 +97,6 @@
  "signals_today": {
   "base": [
    {
-    "code": "032620",
-    "name": "GC MediAI Corporation",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 4620.0,
-    "pattern_low": 4100.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 4990 이상이면 포기)",
-    "stop_plan": "max(4100, 진입가×0.93)"
-   },
-   {
     "code": "010060",
     "name": "OCI Holdings Company Ltd.",
     "group": "Chemicals: Specialty",
@@ -117,10 +104,10 @@
     "patterns": [
      "triangle"
     ],
-    "signal_close": 198600.0,
+    "signal_close": 197300.0,
     "pattern_low": 189071.43,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 214488 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 213084 이상이면 포기)",
     "stop_plan": "max(189071, 진입가×0.93)"
    },
    {
@@ -131,43 +118,29 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 63900.0,
+    "signal_close": 64400.0,
     "pattern_low": 52200.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 69012 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 69552 이상이면 포기)",
     "stop_plan": "max(52200, 진입가×0.93)"
    },
    {
     "code": "121600",
-    "name": "Advanced Nano Products Co., Ltd",
+    "name": null,
     "group": "Chemicals: Specialty",
     "pattern": "flag",
     "patterns": [
      "box",
      "flag"
     ],
-    "signal_close": 89300.0,
+    "signal_close": 87500.0,
     "pattern_low": 75500.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 96444 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 94500 이상이면 포기)",
     "stop_plan": "max(75500, 진입가×0.93)"
    }
   ],
   "no_sector": [
-   {
-    "code": "032620",
-    "name": "GC MediAI Corporation",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 4620.0,
-    "pattern_low": 4100.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 4990 이상이면 포기)",
-    "stop_plan": "max(4100, 진입가×0.93)"
-   },
    {
     "code": "0015S0",
     "name": "Fescaro Co., Ltd.",
@@ -176,25 +149,11 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 12900.0,
+    "signal_close": 13220.0,
     "pattern_low": 10330.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 13932 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 14278 이상이면 포기)",
     "stop_plan": "max(10330, 진입가×0.93)"
-   },
-   {
-    "code": "125490",
-    "name": "Hallacast Co., Ltd.",
-    "group": "Industrial Machinery",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 15210.0,
-    "pattern_low": 13820.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 16427 이상이면 포기)",
-    "stop_plan": "max(13820, 진입가×0.93)"
    },
    {
     "code": "010060",
@@ -204,10 +163,10 @@
     "patterns": [
      "triangle"
     ],
-    "signal_close": 198600.0,
+    "signal_close": 197300.0,
     "pattern_low": 189071.43,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 214488 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 213084 이상이면 포기)",
     "stop_plan": "max(189071, 진입가×0.93)"
    },
    {
@@ -218,10 +177,10 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 15390.0,
+    "signal_close": 15290.0,
     "pattern_low": 10000.0,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 16621 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 16513 이상이면 포기)",
     "stop_plan": "max(10000, 진입가×0.93)"
    },
    {
@@ -232,58 +191,30 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 63900.0,
+    "signal_close": 64400.0,
     "pattern_low": 52200.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 69012 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 69552 이상이면 포기)",
     "stop_plan": "max(52200, 진입가×0.93)"
    },
    {
     "code": "121600",
-    "name": "Advanced Nano Products Co., Ltd",
+    "name": null,
     "group": "Chemicals: Specialty",
     "pattern": "flag",
     "patterns": [
      "box",
      "flag"
     ],
-    "signal_close": 89300.0,
+    "signal_close": 87500.0,
     "pattern_low": 75500.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 96444 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 94500 이상이면 포기)",
     "stop_plan": "max(75500, 진입가×0.93)"
    }
   ],
   "hold_10": [
    {
-    "code": "032620",
-    "name": "GC MediAI Corporation",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 4620.0,
-    "pattern_low": 4100.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 4990 이상이면 포기)",
-    "stop_plan": "max(4100, 진입가×0.93)"
-   },
-   {
-    "code": "125490",
-    "name": "Hallacast Co., Ltd.",
-    "group": "Industrial Machinery",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 15210.0,
-    "pattern_low": 13820.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 16427 이상이면 포기)",
-    "stop_plan": "max(13820, 진입가×0.93)"
-   },
-   {
     "code": "0126Z0",
     "name": "Samsung Epis Holdings Co., Ltd.",
     "group": "Pharmaceuticals: Major",
@@ -291,10 +222,10 @@
     "patterns": [
      "box"
     ],
-    "signal_close": 449000.0,
+    "signal_close": 444000.0,
     "pattern_low": 347000.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 484920 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 479520 이상이면 포기)",
     "stop_plan": "max(347000, 진입가×0.93)"
    },
    {
@@ -305,10 +236,10 @@
     "patterns": [
      "triangle"
     ],
-    "signal_close": 198600.0,
+    "signal_close": 197300.0,
     "pattern_low": 189071.43,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 214488 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 213084 이상이면 포기)",
     "stop_plan": "max(189071, 진입가×0.93)"
    },
    {
@@ -319,58 +250,30 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 63900.0,
+    "signal_close": 64400.0,
     "pattern_low": 52200.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 69012 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 69552 이상이면 포기)",
     "stop_plan": "max(52200, 진입가×0.93)"
    },
    {
     "code": "121600",
-    "name": "Advanced Nano Products Co., Ltd",
+    "name": null,
     "group": "Chemicals: Specialty",
     "pattern": "flag",
     "patterns": [
      "box",
      "flag"
     ],
-    "signal_close": 89300.0,
+    "signal_close": 87500.0,
     "pattern_low": 75500.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 96444 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 94500 이상이면 포기)",
     "stop_plan": "max(75500, 진입가×0.93)"
    }
   ],
   "risk_2": [
    {
-    "code": "032620",
-    "name": "GC MediAI Corporation",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 4620.0,
-    "pattern_low": 4100.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 4990 이상이면 포기)",
-    "stop_plan": "max(4100, 진입가×0.93)"
-   },
-   {
-    "code": "125490",
-    "name": "Hallacast Co., Ltd.",
-    "group": "Industrial Machinery",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 15210.0,
-    "pattern_low": 13820.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 16427 이상이면 포기)",
-    "stop_plan": "max(13820, 진입가×0.93)"
-   },
-   {
     "code": "0126Z0",
     "name": "Samsung Epis Holdings Co., Ltd.",
     "group": "Pharmaceuticals: Major",
@@ -378,10 +281,10 @@
     "patterns": [
      "box"
     ],
-    "signal_close": 449000.0,
+    "signal_close": 444000.0,
     "pattern_low": 347000.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 484920 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 479520 이상이면 포기)",
     "stop_plan": "max(347000, 진입가×0.93)"
    },
    {
@@ -392,10 +295,10 @@
     "patterns": [
      "triangle"
     ],
-    "signal_close": 198600.0,
+    "signal_close": 197300.0,
     "pattern_low": 189071.43,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 214488 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 213084 이상이면 포기)",
     "stop_plan": "max(189071, 진입가×0.93)"
    },
    {
@@ -406,25 +309,25 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 63900.0,
+    "signal_close": 64400.0,
     "pattern_low": 52200.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 69012 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 69552 이상이면 포기)",
     "stop_plan": "max(52200, 진입가×0.93)"
    },
    {
     "code": "121600",
-    "name": "Advanced Nano Products Co., Ltd",
+    "name": null,
     "group": "Chemicals: Specialty",
     "pattern": "flag",
     "patterns": [
      "box",
      "flag"
     ],
-    "signal_close": 89300.0,
+    "signal_close": 87500.0,
     "pattern_low": 75500.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 96444 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 94500 이상이면 포기)",
     "stop_plan": "max(75500, 진입가×0.93)"
    }
   ],
@@ -437,10 +340,10 @@
     "patterns": [
      "triangle"
     ],
-    "signal_close": 198600.0,
+    "signal_close": 197300.0,
     "pattern_low": 189071.43,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 214488 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 213084 이상이면 포기)",
     "stop_plan": "max(189071, 진입가×0.93)"
    }
   ]
@@ -496,7 +399,7 @@
  "variants": {
   "base": {
    "label": "동조 업종 + 패턴 돌파 (기본)",
-   "signals": 97,
+   "signals": 96,
    "trades": 25,
    "wins": 5,
    "win_rate": 20.0,
@@ -504,8 +407,8 @@
    "avg_loss_pct": -7.12,
    "payoff": 3.87,
    "profit_factor": 0.97,
-   "total_return_pct": 4.38,
-   "equity_final": 10438076,
+   "total_return_pct": 3.76,
+   "equity_final": 10375721,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 8.16,
    "skipped": {
@@ -570,7 +473,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 4.38
+    "2026": 3.76
    },
    "open_positions": [
     {
@@ -583,8 +486,8 @@
      "stop": 3782.46,
      "shares": 371,
      "bars_held": 9,
-     "last_close": 4995.0,
-     "unrealized_pct": 22.81
+     "last_close": 4990.0,
+     "unrealized_pct": 22.69
     },
     {
      "code": "064400",
@@ -596,8 +499,8 @@
      "stop": 90294.07,
      "shares": 14,
      "bars_held": 6,
-     "last_close": 106100.0,
-     "unrealized_pct": 9.28
+     "last_close": 104100.0,
+     "unrealized_pct": 7.22
     },
     {
      "code": "0126Z0",
@@ -609,8 +512,8 @@
      "stop": 387107.85,
      "shares": 3,
      "bars_held": 3,
-     "last_close": 449000.0,
-     "unrealized_pct": 7.87
+     "last_close": 444000.0,
+     "unrealized_pct": 6.67
     },
     {
      "code": "034020",
@@ -622,25 +525,25 @@
      "stop": 52236.24,
      "shares": 25,
      "bars_held": 2,
-     "last_close": 53300.0,
-     "unrealized_pct": -5.11
+     "last_close": 52600.0,
+     "unrealized_pct": -6.35
     }
    ]
   },
   "no_sector": {
    "label": "패턴 돌파만 (업종 동조 없음, 대조군)",
-   "signals": 244,
-   "trades": 44,
+   "signals": 242,
+   "trades": 45,
    "wins": 6,
-   "win_rate": 13.64,
+   "win_rate": 13.33,
    "avg_win_pct": 27.39,
    "avg_loss_pct": -7.23,
    "payoff": 3.5,
-   "profit_factor": 0.55,
-   "total_return_pct": -12.91,
-   "equity_final": 8709096,
+   "profit_factor": 0.54,
+   "total_return_pct": -13.54,
+   "equity_final": 8645747,
    "max_drawdown_pct": 20.82,
-   "avg_hold_days": 5.59,
+   "avg_hold_days": 5.51,
    "skipped": {
     "gap": 1,
     "limit": 186,
@@ -656,9 +559,9 @@
      "pnl_krw": 170822
     },
     "cup_handle": {
-     "n": 4,
+     "n": 5,
      "wins": 0,
-     "pnl_krw": -344437
+     "pnl_krw": -435324
     },
     "triangle": {
      "n": 7,
@@ -678,9 +581,9 @@
      "pnl_krw": 290590
     },
     "none": {
-     "n": 30,
+     "n": 31,
      "wins": 3,
-     "pnl_krw": -1752390
+     "pnl_krw": -1843277
     },
     "week": {
      "n": 1,
@@ -690,9 +593,9 @@
    },
    "by_exit": {
     "stop": {
-     "n": 37,
+     "n": 38,
      "wins": 0,
-     "pnl_krw": -3431124
+     "pnl_krw": -3522011
     },
     "low10": {
      "n": 2,
@@ -707,13 +610,13 @@
    },
    "by_year": {
     "2026": {
-     "n": 44,
+     "n": 45,
      "wins": 6,
-     "pnl_krw": -1551768
+     "pnl_krw": -1642655
     }
    },
    "yearly_return_pct": {
-    "2026": -12.91
+    "2026": -13.54
    },
    "open_positions": [
     {
@@ -726,8 +629,8 @@
      "stop": 3782.46,
      "shares": 329,
      "bars_held": 9,
-     "last_close": 4995.0,
-     "unrealized_pct": 22.81
+     "last_close": 4990.0,
+     "unrealized_pct": 22.69
     },
     {
      "code": "066570",
@@ -739,8 +642,8 @@
      "stop": 156242.32,
      "shares": 7,
      "bars_held": 4,
-     "last_close": 170000.0,
-     "unrealized_pct": 1.19
+     "last_close": 168700.0,
+     "unrealized_pct": 0.42
     },
     {
      "code": "0126Z0",
@@ -752,8 +655,8 @@
      "stop": 387107.85,
      "shares": 2,
      "bars_held": 3,
-     "last_close": 449000.0,
-     "unrealized_pct": 7.87
+     "last_close": 444000.0,
+     "unrealized_pct": 6.67
     },
     {
      "code": "034020",
@@ -765,27 +668,14 @@
      "stop": 52236.24,
      "shares": 21,
      "bars_held": 2,
-     "last_close": 53300.0,
-     "unrealized_pct": -5.11
-    },
-    {
-     "code": "038500",
-     "name": null,
-     "group": "Construction Materials",
-     "pattern": "cup_handle",
-     "entry_date": "2026-12-24",
-     "entry": 7221.6,
-     "stop": 6716.09,
-     "shares": 169,
-     "bars_held": 2,
-     "last_close": 6850.0,
-     "unrealized_pct": -5.15
+     "last_close": 52600.0,
+     "unrealized_pct": -6.35
     }
    ]
   },
   "hold_10": {
    "label": "동조 + 패턴, 보유 10일",
-   "signals": 98,
+   "signals": 96,
    "trades": 35,
    "wins": 6,
    "win_rate": 17.14,
@@ -793,8 +683,8 @@
    "avg_loss_pct": -6.5,
    "payoff": 2.69,
    "profit_factor": 0.56,
-   "total_return_pct": -7.26,
-   "equity_final": 9273882,
+   "total_return_pct": -7.78,
+   "equity_final": 9221797,
    "max_drawdown_pct": 12.95,
    "avg_hold_days": 5.2,
    "skipped": {
@@ -864,7 +754,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -7.26
+    "2026": -7.78
    },
    "open_positions": [
     {
@@ -877,8 +767,8 @@
      "stop": 3782.46,
      "shares": 327,
      "bars_held": 9,
-     "last_close": 4995.0,
-     "unrealized_pct": 22.81
+     "last_close": 4990.0,
+     "unrealized_pct": 22.69
     },
     {
      "code": "064400",
@@ -890,8 +780,8 @@
      "stop": 90294.07,
      "shares": 13,
      "bars_held": 6,
-     "last_close": 106100.0,
-     "unrealized_pct": 9.28
+     "last_close": 104100.0,
+     "unrealized_pct": 7.22
     },
     {
      "code": "050890",
@@ -903,8 +793,8 @@
      "stop": 10419.26,
      "shares": 115,
      "bars_held": 4,
-     "last_close": 11080.0,
-     "unrealized_pct": -1.1
+     "last_close": 10920.0,
+     "unrealized_pct": -2.53
     },
     {
      "code": "034020",
@@ -916,8 +806,8 @@
      "stop": 52236.24,
      "shares": 23,
      "bars_held": 2,
-     "last_close": 53300.0,
-     "unrealized_pct": -5.11
+     "last_close": 52600.0,
+     "unrealized_pct": -6.35
     },
     {
      "code": "090460",
@@ -929,14 +819,14 @@
      "stop": 18431.93,
      "shares": 67,
      "bars_held": 1,
-     "last_close": 20200.0,
-     "unrealized_pct": 1.92
+     "last_close": 20350.0,
+     "unrealized_pct": 2.68
     }
    ]
   },
   "risk_2": {
    "label": "동조 + 패턴, 위험 2% (명목 상한 30%)",
-   "signals": 102,
+   "signals": 100,
    "trades": 18,
    "wins": 3,
    "win_rate": 16.67,
@@ -944,8 +834,8 @@
    "avg_loss_pct": -6.99,
    "payoff": 4.92,
    "profit_factor": 0.98,
-   "total_return_pct": 5.38,
-   "equity_final": 10538013,
+   "total_return_pct": 4.71,
+   "equity_final": 10471038,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 6.72,
    "skipped": {
@@ -1010,7 +900,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 5.38
+    "2026": 4.71
    },
    "open_positions": [
     {
@@ -1023,8 +913,8 @@
      "stop": 3782.46,
      "shares": 755,
      "bars_held": 9,
-     "last_close": 4995.0,
-     "unrealized_pct": 22.81
+     "last_close": 4990.0,
+     "unrealized_pct": 22.69
     },
     {
      "code": "307950",
@@ -1036,8 +926,8 @@
      "stop": 441676.06,
      "shares": 5,
      "bars_held": 4,
-     "last_close": 480000.0,
-     "unrealized_pct": 1.07
+     "last_close": 474500.0,
+     "unrealized_pct": -0.09
     },
     {
      "code": "034020",
@@ -1049,8 +939,8 @@
      "stop": 52236.24,
      "shares": 51,
      "bars_held": 2,
-     "last_close": 53300.0,
-     "unrealized_pct": -5.11
+     "last_close": 52600.0,
+     "unrealized_pct": -6.35
     }
    ]
   },
@@ -1064,9 +954,9 @@
    "avg_loss_pct": -7.11,
    "payoff": 2.93,
    "profit_factor": 0.62,
-   "total_return_pct": -6.3,
-   "equity_final": 9370235,
-   "max_drawdown_pct": 11.36,
+   "total_return_pct": -6.59,
+   "equity_final": 9341285,
+   "max_drawdown_pct": 11.43,
    "avg_hold_days": 8.22,
    "skipped": {
     "gap": 1,
@@ -1074,7 +964,7 @@
     "cooldown": 5,
     "size": 0,
     "no_bar": 0,
-    "pattern": 18
+    "pattern": 17
    },
    "by_pattern": {
     "cup_handle": {
@@ -1125,7 +1015,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -6.3
+    "2026": -6.59
    },
    "open_positions": [
     {
@@ -1138,8 +1028,8 @@
      "stop": 67067.6,
      "shares": 18,
      "bars_held": 5,
-     "last_close": 69300.0,
-     "unrealized_pct": -3.9
+     "last_close": 68300.0,
+     "unrealized_pct": -5.29
     },
     {
      "code": "329180",
@@ -1151,8 +1041,8 @@
      "stop": 256517.25,
      "shares": 4,
      "bars_held": 5,
-     "last_close": 271500.0,
-     "unrealized_pct": -1.57
+     "last_close": 270000.0,
+     "unrealized_pct": -2.11
     },
     {
      "code": "0126Z0",
@@ -1164,8 +1054,8 @@
      "stop": 387107.85,
      "shares": 3,
      "bars_held": 3,
-     "last_close": 449000.0,
-     "unrealized_pct": 7.87
+     "last_close": 444000.0,
+     "unrealized_pct": 6.67
     },
     {
      "code": "090460",
@@ -1177,8 +1067,8 @@
      "stop": 18431.93,
      "shares": 67,
      "bars_held": 1,
-     "last_close": 20200.0,
-     "unrealized_pct": 1.92
+     "last_close": 20350.0,
+     "unrealized_pct": 2.68
     }
    ]
   }
@@ -1656,28 +1546,6 @@
     "gap": false
    },
    {
-    "code": "125490",
-    "name": "Hallacast Co., Ltd.",
-    "group": "Industrial Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-24",
-    "entry_date": "2026-11-25",
-    "entry": 11243.63,
-    "stop": 10456.58,
-    "exit_date": "2026-12-23",
-    "exit": 14027.79,
-    "why": "hold20",
-    "shares": 116,
-    "pnl_krw": 320082,
-    "pnl_pct": 24.54,
-    "hold_days": 20,
-    "gap": false
-   },
-   {
     "code": "319400",
     "name": null,
     "group": "Industrial Machinery",
@@ -1696,6 +1564,28 @@
     "shares": 78,
     "pnl_krw": 151271,
     "pnl_pct": 11.51,
+    "hold_days": 20,
+    "gap": false
+   },
+   {
+    "code": "125490",
+    "name": "Hallacast Co., Ltd.",
+    "group": "Industrial Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-24",
+    "entry_date": "2026-11-25",
+    "entry": 11243.63,
+    "stop": 10456.58,
+    "exit_date": "2026-12-23",
+    "exit": 14027.79,
+    "why": "hold20",
+    "shares": 116,
+    "pnl_krw": 320082,
+    "pnl_pct": 24.54,
     "hold_days": 20,
     "gap": false
    },
@@ -2726,6 +2616,30 @@
     "pnl_pct": 57.82,
     "hold_days": 20,
     "gap": false
+   },
+   {
+    "code": "038500",
+    "name": null,
+    "group": "Construction Materials",
+    "pattern": "cup_handle",
+    "patterns": [
+     "box",
+     "flag",
+     "cup_handle"
+    ],
+    "sync_by": null,
+    "signal_date": "2026-12-23",
+    "entry_date": "2026-12-24",
+    "entry": 7221.6,
+    "stop": 6716.09,
+    "exit_date": "2026-12-28",
+    "exit": 6695.94,
+    "why": "stop",
+    "shares": 169,
+    "pnl_krw": -90887,
+    "pnl_pct": -7.45,
+    "hold_days": 2,
+    "gap": false
    }
   ],
   "hold_10": [
@@ -3200,28 +3114,6 @@
     "gap": false
    },
    {
-    "code": "125490",
-    "name": "Hallacast Co., Ltd.",
-    "group": "Industrial Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-24",
-    "entry_date": "2026-11-25",
-    "entry": 11243.63,
-    "stop": 10456.58,
-    "exit_date": "2026-12-09",
-    "exit": 11964.0,
-    "why": "hold10",
-    "shares": 114,
-    "pnl_krw": 79679,
-    "pnl_pct": 6.22,
-    "hold_days": 10,
-    "gap": false
-   },
-   {
     "code": "319400",
     "name": null,
     "group": "Industrial Machinery",
@@ -3240,6 +3132,28 @@
     "shares": 76,
     "pnl_krw": 168574,
     "pnl_pct": 13.16,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
+    "code": "125490",
+    "name": "Hallacast Co., Ltd.",
+    "group": "Industrial Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-24",
+    "entry_date": "2026-11-25",
+    "entry": 11243.63,
+    "stop": 10456.58,
+    "exit_date": "2026-12-09",
+    "exit": 11964.0,
+    "why": "hold10",
+    "shares": 114,
+    "pnl_krw": 79679,
+    "pnl_pct": 6.22,
     "hold_days": 10,
     "gap": false
    },
@@ -3267,28 +3181,6 @@
     "gap": false
    },
    {
-    "code": "263860",
-    "name": "GENIANS, INC.",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-25",
-    "entry_date": "2026-11-26",
-    "entry": 40420.9,
-    "stop": 37591.44,
-    "exit_date": "2026-12-10",
-    "exit": 64306.5,
-    "why": "hold10",
-    "shares": 31,
-    "pnl_krw": 736976,
-    "pnl_pct": 58.81,
-    "hold_days": 10,
-    "gap": false
-   },
-   {
     "code": "192820",
     "name": null,
     "group": "Household/Personal Care",
@@ -3307,6 +3199,28 @@
     "shares": 3,
     "pnl_krw": -182,
     "pnl_pct": -0.02,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
+    "code": "263860",
+    "name": "GENIANS, INC.",
+    "group": "Packaged Software",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-25",
+    "entry_date": "2026-11-26",
+    "entry": 40420.9,
+    "stop": 37591.44,
+    "exit_date": "2026-12-10",
+    "exit": 64306.5,
+    "why": "hold10",
+    "shares": 31,
+    "pnl_krw": 736976,
+    "pnl_pct": 58.81,
     "hold_days": 10,
     "gap": false
    },
@@ -4368,28 +4282,6 @@
     "gap": false
    },
    {
-    "code": "125490",
-    "name": "Hallacast Co., Ltd.",
-    "group": "Industrial Machinery",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-24",
-    "entry_date": "2026-11-25",
-    "entry": 11243.63,
-    "stop": 10456.58,
-    "exit_date": "2026-12-23",
-    "exit": 14027.79,
-    "why": "hold20",
-    "shares": 121,
-    "pnl_krw": 333879,
-    "pnl_pct": 24.54,
-    "hold_days": 20,
-    "gap": false
-   },
-   {
     "code": "319400",
     "name": null,
     "group": "Industrial Machinery",
@@ -4408,6 +4300,28 @@
     "shares": 81,
     "pnl_krw": 157089,
     "pnl_pct": 11.51,
+    "hold_days": 20,
+    "gap": false
+   },
+   {
+    "code": "125490",
+    "name": "Hallacast Co., Ltd.",
+    "group": "Industrial Machinery",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-24",
+    "entry_date": "2026-11-25",
+    "entry": 11243.63,
+    "stop": 10456.58,
+    "exit_date": "2026-12-23",
+    "exit": 14027.79,
+    "why": "hold20",
+    "shares": 121,
+    "pnl_krw": 333879,
+    "pnl_pct": 24.54,
     "hold_days": 20,
     "gap": false
    },
