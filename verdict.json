@@ -1,20 +1,20 @@
 {
   "schema": "carrygate-verdict/1",
   "date": "2026-12-29",
-  "generated_at_utc": "2026-12-28T17:26:25Z",
+  "generated_at_utc": "2026-12-29T07:16:34Z",
   "criteria_sealed": "2026-11-18",
   "tracks": {
     "kr_breakout": {
       "variant": "base",
-      "forward_days": 58,
+      "forward_days": 59,
       "rule_fixed": "2026-10-05",
       "trades": 25,
       "wins": 5,
       "win_rate_pct": 20.0,
-      "total_return_pct": 3.76,
+      "total_return_pct": 5.61,
       "max_drawdown_pct": 10.79,
-      "signals": 96,
-      "skipped_no_slot": 62,
+      "signals": 106,
+      "skipped_no_slot": 65,
       "backtest_win_rate_pct": 29.35,
       "luck": {
         "expected_wins": 7.34,
@@ -52,10 +52,10 @@
       },
       "control": {
         "variant": "no_sector",
-        "trades": 45,
-        "win_rate_pct": 13.33,
-        "total_return_pct": -13.54,
-        "return_delta_pct": 17.3
+        "trades": 44,
+        "win_rate_pct": 13.64,
+        "total_return_pct": -11.42,
+        "return_delta_pct": 17.03
       },
       "status": "PASS",
       "reason": "승률 20.0%, 손절 깊이 정상 — 백테스트 모양과 맞다. 소액 실전 설계 후보"
@@ -219,10 +219,10 @@
           },
           "variants": {
             "no_vol": {
-              "trades": 32,
-              "wins": 1,
-              "net_pct": -18.852,
-              "profit_factor": 0.045
+              "trades": 33,
+              "wins": 2,
+              "net_pct": -18.8302,
+              "profit_factor": 0.046
             },
             "break_entry": {
               "trades": 22,
