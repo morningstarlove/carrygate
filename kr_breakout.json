@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated_at_utc": "2026-12-29T15:35:38Z",
+ "generated_at_utc": "2026-12-30T07:15:05Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -74,15 +74,15 @@
   }
  },
  "forward": {
-  "days": 59,
+  "days": 60,
   "from": "2026-10-05",
-  "to": "2026-12-29",
-  "codes": 461,
+  "to": "2026-12-30",
+  "codes": 464,
   "bar_errors": 0,
   "stale_codes": 1,
   "by_source": {
-   "yahoo+naver_api": 456,
-   "yahoo": 5
+   "yahoo+naver_api": 108,
+   "yahoo": 356
   },
   "skipped_days": [
    "2026-10-05",
@@ -96,195 +96,242 @@
  "signals_today": {
   "base": [
    {
-    "code": "060720",
-    "name": "KH Vatec Co., Ltd",
-    "group": "Industrial Machinery",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 20900.0,
-    "pattern_low": 14800.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 22572 이상이면 포기)",
-    "stop_plan": "max(14800, 진입가×0.93)"
-   },
-   {
-    "code": "347700",
-    "name": "Sphere Corp.",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 31550.0,
-    "pattern_low": 20750.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 34074 이상이면 포기)",
-    "stop_plan": "max(20750, 진입가×0.93)"
-   },
-   {
-    "code": "272210",
-    "name": "Hanwha Systems Co., Ltd.",
-    "group": "Aerospace & Defense",
-    "pattern": "box",
-    "patterns": [
-     "box",
-     "flag"
-    ],
-    "signal_close": 79100.0,
-    "pattern_low": 60900.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 85428 이상이면 포기)",
-    "stop_plan": "max(60900, 진입가×0.93)"
-   },
-   {
-    "code": "196170",
-    "name": "ALTEOGEN Inc.",
+    "code": "207940",
+    "name": "SAMSUNG BIOLOGICS Co., Ltd.",
     "group": "Biotechnology",
-    "pattern": "triangle",
-    "patterns": [
-     "box",
-     "triangle"
-    ],
-    "signal_close": 189100.0,
-    "pattern_low": 177166.67,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 204228 이상이면 포기)",
-    "stop_plan": "max(177167, 진입가×0.93)"
-   },
-   {
-    "code": "000250",
-    "name": "Sam Chun Dang Pharm. Co., Ltd.",
-    "group": "Pharmaceuticals: Major",
-    "pattern": "flag",
-    "patterns": [
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 233000.0,
-    "pattern_low": 180100.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 251640 이상이면 포기)",
-    "stop_plan": "max(180100, 진입가×0.93)"
-   },
-   {
-    "code": "486990",
-    "name": "Nota Inc.",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 23450.0,
-    "pattern_low": 16950.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 25326 이상이면 포기)",
-    "stop_plan": "max(16950, 진입가×0.93)"
-   },
-   {
-    "code": "140410",
-    "name": "Mezzion Pharma Co., Ltd.",
-    "group": "Pharmaceuticals: Major",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 81900.0,
-    "pattern_low": 56800.0,
+    "signal_close": 1591000.0,
+    "pattern_low": 1260000.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 88452 이상이면 포기)",
-    "stop_plan": "max(56800, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 1718280 이상이면 포기)",
+    "stop_plan": "max(1260000, 진입가×0.93)"
    },
    {
-    "code": "466100",
-    "name": "CLOBOT Co., Ltd.",
-    "group": "Industrial Machinery",
+    "code": "068270",
+    "name": "Celltrion, Inc.",
+    "group": "Biotechnology",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 232500.0,
+    "pattern_low": 187500.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 251100 이상이면 포기)",
+    "stop_plan": "max(187500, 진입가×0.93)"
+   },
+   {
+    "code": "0015S0",
+    "name": "Fescaro Co., Ltd.",
+    "group": "Miscellaneous Commercial Services",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 29750.0,
-    "pattern_low": 22650.0,
+    "signal_close": 15710.0,
+    "pattern_low": 10330.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 32130 이상이면 포기)",
-    "stop_plan": "max(22650, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 16967 이상이면 포기)",
+    "stop_plan": "max(10330, 진입가×0.93)"
    },
    {
-    "code": "488280",
-    "name": "S2W Inc.",
-    "group": "Packaged Software",
+    "code": "450080",
+    "name": "Ecopro Materials Co Ltd.",
+    "group": "Chemicals: Specialty",
+    "pattern": "flag",
+    "patterns": [
+     "box",
+     "triangle",
+     "flag"
+    ],
+    "signal_close": 39850.0,
+    "pattern_low": 28450.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 43038 이상이면 포기)",
+    "stop_plan": "max(28450, 진입가×0.93)"
+   },
+   {
+    "code": "247540",
+    "name": "Ecopro BM Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "box",
+     "triangle",
+     "flag"
+    ],
+    "signal_close": 114000.0,
+    "pattern_low": 91800.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 123120 이상이면 포기)",
+    "stop_plan": "max(91800, 진입가×0.93)"
+   },
+   {
+    "code": "051910",
+    "name": "LG Chem Ltd.",
+    "group": "Chemicals: Specialty",
+    "pattern": "flag",
+    "patterns": [
+     "box",
+     "flag",
+     "cup_handle"
+    ],
+    "signal_close": 288000.0,
+    "pattern_low": 258000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 311040 이상이면 포기)",
+    "stop_plan": "max(258000, 진입가×0.93)"
+   },
+   {
+    "code": "352820",
+    "name": "HYBE Co., Ltd.",
+    "group": "Miscellaneous Commercial Services",
+    "pattern": "triangle",
+    "patterns": [
+     "triangle"
+    ],
+    "signal_close": 191700.0,
+    "pattern_low": 169882.38,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 207036 이상이면 포기)",
+    "stop_plan": "max(169882, 진입가×0.93)"
+   },
+   {
+    "code": "078600",
+    "name": "Daejoo Electronic Materials Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "box",
+     "flag"
+    ],
+    "signal_close": 121200.0,
+    "pattern_low": 95600.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 130896 이상이면 포기)",
+    "stop_plan": "max(95600, 진입가×0.93)"
+   },
+   {
+    "code": "058970",
+    "name": "EMRO., Incorporated",
+    "group": "Miscellaneous Commercial Services",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 16870.0,
-    "pattern_low": 14760.0,
+    "signal_close": 21100.0,
+    "pattern_low": 16060.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 18220 이상이면 포기)",
-    "stop_plan": "max(14760, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 22788 이상이면 포기)",
+    "stop_plan": "max(16060, 진입가×0.93)"
    }
   ],
   "no_sector": [
+   {
+    "code": "207940",
+    "name": "SAMSUNG BIOLOGICS Co., Ltd.",
+    "group": "Biotechnology",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 1591000.0,
+    "pattern_low": 1260000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 1718280 이상이면 포기)",
+    "stop_plan": "max(1260000, 진입가×0.93)"
+   },
+   {
+    "code": "068270",
+    "name": "Celltrion, Inc.",
+    "group": "Biotechnology",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 232500.0,
+    "pattern_low": 187500.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 251100 이상이면 포기)",
+    "stop_plan": "max(187500, 진입가×0.93)"
+   },
+   {
+    "code": "0015S0",
+    "name": "Fescaro Co., Ltd.",
+    "group": "Miscellaneous Commercial Services",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "signal_close": 15710.0,
+    "pattern_low": 10330.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 16967 이상이면 포기)",
+    "stop_plan": "max(10330, 진입가×0.93)"
+   },
    {
     "code": "009830",
     "name": "HANWHA SOLUTIONS CORPORATION",
     "group": "Semiconductors",
     "pattern": "triangle",
     "patterns": [
+     "triangle"
+    ],
+    "signal_close": 27300.0,
+    "pattern_low": 21889.3,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 29484 이상이면 포기)",
+    "stop_plan": "max(21889, 진입가×0.93)"
+   },
+   {
+    "code": "450080",
+    "name": "Ecopro Materials Co Ltd.",
+    "group": "Chemicals: Specialty",
+    "pattern": "flag",
+    "patterns": [
      "box",
      "triangle",
      "flag"
     ],
-    "signal_close": 27350.0,
-    "pattern_low": 21841.6,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 29538 이상이면 포기)",
-    "stop_plan": "max(21842, 진입가×0.93)"
-   },
-   {
-    "code": "060720",
-    "name": "KH Vatec Co., Ltd",
-    "group": "Industrial Machinery",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 20900.0,
-    "pattern_low": 14800.0,
+    "signal_close": 39850.0,
+    "pattern_low": 28450.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 22572 이상이면 포기)",
-    "stop_plan": "max(14800, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 43038 이상이면 포기)",
+    "stop_plan": "max(28450, 진입가×0.93)"
    },
    {
-    "code": "347700",
-    "name": "Sphere Corp.",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 31550.0,
-    "pattern_low": 20750.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 34074 이상이면 포기)",
-    "stop_plan": "max(20750, 진입가×0.93)"
-   },
-   {
-    "code": "010060",
-    "name": "OCI Holdings Company Ltd.",
-    "group": "Chemicals: Specialty",
+    "code": "086520",
+    "name": "Ecopro Co., Ltd.",
+    "group": "Chemicals: Major Diversified",
     "pattern": "triangle",
     "patterns": [
      "box",
+     "triangle"
+    ],
+    "signal_close": 79000.0,
+    "pattern_low": 66008.34,
+    "sync_by": null,
+    "entry_plan": "내일 시가 (시가가 85320 이상이면 포기)",
+    "stop_plan": "max(66008, 진입가×0.93)"
+   },
+   {
+    "code": "247540",
+    "name": "Ecopro BM Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "box",
      "triangle",
      "flag"
     ],
-    "signal_close": 234500.0,
-    "pattern_low": 185355.65,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 253260 이상이면 포기)",
-    "stop_plan": "max(185356, 진입가×0.93)"
+    "signal_close": 114000.0,
+    "pattern_low": 91800.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 123120 이상이면 포기)",
+    "stop_plan": "max(91800, 진입가×0.93)"
    },
    {
     "code": "322000",
@@ -292,457 +339,447 @@
     "group": "Semiconductors",
     "pattern": "triangle",
     "patterns": [
-     "box",
-     "triangle",
-     "flag"
+     "triangle"
     ],
-    "signal_close": 110700.0,
-    "pattern_low": 80394.9,
+    "signal_close": 113100.0,
+    "pattern_low": 80618.62,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 119556 이상이면 포기)",
-    "stop_plan": "max(80395, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 122148 이상이면 포기)",
+    "stop_plan": "max(80619, 진입가×0.93)"
    },
    {
-    "code": "272210",
-    "name": "Hanwha Systems Co., Ltd.",
-    "group": "Aerospace & Defense",
-    "pattern": "box",
+    "code": "051910",
+    "name": "LG Chem Ltd.",
+    "group": "Chemicals: Specialty",
+    "pattern": "flag",
+    "patterns": [
+     "box",
+     "flag",
+     "cup_handle"
+    ],
+    "signal_close": 288000.0,
+    "pattern_low": 258000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 311040 이상이면 포기)",
+    "stop_plan": "max(258000, 진입가×0.93)"
+   },
+   {
+    "code": "352820",
+    "name": "HYBE Co., Ltd.",
+    "group": "Miscellaneous Commercial Services",
+    "pattern": "triangle",
+    "patterns": [
+     "triangle"
+    ],
+    "signal_close": 191700.0,
+    "pattern_low": 169882.38,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 207036 이상이면 포기)",
+    "stop_plan": "max(169882, 진입가×0.93)"
+   },
+   {
+    "code": "078600",
+    "name": "Daejoo Electronic Materials Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
     "patterns": [
      "box",
      "flag"
     ],
-    "signal_close": 79100.0,
-    "pattern_low": 60900.0,
+    "signal_close": 121200.0,
+    "pattern_low": 95600.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 85428 이상이면 포기)",
-    "stop_plan": "max(60900, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 130896 이상이면 포기)",
+    "stop_plan": "max(95600, 진입가×0.93)"
    },
    {
-    "code": "196170",
-    "name": "ALTEOGEN Inc.",
-    "group": "Biotechnology",
+    "code": "035900",
+    "name": "JYP Entertainment Corp",
+    "group": "Movies/Entertainment",
     "pattern": "triangle",
     "patterns": [
      "box",
      "triangle"
     ],
-    "signal_close": 189100.0,
-    "pattern_low": 177166.67,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 204228 이상이면 포기)",
-    "stop_plan": "max(177167, 진입가×0.93)"
-   },
-   {
-    "code": "000250",
-    "name": "Sam Chun Dang Pharm. Co., Ltd.",
-    "group": "Pharmaceuticals: Major",
-    "pattern": "flag",
-    "patterns": [
-     "triangle",
-     "flag"
-    ],
-    "signal_close": 233000.0,
-    "pattern_low": 180100.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 251640 이상이면 포기)",
-    "stop_plan": "max(180100, 진입가×0.93)"
-   },
-   {
-    "code": "486990",
-    "name": "Nota Inc.",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 23450.0,
-    "pattern_low": 16950.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 25326 이상이면 포기)",
-    "stop_plan": "max(16950, 진입가×0.93)"
-   },
-   {
-    "code": "140410",
-    "name": "Mezzion Pharma Co., Ltd.",
-    "group": "Pharmaceuticals: Major",
-    "pattern": "box",
-    "patterns": [
-     "box"
-    ],
-    "signal_close": 81900.0,
-    "pattern_low": 56800.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 88452 이상이면 포기)",
-    "stop_plan": "max(56800, 진입가×0.93)"
-   },
-   {
-    "code": "475150",
-    "name": "SK Eternix Co., Ltd.",
-    "group": "Alternative Power Generation",
-    "pattern": "flag",
-    "patterns": [
-     "box",
-     "flag"
-    ],
-    "signal_close": 37400.0,
-    "pattern_low": 31100.0,
+    "signal_close": 53300.0,
+    "pattern_low": 47484.3,
     "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 40392 이상이면 포기)",
-    "stop_plan": "max(31100, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 57564 이상이면 포기)",
+    "stop_plan": "max(47484, 진입가×0.93)"
    },
    {
-    "code": "466100",
-    "name": "CLOBOT Co., Ltd.",
-    "group": "Industrial Machinery",
+    "code": "058970",
+    "name": "EMRO., Incorporated",
+    "group": "Miscellaneous Commercial Services",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 29750.0,
-    "pattern_low": 22650.0,
+    "signal_close": 21100.0,
+    "pattern_low": 16060.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 32130 이상이면 포기)",
-    "stop_plan": "max(22650, 진입가×0.93)"
-   },
-   {
-    "code": "295310",
-    "name": "HVM CO. LTD.",
-    "group": "Metal Fabrication",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 88800.0,
-    "pattern_low": 59500.0,
-    "sync_by": null,
-    "entry_plan": "내일 시가 (시가가 95904 이상이면 포기)",
-    "stop_plan": "max(59500, 진입가×0.93)"
-   },
-   {
-    "code": "488280",
-    "name": "S2W Inc.",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 16870.0,
-    "pattern_low": 14760.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 18220 이상이면 포기)",
-    "stop_plan": "max(14760, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 22788 이상이면 포기)",
+    "stop_plan": "max(16060, 진입가×0.93)"
    }
   ],
   "hold_10": [
    {
-    "code": "060720",
-    "name": "KH Vatec Co., Ltd",
-    "group": "Industrial Machinery",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 20900.0,
-    "pattern_low": 14800.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 22572 이상이면 포기)",
-    "stop_plan": "max(14800, 진입가×0.93)"
-   },
-   {
-    "code": "347700",
-    "name": "Sphere Corp.",
+    "code": "263860",
+    "name": "GENIANS, INC.",
     "group": "Packaged Software",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 31550.0,
-    "pattern_low": 20750.0,
+    "signal_close": 91300.0,
+    "pattern_low": 56400.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 34074 이상이면 포기)",
-    "stop_plan": "max(20750, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 98604 이상이면 포기)",
+    "stop_plan": "max(56400, 진입가×0.93)"
    },
    {
-    "code": "272210",
-    "name": "Hanwha Systems Co., Ltd.",
-    "group": "Aerospace & Defense",
+    "code": "207940",
+    "name": "SAMSUNG BIOLOGICS Co., Ltd.",
+    "group": "Biotechnology",
     "pattern": "box",
     "patterns": [
-     "box",
-     "flag"
+     "box"
     ],
-    "signal_close": 79100.0,
-    "pattern_low": 60900.0,
+    "signal_close": 1591000.0,
+    "pattern_low": 1260000.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 85428 이상이면 포기)",
-    "stop_plan": "max(60900, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 1718280 이상이면 포기)",
+    "stop_plan": "max(1260000, 진입가×0.93)"
    },
    {
-    "code": "196170",
-    "name": "ALTEOGEN Inc.",
+    "code": "068270",
+    "name": "Celltrion, Inc.",
     "group": "Biotechnology",
-    "pattern": "triangle",
+    "pattern": "box",
     "patterns": [
-     "box",
-     "triangle"
+     "box"
     ],
-    "signal_close": 189100.0,
-    "pattern_low": 177166.67,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 204228 이상이면 포기)",
-    "stop_plan": "max(177167, 진입가×0.93)"
+    "signal_close": 232500.0,
+    "pattern_low": 187500.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 251100 이상이면 포기)",
+    "stop_plan": "max(187500, 진입가×0.93)"
    },
    {
-    "code": "000250",
-    "name": "Sam Chun Dang Pharm. Co., Ltd.",
-    "group": "Pharmaceuticals: Major",
+    "code": "0015S0",
+    "name": "Fescaro Co., Ltd.",
+    "group": "Miscellaneous Commercial Services",
     "pattern": "flag",
     "patterns": [
+     "flag"
+    ],
+    "signal_close": 15710.0,
+    "pattern_low": 10330.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 16967 이상이면 포기)",
+    "stop_plan": "max(10330, 진입가×0.93)"
+   },
+   {
+    "code": "450080",
+    "name": "Ecopro Materials Co Ltd.",
+    "group": "Chemicals: Specialty",
+    "pattern": "flag",
+    "patterns": [
+     "box",
      "triangle",
      "flag"
     ],
-    "signal_close": 233000.0,
-    "pattern_low": 180100.0,
+    "signal_close": 39850.0,
+    "pattern_low": 28450.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 251640 이상이면 포기)",
-    "stop_plan": "max(180100, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 43038 이상이면 포기)",
+    "stop_plan": "max(28450, 진입가×0.93)"
    },
    {
-    "code": "486990",
-    "name": "Nota Inc.",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 23450.0,
-    "pattern_low": 16950.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 25326 이상이면 포기)",
-    "stop_plan": "max(16950, 진입가×0.93)"
-   },
-   {
-    "code": "140410",
-    "name": "Mezzion Pharma Co., Ltd.",
+    "code": "0126Z0",
+    "name": "Samsung Epis Holdings Co., Ltd.",
     "group": "Pharmaceuticals: Major",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 81900.0,
-    "pattern_low": 56800.0,
+    "signal_close": 490000.0,
+    "pattern_low": 347000.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 88452 이상이면 포기)",
-    "stop_plan": "max(56800, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 529200 이상이면 포기)",
+    "stop_plan": "max(347000, 진입가×0.93)"
    },
    {
-    "code": "466100",
-    "name": "CLOBOT Co., Ltd.",
-    "group": "Industrial Machinery",
+    "code": "247540",
+    "name": "Ecopro BM Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "box",
+     "triangle",
+     "flag"
+    ],
+    "signal_close": 114000.0,
+    "pattern_low": 91800.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 123120 이상이면 포기)",
+    "stop_plan": "max(91800, 진입가×0.93)"
+   },
+   {
+    "code": "051910",
+    "name": "LG Chem Ltd.",
+    "group": "Chemicals: Specialty",
+    "pattern": "flag",
+    "patterns": [
+     "box",
+     "flag",
+     "cup_handle"
+    ],
+    "signal_close": 288000.0,
+    "pattern_low": 258000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 311040 이상이면 포기)",
+    "stop_plan": "max(258000, 진입가×0.93)"
+   },
+   {
+    "code": "352820",
+    "name": "HYBE Co., Ltd.",
+    "group": "Miscellaneous Commercial Services",
+    "pattern": "triangle",
+    "patterns": [
+     "triangle"
+    ],
+    "signal_close": 191700.0,
+    "pattern_low": 169882.38,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 207036 이상이면 포기)",
+    "stop_plan": "max(169882, 진입가×0.93)"
+   },
+   {
+    "code": "078600",
+    "name": "Daejoo Electronic Materials Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "box",
+     "flag"
+    ],
+    "signal_close": 121200.0,
+    "pattern_low": 95600.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 130896 이상이면 포기)",
+    "stop_plan": "max(95600, 진입가×0.93)"
+   },
+   {
+    "code": "058970",
+    "name": "EMRO., Incorporated",
+    "group": "Miscellaneous Commercial Services",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 29750.0,
-    "pattern_low": 22650.0,
+    "signal_close": 21100.0,
+    "pattern_low": 16060.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 32130 이상이면 포기)",
-    "stop_plan": "max(22650, 진입가×0.93)"
-   },
-   {
-    "code": "488280",
-    "name": "S2W Inc.",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 16870.0,
-    "pattern_low": 14760.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 18220 이상이면 포기)",
-    "stop_plan": "max(14760, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 22788 이상이면 포기)",
+    "stop_plan": "max(16060, 진입가×0.93)"
    }
   ],
   "risk_2": [
    {
-    "code": "060720",
-    "name": "KH Vatec Co., Ltd",
-    "group": "Industrial Machinery",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 20900.0,
-    "pattern_low": 14800.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 22572 이상이면 포기)",
-    "stop_plan": "max(14800, 진입가×0.93)"
-   },
-   {
-    "code": "347700",
-    "name": "Sphere Corp.",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 31550.0,
-    "pattern_low": 20750.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 34074 이상이면 포기)",
-    "stop_plan": "max(20750, 진입가×0.93)"
-   },
-   {
-    "code": "272210",
-    "name": "Hanwha Systems Co., Ltd.",
-    "group": "Aerospace & Defense",
+    "code": "207940",
+    "name": "SAMSUNG BIOLOGICS Co., Ltd.",
+    "group": "Biotechnology",
     "pattern": "box",
     "patterns": [
-     "box",
-     "flag"
+     "box"
     ],
-    "signal_close": 79100.0,
-    "pattern_low": 60900.0,
+    "signal_close": 1591000.0,
+    "pattern_low": 1260000.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 85428 이상이면 포기)",
-    "stop_plan": "max(60900, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 1718280 이상이면 포기)",
+    "stop_plan": "max(1260000, 진입가×0.93)"
    },
    {
-    "code": "196170",
-    "name": "ALTEOGEN Inc.",
+    "code": "068270",
+    "name": "Celltrion, Inc.",
     "group": "Biotechnology",
-    "pattern": "triangle",
+    "pattern": "box",
     "patterns": [
-     "box",
-     "triangle"
+     "box"
     ],
-    "signal_close": 189100.0,
-    "pattern_low": 177166.67,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 204228 이상이면 포기)",
-    "stop_plan": "max(177167, 진입가×0.93)"
+    "signal_close": 232500.0,
+    "pattern_low": 187500.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 251100 이상이면 포기)",
+    "stop_plan": "max(187500, 진입가×0.93)"
    },
    {
-    "code": "000250",
-    "name": "Sam Chun Dang Pharm. Co., Ltd.",
-    "group": "Pharmaceuticals: Major",
+    "code": "0015S0",
+    "name": "Fescaro Co., Ltd.",
+    "group": "Miscellaneous Commercial Services",
     "pattern": "flag",
     "patterns": [
+     "flag"
+    ],
+    "signal_close": 15710.0,
+    "pattern_low": 10330.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 16967 이상이면 포기)",
+    "stop_plan": "max(10330, 진입가×0.93)"
+   },
+   {
+    "code": "450080",
+    "name": "Ecopro Materials Co Ltd.",
+    "group": "Chemicals: Specialty",
+    "pattern": "flag",
+    "patterns": [
+     "box",
      "triangle",
      "flag"
     ],
-    "signal_close": 233000.0,
-    "pattern_low": 180100.0,
+    "signal_close": 39850.0,
+    "pattern_low": 28450.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 251640 이상이면 포기)",
-    "stop_plan": "max(180100, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 43038 이상이면 포기)",
+    "stop_plan": "max(28450, 진입가×0.93)"
    },
    {
-    "code": "486990",
-    "name": "Nota Inc.",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 23450.0,
-    "pattern_low": 16950.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 25326 이상이면 포기)",
-    "stop_plan": "max(16950, 진입가×0.93)"
-   },
-   {
-    "code": "140410",
-    "name": "Mezzion Pharma Co., Ltd.",
+    "code": "0126Z0",
+    "name": "Samsung Epis Holdings Co., Ltd.",
     "group": "Pharmaceuticals: Major",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 81900.0,
-    "pattern_low": 56800.0,
+    "signal_close": 490000.0,
+    "pattern_low": 347000.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 88452 이상이면 포기)",
-    "stop_plan": "max(56800, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 529200 이상이면 포기)",
+    "stop_plan": "max(347000, 진입가×0.93)"
    },
    {
-    "code": "466100",
-    "name": "CLOBOT Co., Ltd.",
-    "group": "Industrial Machinery",
+    "code": "247540",
+    "name": "Ecopro BM Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "box",
+     "triangle",
+     "flag"
+    ],
+    "signal_close": 114000.0,
+    "pattern_low": 91800.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 123120 이상이면 포기)",
+    "stop_plan": "max(91800, 진입가×0.93)"
+   },
+   {
+    "code": "051910",
+    "name": "LG Chem Ltd.",
+    "group": "Chemicals: Specialty",
+    "pattern": "flag",
+    "patterns": [
+     "box",
+     "flag",
+     "cup_handle"
+    ],
+    "signal_close": 288000.0,
+    "pattern_low": 258000.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 311040 이상이면 포기)",
+    "stop_plan": "max(258000, 진입가×0.93)"
+   },
+   {
+    "code": "352820",
+    "name": "HYBE Co., Ltd.",
+    "group": "Miscellaneous Commercial Services",
+    "pattern": "triangle",
+    "patterns": [
+     "triangle"
+    ],
+    "signal_close": 191700.0,
+    "pattern_low": 169882.38,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 207036 이상이면 포기)",
+    "stop_plan": "max(169882, 진입가×0.93)"
+   },
+   {
+    "code": "078600",
+    "name": "Daejoo Electronic Materials Co., Ltd.",
+    "group": "Electrical Products",
+    "pattern": "flag",
+    "patterns": [
+     "box",
+     "flag"
+    ],
+    "signal_close": 121200.0,
+    "pattern_low": 95600.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 130896 이상이면 포기)",
+    "stop_plan": "max(95600, 진입가×0.93)"
+   },
+   {
+    "code": "058970",
+    "name": "EMRO., Incorporated",
+    "group": "Miscellaneous Commercial Services",
     "pattern": "flag",
     "patterns": [
      "flag"
     ],
-    "signal_close": 29750.0,
-    "pattern_low": 22650.0,
+    "signal_close": 21100.0,
+    "pattern_low": 16060.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 32130 이상이면 포기)",
-    "stop_plan": "max(22650, 진입가×0.93)"
-   },
-   {
-    "code": "488280",
-    "name": "S2W Inc.",
-    "group": "Packaged Software",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "signal_close": 16870.0,
-    "pattern_low": 14760.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 18220 이상이면 포기)",
-    "stop_plan": "max(14760, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 22788 이상이면 포기)",
+    "stop_plan": "max(16060, 진입가×0.93)"
    }
   ],
   "no_flag": [
    {
-    "code": "272210",
-    "name": "Hanwha Systems Co., Ltd.",
-    "group": "Aerospace & Defense",
-    "pattern": "box",
-    "patterns": [
-     "box",
-     "flag"
-    ],
-    "signal_close": 79100.0,
-    "pattern_low": 60900.0,
-    "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 85428 이상이면 포기)",
-    "stop_plan": "max(60900, 진입가×0.93)"
-   },
-   {
-    "code": "196170",
-    "name": "ALTEOGEN Inc.",
+    "code": "207940",
+    "name": "SAMSUNG BIOLOGICS Co., Ltd.",
     "group": "Biotechnology",
-    "pattern": "triangle",
-    "patterns": [
-     "box",
-     "triangle"
-    ],
-    "signal_close": 189100.0,
-    "pattern_low": 177166.67,
-    "sync_by": "week",
-    "entry_plan": "내일 시가 (시가가 204228 이상이면 포기)",
-    "stop_plan": "max(177167, 진입가×0.93)"
-   },
-   {
-    "code": "140410",
-    "name": "Mezzion Pharma Co., Ltd.",
-    "group": "Pharmaceuticals: Major",
     "pattern": "box",
     "patterns": [
      "box"
     ],
-    "signal_close": 81900.0,
-    "pattern_low": 56800.0,
+    "signal_close": 1591000.0,
+    "pattern_low": 1260000.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 88452 이상이면 포기)",
-    "stop_plan": "max(56800, 진입가×0.93)"
+    "entry_plan": "내일 시가 (시가가 1718280 이상이면 포기)",
+    "stop_plan": "max(1260000, 진입가×0.93)"
+   },
+   {
+    "code": "068270",
+    "name": "Celltrion, Inc.",
+    "group": "Biotechnology",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "signal_close": 232500.0,
+    "pattern_low": 187500.0,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 251100 이상이면 포기)",
+    "stop_plan": "max(187500, 진입가×0.93)"
+   },
+   {
+    "code": "352820",
+    "name": "HYBE Co., Ltd.",
+    "group": "Miscellaneous Commercial Services",
+    "pattern": "triangle",
+    "patterns": [
+     "triangle"
+    ],
+    "signal_close": 191700.0,
+    "pattern_low": 169882.38,
+    "sync_by": "day",
+    "entry_plan": "내일 시가 (시가가 207036 이상이면 포기)",
+    "stop_plan": "max(169882, 진입가×0.93)"
    }
   ]
  },
- "signal_date": "2026-12-29",
+ "signal_date": "2026-12-30",
  "signals_frozen": false,
  "frozen_dates": [
   "2026-10-06",
@@ -793,7 +830,7 @@
  "variants": {
   "base": {
    "label": "동조 업종 + 패턴 돌파 (기본)",
-   "signals": 106,
+   "signals": 115,
    "trades": 25,
    "wins": 5,
    "win_rate": 20.0,
@@ -801,14 +838,14 @@
    "avg_loss_pct": -7.12,
    "payoff": 3.87,
    "profit_factor": 0.97,
-   "total_return_pct": 5.45,
-   "equity_final": 10545059,
+   "total_return_pct": 7.5,
+   "equity_final": 10749579,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 8.16,
    "skipped": {
     "gap": 1,
-    "limit": 65,
-    "cooldown": 10,
+    "limit": 74,
+    "cooldown": 11,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
@@ -867,7 +904,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 5.45
+    "2026": 7.5
    },
    "open_positions": [
     {
@@ -879,9 +916,9 @@
      "entry": 4067.16,
      "stop": 3782.46,
      "shares": 371,
-     "bars_held": 10,
-     "last_close": 5160.0,
-     "unrealized_pct": 26.87
+     "bars_held": 11,
+     "last_close": 5240.0,
+     "unrealized_pct": 28.84
     },
     {
      "code": "064400",
@@ -892,9 +929,9 @@
      "entry": 97090.4,
      "stop": 90294.07,
      "shares": 14,
-     "bars_held": 7,
-     "last_close": 103200.0,
-     "unrealized_pct": 6.29
+     "bars_held": 8,
+     "last_close": 106600.0,
+     "unrealized_pct": 9.79
     },
     {
      "code": "0126Z0",
@@ -905,9 +942,9 @@
      "entry": 416245.0,
      "stop": 387107.85,
      "shares": 3,
-     "bars_held": 4,
-     "last_close": 455500.0,
-     "unrealized_pct": 9.43
+     "bars_held": 5,
+     "last_close": 490000.0,
+     "unrealized_pct": 17.72
     },
     {
      "code": "034020",
@@ -918,9 +955,9 @@
      "entry": 56168.0,
      "stop": 52236.24,
      "shares": 25,
-     "bars_held": 3,
-     "last_close": 55900.0,
-     "unrealized_pct": -0.48
+     "bars_held": 4,
+     "last_close": 55800.0,
+     "unrealized_pct": -0.66
     },
     {
      "code": "032620",
@@ -931,15 +968,15 @@
      "entry": 4553.62,
      "stop": 4234.87,
      "shares": 328,
-     "bars_held": 1,
-     "last_close": 4560.0,
-     "unrealized_pct": 0.14
+     "bars_held": 2,
+     "last_close": 4640.0,
+     "unrealized_pct": 1.9
     }
    ]
   },
   "no_sector": {
    "label": "패턴 돌파만 (업종 동조 없음, 대조군)",
-   "signals": 259,
+   "signals": 272,
    "trades": 44,
    "wins": 6,
    "win_rate": 13.64,
@@ -947,14 +984,14 @@
    "avg_loss_pct": -7.23,
    "payoff": 3.5,
    "profit_factor": 0.55,
-   "total_return_pct": -11.33,
-   "equity_final": 8866881,
+   "total_return_pct": -10.6,
+   "equity_final": 8940331,
    "max_drawdown_pct": 20.82,
    "avg_hold_days": 5.59,
    "skipped": {
     "gap": 1,
-    "limit": 194,
-    "cooldown": 57,
+    "limit": 208,
+    "cooldown": 60,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
@@ -1023,7 +1060,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -11.33
+    "2026": -10.6
    },
    "open_positions": [
     {
@@ -1035,9 +1072,9 @@
      "entry": 4067.16,
      "stop": 3782.46,
      "shares": 329,
-     "bars_held": 10,
-     "last_close": 5160.0,
-     "unrealized_pct": 26.87
+     "bars_held": 11,
+     "last_close": 5240.0,
+     "unrealized_pct": 28.84
     },
     {
      "code": "066570",
@@ -1048,9 +1085,9 @@
      "entry": 168002.5,
      "stop": 156242.32,
      "shares": 7,
-     "bars_held": 5,
-     "last_close": 170300.0,
-     "unrealized_pct": 1.37
+     "bars_held": 6,
+     "last_close": 168200.0,
+     "unrealized_pct": 0.12
     },
     {
      "code": "0126Z0",
@@ -1061,9 +1098,9 @@
      "entry": 416245.0,
      "stop": 387107.85,
      "shares": 2,
-     "bars_held": 4,
-     "last_close": 455500.0,
-     "unrealized_pct": 9.43
+     "bars_held": 5,
+     "last_close": 490000.0,
+     "unrealized_pct": 17.72
     },
     {
      "code": "034020",
@@ -1074,9 +1111,9 @@
      "entry": 56168.0,
      "stop": 52236.24,
      "shares": 21,
-     "bars_held": 3,
-     "last_close": 55900.0,
-     "unrealized_pct": -0.48
+     "bars_held": 4,
+     "last_close": 55800.0,
+     "unrealized_pct": -0.66
     },
     {
      "code": "038500",
@@ -1087,39 +1124,39 @@
      "entry": 7221.6,
      "stop": 6716.09,
      "shares": 169,
-     "bars_held": 3,
-     "last_close": 7050.0,
-     "unrealized_pct": -2.38
+     "bars_held": 4,
+     "last_close": 7020.0,
+     "unrealized_pct": -2.79
     }
    ]
   },
   "hold_10": {
    "label": "동조 + 패턴, 보유 10일",
-   "signals": 107,
-   "trades": 35,
-   "wins": 6,
-   "win_rate": 17.14,
-   "avg_win_pct": 18.11,
+   "signals": 118,
+   "trades": 36,
+   "wins": 7,
+   "win_rate": 19.44,
+   "avg_win_pct": 19.1,
    "avg_loss_pct": -6.5,
-   "payoff": 2.69,
-   "profit_factor": 0.56,
-   "total_return_pct": -6.38,
-   "equity_final": 9362287,
+   "payoff": 2.87,
+   "profit_factor": 0.69,
+   "total_return_pct": -5.04,
+   "equity_final": 9495518,
    "max_drawdown_pct": 12.95,
-   "avg_hold_days": 5.2,
+   "avg_hold_days": 5.33,
    "skipped": {
     "gap": 0,
-    "limit": 57,
-    "cooldown": 13,
+    "limit": 65,
+    "cooldown": 14,
     "size": 1,
     "no_bar": 0,
     "pattern": 0
    },
    "by_pattern": {
     "flag": {
-     "n": 16,
-     "wins": 2,
-     "pnl_krw": -467958
+     "n": 17,
+     "wins": 3,
+     "pnl_krw": -134912
     },
     "cup_handle": {
      "n": 4,
@@ -1139,9 +1176,9 @@
    },
    "by_sync": {
     "day": {
-     "n": 34,
-     "wins": 6,
-     "pnl_krw": -992863
+     "n": 35,
+     "wins": 7,
+     "pnl_krw": -659817
     },
     "week": {
      "n": 1,
@@ -1156,9 +1193,9 @@
      "pnl_krw": -2343141
     },
     "hold10": {
-     "n": 10,
-     "wins": 6,
-     "pnl_krw": 1302025
+     "n": 11,
+     "wins": 7,
+     "pnl_krw": 1635071
     },
     "low10": {
      "n": 1,
@@ -1168,28 +1205,15 @@
    },
    "by_year": {
     "2026": {
-     "n": 35,
-     "wins": 6,
-     "pnl_krw": -1091010
+     "n": 36,
+     "wins": 7,
+     "pnl_krw": -757964
     }
    },
    "yearly_return_pct": {
-    "2026": -6.38
+    "2026": -5.04
    },
    "open_positions": [
-    {
-     "code": "027360",
-     "name": "AJU IB INVESTMENT CO., LTD.",
-     "group": "Investment Managers",
-     "pattern": "flag",
-     "entry_date": "2026-12-15",
-     "entry": 4067.16,
-     "stop": 3782.46,
-     "shares": 327,
-     "bars_held": 10,
-     "last_close": 5160.0,
-     "unrealized_pct": 26.87
-    },
     {
      "code": "064400",
      "name": "LG CNS Co., Ltd.",
@@ -1199,9 +1223,9 @@
      "entry": 97090.4,
      "stop": 90294.07,
      "shares": 13,
-     "bars_held": 7,
-     "last_close": 103200.0,
-     "unrealized_pct": 6.29
+     "bars_held": 8,
+     "last_close": 106600.0,
+     "unrealized_pct": 9.79
     },
     {
      "code": "050890",
@@ -1212,9 +1236,9 @@
      "entry": 11203.51,
      "stop": 10419.26,
      "shares": 115,
-     "bars_held": 5,
-     "last_close": 11100.0,
-     "unrealized_pct": -0.92
+     "bars_held": 6,
+     "last_close": 11190.0,
+     "unrealized_pct": -0.12
     },
     {
      "code": "034020",
@@ -1225,28 +1249,41 @@
      "entry": 56168.0,
      "stop": 52236.24,
      "shares": 23,
-     "bars_held": 3,
-     "last_close": 55900.0,
-     "unrealized_pct": -0.48
+     "bars_held": 4,
+     "last_close": 55800.0,
+     "unrealized_pct": -0.66
     },
     {
      "code": "090460",
-     "name": null,
+     "name": "BH Co., Ltd.",
      "group": "Electronic Components",
      "pattern": "triangle",
      "entry_date": "2026-12-28",
      "entry": 19819.28,
      "stop": 18431.93,
      "shares": 67,
-     "bars_held": 2,
-     "last_close": 20350.0,
-     "unrealized_pct": 2.68
+     "bars_held": 3,
+     "last_close": 21350.0,
+     "unrealized_pct": 7.72
+    },
+    {
+     "code": "060720",
+     "name": "KH Vatec Co., Ltd",
+     "group": "Industrial Machinery",
+     "pattern": "flag",
+     "entry_date": "2026-12-30",
+     "entry": 20360.9,
+     "stop": 18935.64,
+     "shares": 65,
+     "bars_held": 1,
+     "last_close": 20950.0,
+     "unrealized_pct": 2.89
     }
    ]
   },
   "risk_2": {
    "label": "동조 + 패턴, 위험 2% (명목 상한 30%)",
-   "signals": 111,
+   "signals": 121,
    "trades": 18,
    "wins": 3,
    "win_rate": 16.67,
@@ -1254,15 +1291,15 @@
    "avg_loss_pct": -6.99,
    "payoff": 4.92,
    "profit_factor": 0.98,
-   "total_return_pct": 8.15,
-   "equity_final": 10815188,
+   "total_return_pct": 8.45,
+   "equity_final": 10845488,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 6.72,
    "skipped": {
     "gap": 1,
     "limit": 0,
-    "cooldown": 4,
-    "size": 80,
+    "cooldown": 5,
+    "size": 89,
     "no_bar": 0,
     "pattern": 0
    },
@@ -1320,7 +1357,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 8.15
+    "2026": 8.45
    },
    "open_positions": [
     {
@@ -1332,9 +1369,9 @@
      "entry": 4067.16,
      "stop": 3782.46,
      "shares": 755,
-     "bars_held": 10,
-     "last_close": 5160.0,
-     "unrealized_pct": 26.87
+     "bars_held": 11,
+     "last_close": 5240.0,
+     "unrealized_pct": 28.84
     },
     {
      "code": "307950",
@@ -1345,9 +1382,9 @@
      "entry": 474920.5,
      "stop": 441676.06,
      "shares": 5,
-     "bars_held": 5,
-     "last_close": 484000.0,
-     "unrealized_pct": 1.91
+     "bars_held": 6,
+     "last_close": 479000.0,
+     "unrealized_pct": 0.86
     },
     {
      "code": "034020",
@@ -1358,33 +1395,33 @@
      "entry": 56168.0,
      "stop": 52236.24,
      "shares": 51,
-     "bars_held": 3,
-     "last_close": 55900.0,
-     "unrealized_pct": -0.48
+     "bars_held": 4,
+     "last_close": 55800.0,
+     "unrealized_pct": -0.66
     }
    ]
   },
   "no_flag": {
    "label": "동조 + 패턴, 깃발형 제외",
-   "signals": 51,
-   "trades": 23,
+   "signals": 54,
+   "trades": 24,
    "wins": 4,
-   "win_rate": 17.39,
+   "win_rate": 16.67,
    "avg_win_pct": 20.56,
-   "avg_loss_pct": -7.11,
+   "avg_loss_pct": -7.12,
    "payoff": 2.93,
-   "profit_factor": 0.62,
-   "total_return_pct": -3.06,
-   "equity_final": 9694442,
+   "profit_factor": 0.59,
+   "total_return_pct": -2.28,
+   "equity_final": 9771751,
    "max_drawdown_pct": 11.36,
-   "avg_hold_days": 8.22,
+   "avg_hold_days": 8.17,
    "skipped": {
     "gap": 1,
-    "limit": 19,
+    "limit": 22,
     "cooldown": 6,
     "size": 0,
     "no_bar": 0,
-    "pattern": 24
+    "pattern": 31
    },
    "by_pattern": {
     "cup_handle": {
@@ -1393,9 +1430,9 @@
      "pnl_krw": -412520
     },
     "box": {
-     "n": 13,
+     "n": 14,
      "wins": 3,
-     "pnl_krw": -25961
+     "pnl_krw": -122629
     },
     "triangle": {
      "n": 6,
@@ -1410,16 +1447,16 @@
      "pnl_krw": -483122
     },
     "week": {
-     "n": 2,
+     "n": 3,
      "wins": 0,
-     "pnl_krw": -201687
+     "pnl_krw": -298355
     }
    },
    "by_exit": {
     "stop": {
-     "n": 18,
+     "n": 19,
      "wins": 0,
-     "pnl_krw": -1757045
+     "pnl_krw": -1853713
     },
     "hold20": {
      "n": 5,
@@ -1429,28 +1466,15 @@
    },
    "by_year": {
     "2026": {
-     "n": 23,
+     "n": 24,
      "wins": 4,
-     "pnl_krw": -684809
+     "pnl_krw": -781477
     }
    },
    "yearly_return_pct": {
-    "2026": -3.06
+    "2026": -2.28
    },
    "open_positions": [
-    {
-     "code": "028050",
-     "name": "SAMSUNG E&A CO. LTD.",
-     "group": "Engineering & Construction",
-     "pattern": "box",
-     "entry_date": "2026-12-21",
-     "entry": 72115.7,
-     "stop": 67067.6,
-     "shares": 18,
-     "bars_held": 6,
-     "last_close": 71600.0,
-     "unrealized_pct": -0.72
-    },
     {
      "code": "329180",
      "name": "HD Hyundai Heavy Industries Co., Ltd.",
@@ -1460,7 +1484,7 @@
      "entry": 275825.0,
      "stop": 256517.25,
      "shares": 4,
-     "bars_held": 6,
+     "bars_held": 7,
      "last_close": 281000.0,
      "unrealized_pct": 1.88
     },
@@ -1473,22 +1497,22 @@
      "entry": 416245.0,
      "stop": 387107.85,
      "shares": 3,
-     "bars_held": 4,
-     "last_close": 455500.0,
-     "unrealized_pct": 9.43
+     "bars_held": 5,
+     "last_close": 490000.0,
+     "unrealized_pct": 17.72
     },
     {
      "code": "090460",
-     "name": null,
+     "name": "BH Co., Ltd.",
      "group": "Electronic Components",
      "pattern": "triangle",
      "entry_date": "2026-12-28",
      "entry": 19819.28,
      "stop": 18431.93,
      "shares": 67,
-     "bars_held": 2,
-     "last_close": 20350.0,
-     "unrealized_pct": 2.68
+     "bars_held": 3,
+     "last_close": 21350.0,
+     "unrealized_pct": 7.72
     },
     {
      "code": "010060",
@@ -1499,9 +1523,9 @@
      "entry": 198594.0,
      "stop": 184692.42,
      "shares": 6,
-     "bars_held": 1,
-     "last_close": 234500.0,
-     "unrealized_pct": 18.08
+     "bars_held": 2,
+     "last_close": 233500.0,
+     "unrealized_pct": 17.58
     }
    ]
   }
@@ -1980,7 +2004,7 @@
    },
    {
     "code": "125490",
-    "name": "Hallacast Co., Ltd.",
+    "name": null,
     "group": "Industrial Machinery",
     "pattern": "box",
     "patterns": [
@@ -3524,7 +3548,7 @@
    },
    {
     "code": "125490",
-    "name": "Hallacast Co., Ltd.",
+    "name": null,
     "group": "Industrial Machinery",
     "pattern": "box",
     "patterns": [
@@ -3591,7 +3615,7 @@
    },
    {
     "code": "192820",
-    "name": null,
+    "name": "COSMAX, Inc.",
     "group": "Household/Personal Care",
     "pattern": "flag",
     "patterns": [
@@ -3831,6 +3855,28 @@
     "shares": 109,
     "pnl_krw": 70970,
     "pnl_pct": 5.3,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
+    "code": "027360",
+    "name": "AJU IB INVESTMENT CO., LTD.",
+    "group": "Investment Managers",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-12-14",
+    "entry_date": "2026-12-15",
+    "entry": 4067.16,
+    "stop": 3782.46,
+    "exit_date": "2026-12-30",
+    "exit": 5094.67,
+    "why": "hold10",
+    "shares": 327,
+    "pnl_krw": 333046,
+    "pnl_pct": 25.04,
     "hold_days": 10,
     "gap": false
    }
@@ -4692,7 +4738,7 @@
    },
    {
     "code": "125490",
-    "name": "Hallacast Co., Ltd.",
+    "name": null,
     "group": "Industrial Machinery",
     "pattern": "box",
     "patterns": [
@@ -4754,6 +4800,28 @@
     "pnl_krw": -94898,
     "pnl_pct": -7.45,
     "hold_days": 2,
+    "gap": false
+   },
+   {
+    "code": "028050",
+    "name": "SAMSUNG E&A CO. LTD.",
+    "group": "Engineering & Construction",
+    "pattern": "box",
+    "patterns": [
+     "box"
+    ],
+    "sync_by": "week",
+    "signal_date": "2026-12-18",
+    "entry_date": "2026-12-21",
+    "entry": 72115.7,
+    "stop": 67067.6,
+    "exit_date": "2026-12-30",
+    "exit": 66866.4,
+    "why": "stop",
+    "shares": 18,
+    "pnl_krw": -96668,
+    "pnl_pct": -7.45,
+    "hold_days": 7,
     "gap": false
    }
   ]
