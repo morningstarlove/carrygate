@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "generated_at_kst": "2026-12-29 16:32",
+ "date": "2026-12-30",
+ "generated_at_kst": "2026-12-30 15:53",
  "source": "bitstamp",
  "rules": {
   "source": "bitstamp btcusd 1d close (fallback okx BTC-USDT 1Dutc)",
@@ -33,18 +33,18 @@
   "exit": "none; cycle ends on close > ath_close",
   "rule_fixed": "2026-11-13"
  },
- "bar_date": "2026-12-28",
- "close": 48968.41,
- "dd_pct": -60.74,
- "days_since_ath": 448,
- "sma200": 68248.9,
+ "bar_date": "2026-12-29",
+ "close": 48026.0,
+ "dd_pct": -61.5,
+ "days_since_ath": 449,
+ "sma200": 68171.38,
  "above_sma200": false,
- "forward_days": 46,
+ "forward_days": 47,
  "ladder": {
   "n": 2,
   "invested": 0.5,
   "avg_cost": 52474.14,
-  "mtm_pct": -6.82,
+  "mtm_pct": -8.61,
   "fills": [
    {
     "name": "L50",
@@ -65,7 +65,7 @@
   "n": 7,
   "invested": 7.0,
   "avg_cost": 52465.8,
-  "mtm_pct": -6.81,
+  "mtm_pct": -8.6,
   "last_buy": {
    "date": "2026-12-25",
    "price": 49875.53
@@ -80,14 +80,14 @@
   {
    "name": "T200",
    "rule": "종가가 200일 평균을 위로 건너는 날(낙폭 ≤ −30%)",
-   "sma200": 68248.9
+   "sma200": 68171.38
   }
  ],
  "cycle_end": null,
  "analog": {
   "2013": {
    "ath_date": "2013-11-29",
-   "dd_same_day_pct": -78.31,
+   "dd_same_day_pct": -78.32,
    "min_so_far_pct": -84.86,
    "min_day": 411,
    "cycle_min_pct": -84.86,
@@ -95,7 +95,7 @@
   },
   "2017": {
    "ath_date": "2017-12-16",
-   "dd_same_day_pct": -79.59,
+   "dd_same_day_pct": -79.69,
    "min_so_far_pct": -83.43,
    "min_day": 364,
    "cycle_min_pct": -83.43,
@@ -103,12 +103,12 @@
   },
   "2021": {
    "ath_date": "2021-11-08",
-   "dd_same_day_pct": -66.21,
+   "dd_same_day_pct": -65.77,
    "min_so_far_pct": -76.66,
    "min_day": 378,
    "cycle_min_pct": -76.66,
    "cycle_min_day": 378
   }
  },
- "summary": "2026-12-28 종가 48,968, 고점 대비 -60.74% (448일째). 분할매수 2/4 묶음 평균 52,474 평가 -6.82% | DCA 7회 평균 52,466 평가 -6.81%"
+ "summary": "2026-12-29 종가 48,026, 고점 대비 -61.5% (449일째). 분할매수 2/4 묶음 평균 52,474 평가 -8.61% | DCA 7회 평균 52,466 평가 -8.6%"
 }
