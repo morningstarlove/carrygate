@@ -1,8 +1,8 @@
 {
  "schema": "carrygate-kimchi/1",
- "date": "2026-12-30",
- "generated_at_kst": "2026-12-30 15:41:20",
- "fx_usdkrw": 1331.27,
+ "date": "2026-12-31",
+ "generated_at_kst": "2026-12-31 15:35:52",
+ "fx_usdkrw": 1333.4,
  "fx_source": "frankfurter(ECB)",
  "method": {
   "premium": "업비트 종가 ÷ (OKX 현물 종가 × USDKRW) − 1. 일봉은 둘 다 00:00 UTC 마감이라 같은 시각",
@@ -11,13 +11,13 @@
  },
  "coins": {
   "BTC": {
-   "date_utc": "2026-12-30",
-   "premium_pct": 1.0303,
-   "upbit_close": 65337000.0,
-   "okx_close": 48578.2,
-   "percentile": 69.3,
+   "date_utc": "2026-12-31",
+   "premium_pct": 0.5645,
+   "upbit_close": 68754000.0,
+   "okx_close": 51273.5,
+   "percentile": 51.3,
    "hist_days": 200,
-   "hist_mean_pct": 0.3541,
+   "hist_mean_pct": 0.3622,
    "hist_min_pct": -2.593,
    "hist_max_pct": 4.7351,
    "event_study": {
@@ -53,25 +53,21 @@
     },
     "mid": {
      "n": 95,
-     "upbit_fwd1_pct": 0.0754,
-     "rel_vs_okx_fwd1_pct": -0.0287,
-     "premium_change_fwd1_pp": 0.0763,
-     "upbit_fwd1_pos_pct": 47.4,
-     "upbit_fwd3_pct": 0.0286,
-     "rel_vs_okx_fwd3_pct": 0.03,
-     "premium_change_fwd3_pp": 0.3042,
-     "upbit_fwd3_pos_pct": 38.7,
-     "upbit_fwd7_pct": -0.5914,
-     "rel_vs_okx_fwd7_pct": -0.1559,
-     "premium_change_fwd7_pp": 0.5586,
+     "upbit_fwd1_pct": 0.1337,
+     "rel_vs_okx_fwd1_pct": -0.0329,
+     "premium_change_fwd1_pp": 0.0683,
+     "upbit_fwd1_pos_pct": 48.4,
+     "upbit_fwd3_pct": 0.1164,
+     "rel_vs_okx_fwd3_pct": 0.0191,
+     "premium_change_fwd3_pp": 0.2894,
+     "upbit_fwd3_pos_pct": 40.9,
+     "upbit_fwd7_pct": -0.534,
+     "rel_vs_okx_fwd7_pct": -0.1532,
+     "premium_change_fwd7_pp": 0.5479,
      "upbit_fwd7_pos_pct": 39.3
     }
    },
    "series_tail": [
-    [
-     "2026-12-01",
-     1.35
-    ],
     [
      "2026-12-02",
      1.708
@@ -186,44 +182,48 @@
     ],
     [
      "2026-12-30",
-     1.03
+     0.871
+    ],
+    [
+     "2026-12-31",
+     0.564
     ]
    ],
    "intraday": {
     "n": 1440,
-    "mean_pct": 1.1948,
-    "std_pp": 0.1878,
-    "min_pct": 0.8053,
-    "max_pct": 1.5687,
-    "range_pp": 0.7634,
-    "reversion_corr_15m": -0.1675
+    "mean_pct": 1.0459,
+    "std_pp": 0.1603,
+    "min_pct": 0.7276,
+    "max_pct": 1.4013,
+    "range_pp": 0.6736,
+    "reversion_corr_15m": -0.2324
    }
   },
   "ETH": {
-   "date_utc": "2026-12-30",
-   "premium_pct": 1.067,
-   "upbit_close": 2113000.0,
-   "okx_close": 1570.45,
-   "percentile": 69.3,
+   "date_utc": "2026-12-31",
+   "premium_pct": 0.5689,
+   "upbit_close": 2215000.0,
+   "okx_close": 1651.77,
+   "percentile": 52.8,
    "hist_days": 200,
-   "hist_mean_pct": 0.3577,
+   "hist_mean_pct": 0.3651,
    "hist_min_pct": -2.5864,
    "hist_max_pct": 4.7846,
    "event_study": {
     "high": {
-     "n": 71,
-     "upbit_fwd1_pct": -0.4367,
-     "rel_vs_okx_fwd1_pct": -0.1133,
-     "premium_change_fwd1_pp": -0.0669,
-     "upbit_fwd1_pos_pct": 39.4,
-     "upbit_fwd3_pct": -0.9574,
-     "rel_vs_okx_fwd3_pct": -0.4511,
-     "premium_change_fwd3_pp": -0.3049,
-     "upbit_fwd3_pos_pct": 39.4,
-     "upbit_fwd7_pct": -1.2525,
-     "rel_vs_okx_fwd7_pct": -0.6871,
-     "premium_change_fwd7_pp": -0.4629,
-     "upbit_fwd7_pos_pct": 32.4
+     "n": 72,
+     "upbit_fwd1_pct": -0.4163,
+     "rel_vs_okx_fwd1_pct": -0.1131,
+     "premium_change_fwd1_pp": -0.0673,
+     "upbit_fwd1_pos_pct": 40.3,
+     "upbit_fwd3_pct": -0.9099,
+     "rel_vs_okx_fwd3_pct": -0.458,
+     "premium_change_fwd3_pp": -0.3094,
+     "upbit_fwd3_pos_pct": 40.3,
+     "upbit_fwd7_pct": -1.2284,
+     "rel_vs_okx_fwd7_pct": -0.6859,
+     "premium_change_fwd7_pp": -0.4419,
+     "upbit_fwd7_pos_pct": 33.3
     },
     "low": {
      "n": 0,
@@ -241,26 +241,22 @@
      "upbit_fwd7_pos_pct": null
     },
     "mid": {
-     "n": 98,
-     "upbit_fwd1_pct": 0.1015,
-     "rel_vs_okx_fwd1_pct": -0.0232,
-     "premium_change_fwd1_pp": 0.0779,
-     "upbit_fwd1_pos_pct": 49.0,
-     "upbit_fwd3_pct": 0.0411,
-     "rel_vs_okx_fwd3_pct": 0.012,
-     "premium_change_fwd3_pp": 0.2961,
-     "upbit_fwd3_pos_pct": 38.5,
-     "upbit_fwd7_pct": -0.519,
-     "rel_vs_okx_fwd7_pct": -0.2069,
-     "premium_change_fwd7_pp": 0.5178,
-     "upbit_fwd7_pos_pct": 41.3
+     "n": 97,
+     "upbit_fwd1_pct": 0.127,
+     "rel_vs_okx_fwd1_pct": -0.0265,
+     "premium_change_fwd1_pp": 0.0719,
+     "upbit_fwd1_pos_pct": 48.5,
+     "upbit_fwd3_pct": 0.1029,
+     "rel_vs_okx_fwd3_pct": 0.0128,
+     "premium_change_fwd3_pp": 0.2926,
+     "upbit_fwd3_pos_pct": 40.0,
+     "upbit_fwd7_pct": -0.469,
+     "rel_vs_okx_fwd7_pct": -0.2018,
+     "premium_change_fwd7_pp": 0.4997,
+     "upbit_fwd7_pos_pct": 40.7
     }
    },
    "series_tail": [
-    [
-     "2026-12-01",
-     1.357
-    ],
     [
      "2026-12-02",
      1.727
@@ -375,27 +371,31 @@
     ],
     [
      "2026-12-30",
-     1.067
+     0.777
+    ],
+    [
+     "2026-12-31",
+     0.569
     ]
    ],
    "intraday": {
-    "n": 1437,
-    "mean_pct": 1.1949,
-    "std_pp": 0.1949,
-    "min_pct": 0.7821,
-    "max_pct": 1.6058,
-    "range_pp": 0.8237,
-    "reversion_corr_15m": -0.197
+    "n": 1438,
+    "mean_pct": 1.0457,
+    "std_pp": 0.1592,
+    "min_pct": 0.7365,
+    "max_pct": 1.429,
+    "range_pp": 0.6926,
+    "reversion_corr_15m": -0.2668
    }
   },
   "XRP": {
-   "date_utc": "2026-12-30",
-   "premium_pct": 1.0988,
-   "upbit_close": 1014.0,
-   "okx_close": 0.7534,
-   "percentile": 70.9,
+   "date_utc": "2026-12-31",
+   "premium_pct": 0.4501,
+   "upbit_close": 1030.0,
+   "okx_close": 0.769,
+   "percentile": 49.2,
    "hist_days": 200,
-   "hist_mean_pct": 0.3519,
+   "hist_mean_pct": 0.36,
    "hist_min_pct": -2.5695,
    "hist_max_pct": 4.7644,
    "event_study": {
@@ -431,25 +431,21 @@
     },
     "mid": {
      "n": 99,
-     "upbit_fwd1_pct": -0.0263,
-     "rel_vs_okx_fwd1_pct": -0.0213,
-     "premium_change_fwd1_pp": 0.0796,
+     "upbit_fwd1_pct": -0.0116,
+     "rel_vs_okx_fwd1_pct": -0.0261,
+     "premium_change_fwd1_pp": 0.071,
      "upbit_fwd1_pos_pct": 45.5,
-     "upbit_fwd3_pct": -0.1614,
-     "rel_vs_okx_fwd3_pct": -0.0131,
-     "premium_change_fwd3_pp": 0.2874,
+     "upbit_fwd3_pct": -0.153,
+     "rel_vs_okx_fwd3_pct": -0.0256,
+     "premium_change_fwd3_pp": 0.2708,
      "upbit_fwd3_pos_pct": 37.1,
-     "upbit_fwd7_pct": -1.6501,
-     "rel_vs_okx_fwd7_pct": -0.2031,
-     "premium_change_fwd7_pp": 0.5308,
-     "upbit_fwd7_pos_pct": 30.1
+     "upbit_fwd7_pct": -1.7295,
+     "rel_vs_okx_fwd7_pct": -0.2012,
+     "premium_change_fwd7_pp": 0.5194,
+     "upbit_fwd7_pos_pct": 29.0
     }
    },
    "series_tail": [
-    [
-     "2026-12-01",
-     1.302
-    ],
     [
      "2026-12-02",
      1.715
@@ -564,27 +560,31 @@
     ],
     [
      "2026-12-30",
-     1.099
+     0.827
+    ],
+    [
+     "2026-12-31",
+     0.45
     ]
    ],
    "intraday": {
     "n": 1440,
-    "mean_pct": 1.2334,
-    "std_pp": 0.1972,
-    "min_pct": 0.7981,
-    "max_pct": 1.6603,
-    "range_pp": 0.8622,
-    "reversion_corr_15m": -0.2417
+    "mean_pct": 1.0947,
+    "std_pp": 0.1589,
+    "min_pct": 0.753,
+    "max_pct": 1.5353,
+    "range_pp": 0.7822,
+    "reversion_corr_15m": -0.3077
    }
   },
   "TRX": {
-   "date_utc": "2026-12-30",
-   "premium_pct": 1.3807,
-   "upbit_close": 386.0,
-   "okx_close": 0.286,
-   "percentile": 77.4,
+   "date_utc": "2026-12-31",
+   "premium_pct": 0.8437,
+   "upbit_close": 385.0,
+   "okx_close": 0.28632,
+   "percentile": 59.8,
    "hist_days": 200,
-   "hist_mean_pct": 0.4039,
+   "hist_mean_pct": 0.4119,
    "hist_min_pct": -2.5405,
    "hist_max_pct": 4.7879,
    "event_study": {
@@ -620,25 +620,21 @@
     },
     "mid": {
      "n": 98,
-     "upbit_fwd1_pct": 0.1659,
-     "rel_vs_okx_fwd1_pct": 0.016,
-     "premium_change_fwd1_pp": 0.1312,
+     "upbit_fwd1_pct": 0.1675,
+     "rel_vs_okx_fwd1_pct": 0.0123,
+     "premium_change_fwd1_pp": 0.1236,
      "upbit_fwd1_pos_pct": 48.0,
-     "upbit_fwd3_pct": 0.1162,
-     "rel_vs_okx_fwd3_pct": 0.0497,
-     "premium_change_fwd3_pp": 0.3137,
-     "upbit_fwd3_pos_pct": 50.0,
-     "upbit_fwd7_pct": -0.6292,
-     "rel_vs_okx_fwd7_pct": -0.0739,
-     "premium_change_fwd7_pp": 0.6445,
-     "upbit_fwd7_pos_pct": 44.6
+     "upbit_fwd3_pct": 0.1254,
+     "rel_vs_okx_fwd3_pct": 0.039,
+     "premium_change_fwd3_pp": 0.299,
+     "upbit_fwd3_pos_pct": 51.0,
+     "upbit_fwd7_pct": -0.6388,
+     "rel_vs_okx_fwd7_pct": -0.0742,
+     "premium_change_fwd7_pp": 0.6311,
+     "upbit_fwd7_pos_pct": 43.5
     }
    },
    "series_tail": [
-    [
-     "2026-12-01",
-     1.296
-    ],
     [
      "2026-12-02",
      1.865
@@ -753,27 +749,31 @@
     ],
     [
      "2026-12-30",
-     1.381
+     0.929
+    ],
+    [
+     "2026-12-31",
+     0.844
     ]
    ],
    "intraday": {
-    "n": 980,
-    "mean_pct": 1.2119,
-    "std_pp": 0.232,
-    "min_pct": 0.7215,
-    "max_pct": 1.7636,
-    "range_pp": 1.0421,
-    "reversion_corr_15m": -0.4652
+    "n": 978,
+    "mean_pct": 1.1089,
+    "std_pp": 0.2094,
+    "min_pct": 0.6344,
+    "max_pct": 1.5774,
+    "range_pp": 0.943,
+    "reversion_corr_15m": -0.5582
    }
   },
   "LINK": {
-   "date_utc": "2026-12-30",
-   "premium_pct": 1.0483,
-   "upbit_close": 10030.0,
-   "okx_close": 7.456,
-   "percentile": 68.3,
+   "date_utc": "2026-12-31",
+   "premium_pct": 0.5183,
+   "upbit_close": 10500.0,
+   "okx_close": 7.834,
+   "percentile": 50.3,
    "hist_days": 200,
-   "hist_mean_pct": 0.3628,
+   "hist_mean_pct": 0.3713,
    "hist_min_pct": -2.5291,
    "hist_max_pct": 4.9055,
    "event_study": {
@@ -809,25 +809,21 @@
     },
     "mid": {
      "n": 101,
-     "upbit_fwd1_pct": 0.1724,
-     "rel_vs_okx_fwd1_pct": -0.0175,
-     "premium_change_fwd1_pp": 0.0903,
+     "upbit_fwd1_pct": 0.1925,
+     "rel_vs_okx_fwd1_pct": -0.0242,
+     "premium_change_fwd1_pp": 0.0802,
      "upbit_fwd1_pos_pct": 51.5,
-     "upbit_fwd3_pct": 0.3987,
-     "rel_vs_okx_fwd3_pct": 0.0233,
-     "premium_change_fwd3_pp": 0.3097,
-     "upbit_fwd3_pos_pct": 41.4,
-     "upbit_fwd7_pct": -0.0214,
-     "rel_vs_okx_fwd7_pct": -0.1994,
-     "premium_change_fwd7_pp": 0.5237,
-     "upbit_fwd7_pos_pct": 35.8
+     "upbit_fwd3_pct": 0.4564,
+     "rel_vs_okx_fwd3_pct": 0.0135,
+     "premium_change_fwd3_pp": 0.2961,
+     "upbit_fwd3_pos_pct": 42.4,
+     "upbit_fwd7_pct": -0.0483,
+     "rel_vs_okx_fwd7_pct": -0.1992,
+     "premium_change_fwd7_pp": 0.5111,
+     "upbit_fwd7_pos_pct": 34.7
     }
    },
    "series_tail": [
-    [
-     "2026-12-01",
-     1.435
-    ],
     [
      "2026-12-02",
      1.617
@@ -942,27 +938,31 @@
     ],
     [
      "2026-12-30",
-     1.048
+     0.853
+    ],
+    [
+     "2026-12-31",
+     0.518
     ]
    ],
    "intraday": {
-    "n": 853,
-    "mean_pct": 1.2324,
-    "std_pp": 0.2161,
-    "min_pct": 0.6601,
-    "max_pct": 1.6946,
-    "range_pp": 1.0345,
-    "reversion_corr_15m": -0.2299
+    "n": 982,
+    "mean_pct": 1.117,
+    "std_pp": 0.183,
+    "min_pct": 0.6568,
+    "max_pct": 1.5574,
+    "range_pp": 0.9006,
+    "reversion_corr_15m": -0.3232
    }
   },
   "DOGE": {
-   "date_utc": "2026-12-30",
-   "premium_pct": 0.9531,
-   "upbit_close": 62.4,
-   "okx_close": 0.04643,
-   "percentile": 56.3,
+   "date_utc": "2026-12-31",
+   "premium_pct": 0.5744,
+   "upbit_close": 64.8,
+   "okx_close": 0.04832,
+   "percentile": 46.7,
    "hist_days": 200,
-   "hist_mean_pct": 0.4835,
+   "hist_mean_pct": 0.4924,
    "hist_min_pct": -2.5317,
    "hist_max_pct": 5.1995,
    "event_study": {
@@ -998,25 +998,21 @@
     },
     "mid": {
      "n": 112,
-     "upbit_fwd1_pct": -0.1743,
-     "rel_vs_okx_fwd1_pct": 0.0384,
-     "premium_change_fwd1_pp": 0.1192,
-     "upbit_fwd1_pos_pct": 39.3,
-     "upbit_fwd3_pct": -0.741,
-     "rel_vs_okx_fwd3_pct": 0.0515,
-     "premium_change_fwd3_pp": 0.2953,
-     "upbit_fwd3_pos_pct": 31.8,
-     "upbit_fwd7_pct": -2.0622,
-     "rel_vs_okx_fwd7_pct": -0.0573,
-     "premium_change_fwd7_pp": 0.5414,
+     "upbit_fwd1_pct": -0.132,
+     "rel_vs_okx_fwd1_pct": 0.0403,
+     "premium_change_fwd1_pp": 0.1176,
+     "upbit_fwd1_pos_pct": 40.2,
+     "upbit_fwd3_pct": -0.692,
+     "rel_vs_okx_fwd3_pct": 0.0505,
+     "premium_change_fwd3_pp": 0.291,
+     "upbit_fwd3_pos_pct": 32.7,
+     "upbit_fwd7_pct": -2.08,
+     "rel_vs_okx_fwd7_pct": -0.0646,
+     "premium_change_fwd7_pp": 0.5228,
      "upbit_fwd7_pos_pct": 30.2
     }
    },
    "series_tail": [
-    [
-     "2026-12-01",
-     1.315
-    ],
     [
      "2026-12-02",
      1.569
@@ -1131,17 +1127,21 @@
     ],
     [
      "2026-12-30",
-     0.953
+     0.92
+    ],
+    [
+     "2026-12-31",
+     0.574
     ]
    ],
    "intraday": {
-    "n": 1260,
-    "mean_pct": 1.2038,
-    "std_pp": 0.201,
-    "min_pct": 0.6941,
-    "max_pct": 1.7114,
-    "range_pp": 1.0173,
-    "reversion_corr_15m": -0.3217
+    "n": 1253,
+    "mean_pct": 1.0912,
+    "std_pp": 0.1749,
+    "min_pct": 0.6457,
+    "max_pct": 1.5334,
+    "range_pp": 0.8877,
+    "reversion_corr_15m": -0.3723
    }
   }
  },
@@ -1149,6 +1149,6 @@
  "summary": {
   "hot": [],
   "cold": [],
-  "verdict": "프리미엄 BTC +1.03%(69), ETH +1.07%(69), XRP +1.10%(71), TRX +1.38%(77), LINK +1.05%(68), DOGE +0.95%(56) / 과열(상위10%) 없음 / 냉각(하위10%) 없음"
+  "verdict": "프리미엄 BTC +0.56%(51), ETH +0.57%(53), XRP +0.45%(49), TRX +0.84%(60), LINK +0.52%(50), DOGE +0.57%(47) / 과열(상위10%) 없음 / 냉각(하위10%) 없음"
  }
 }
