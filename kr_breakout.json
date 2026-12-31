@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "generated_at_utc": "2026-12-30T14:48:33Z",
+ "date": "2026-12-31",
+ "generated_at_utc": "2026-12-31T07:20:36Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -76,22 +76,22 @@
  "forward": {
   "days": 60,
   "from": "2026-10-05",
-  "to": "2026-12-30",
+  "to": "2026-12-31",
   "codes": 464,
   "bar_errors": 0,
-  "stale_codes": 1,
+  "stale_codes": 464,
   "by_source": {
-   "yahoo": 356,
-   "yahoo+naver_api": 108
+   "yahoo": 464
   },
   "skipped_days": [
    "2026-10-05",
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-31"
   ],
   "gap_filled": 0,
   "gap_filled_codes": {},
-  "gap_unfilled": 1,
-  "note": null
+  "gap_unfilled": 0,
+  "note": "마지막 기록일(2026-12-31)의 봉이 없다 — 휴장일이거나 자료가 아직 안 왔다. 매매일로 세지 않았다"
  },
  "signals_today": {
   "base": [
@@ -163,10 +163,10 @@
      "triangle",
      "flag"
     ],
-    "signal_close": 114200.0,
+    "signal_close": 114800.0,
     "pattern_low": 91800.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 123336 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 123984 이상이면 포기)",
     "stop_plan": "max(91800, 진입가×0.93)"
    },
    {
@@ -222,10 +222,10 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 20650.0,
+    "signal_close": 21200.0,
     "pattern_low": 16060.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 22302 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 22896 이상이면 포기)",
     "stop_plan": "max(16060, 진입가×0.93)"
    }
   ],
@@ -327,10 +327,10 @@
      "triangle",
      "flag"
     ],
-    "signal_close": 114200.0,
+    "signal_close": 114800.0,
     "pattern_low": 91800.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 123336 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 123984 이상이면 포기)",
     "stop_plan": "max(91800, 진입가×0.93)"
    },
    {
@@ -415,10 +415,10 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 20650.0,
+    "signal_close": 21200.0,
     "pattern_low": 16060.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 22302 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 22896 이상이면 포기)",
     "stop_plan": "max(16060, 진입가×0.93)"
    }
   ],
@@ -431,10 +431,10 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 94300.0,
+    "signal_close": 91400.0,
     "pattern_low": 56400.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 101844 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 98712 이상이면 포기)",
     "stop_plan": "max(56400, 진입가×0.93)"
    },
    {
@@ -519,10 +519,10 @@
      "triangle",
      "flag"
     ],
-    "signal_close": 114200.0,
+    "signal_close": 114800.0,
     "pattern_low": 91800.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 123336 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 123984 이상이면 포기)",
     "stop_plan": "max(91800, 진입가×0.93)"
    },
    {
@@ -578,10 +578,10 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 20650.0,
+    "signal_close": 21200.0,
     "pattern_low": 16060.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 22302 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 22896 이상이면 포기)",
     "stop_plan": "max(16060, 진입가×0.93)"
    }
   ],
@@ -668,10 +668,10 @@
      "triangle",
      "flag"
     ],
-    "signal_close": 114200.0,
+    "signal_close": 114800.0,
     "pattern_low": 91800.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 123336 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 123984 이상이면 포기)",
     "stop_plan": "max(91800, 진입가×0.93)"
    },
    {
@@ -727,10 +727,10 @@
     "patterns": [
      "flag"
     ],
-    "signal_close": 20650.0,
+    "signal_close": 21200.0,
     "pattern_low": 16060.0,
     "sync_by": "day",
-    "entry_plan": "내일 시가 (시가가 22302 이상이면 포기)",
+    "entry_plan": "내일 시가 (시가가 22896 이상이면 포기)",
     "stop_plan": "max(16060, 진입가×0.93)"
    }
   ],
@@ -779,7 +779,7 @@
    }
   ]
  },
- "signal_date": "2026-12-30",
+ "signal_date": null,
  "signals_frozen": false,
  "frozen_dates": [
   "2026-10-06",
@@ -838,8 +838,8 @@
    "avg_loss_pct": -7.12,
    "payoff": 3.87,
    "profit_factor": 0.97,
-   "total_return_pct": 7.72,
-   "equity_final": 10771839,
+   "total_return_pct": 7.61,
+   "equity_final": 10760709,
    "max_drawdown_pct": 10.79,
    "avg_hold_days": 8.16,
    "skipped": {
@@ -904,7 +904,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 7.72
+    "2026": 7.61
    },
    "open_positions": [
     {
@@ -917,8 +917,8 @@
      "stop": 3782.46,
      "shares": 371,
      "bars_held": 11,
-     "last_close": 5300.0,
-     "unrealized_pct": 30.31
+     "last_close": 5270.0,
+     "unrealized_pct": 29.57
     },
     {
      "code": "064400",
@@ -984,8 +984,8 @@
    "avg_loss_pct": -7.23,
    "payoff": 3.5,
    "profit_factor": 0.55,
-   "total_return_pct": -10.4,
-   "equity_final": 8960071,
+   "total_return_pct": -10.5,
+   "equity_final": 8950201,
    "max_drawdown_pct": 20.82,
    "avg_hold_days": 5.59,
    "skipped": {
@@ -1060,7 +1060,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": -10.4
+    "2026": -10.5
    },
    "open_positions": [
     {
@@ -1073,8 +1073,8 @@
      "stop": 3782.46,
      "shares": 329,
      "bars_held": 11,
-     "last_close": 5300.0,
-     "unrealized_pct": 30.31
+     "last_close": 5270.0,
+     "unrealized_pct": 29.57
     },
     {
      "code": "066570",
@@ -1291,8 +1291,8 @@
    "avg_loss_pct": -6.99,
    "payoff": 4.92,
    "profit_factor": 0.98,
-   "total_return_pct": 8.91,
-   "equity_final": 10890788,
+   "total_return_pct": 8.68,
+   "equity_final": 10868138,
    "max_drawdown_pct": 16.49,
    "avg_hold_days": 6.72,
    "skipped": {
@@ -1357,7 +1357,7 @@
     }
    },
    "yearly_return_pct": {
-    "2026": 8.91
+    "2026": 8.68
    },
    "open_positions": [
     {
@@ -1370,8 +1370,8 @@
      "stop": 3782.46,
      "shares": 755,
      "bars_held": 11,
-     "last_close": 5300.0,
-     "unrealized_pct": 30.31
+     "last_close": 5270.0,
+     "unrealized_pct": 29.57
     },
     {
      "code": "307950",
@@ -4828,6 +4828,25 @@
  },
  "errors": {},
  "stale": [
-  "000490"
+  "000100",
+  "000150",
+  "000250",
+  "000270",
+  "000490",
+  "000500",
+  "000650",
+  "000660",
+  "000700",
+  "000720",
+  "000810",
+  "000880",
+  "000990",
+  "001040",
+  "0011A0",
+  "001210",
+  "0012G0",
+  "0013Y0",
+  "001440",
+  "001450"
  ]
 }
