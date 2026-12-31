@@ -1,7 +1,7 @@
 {
  "schema": "carrygate-reversal/1",
- "date": "2026-12-31",
- "generated_at_kst": "2026-12-31 15:36:53",
+ "date": "2027-01-01",
+ "generated_at_kst": "2027-01-01 01:18:13",
  "rules": {
   "bar_minutes": 240,
   "pivot_k": 3,
@@ -44,15 +44,15 @@
     "BTC": {
      "bars": 6600,
      "stats": {
-      "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+      "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
       "days": 1099,
       "trades": 28,
       "wins": 11,
       "win_rate_pct": 39.2857,
-      "net_pct": 22.4293,
+      "net_pct": 21.9786,
       "realized_net_pct": 22.4293,
-      "cagr_pct": 6.9519,
-      "max_drawdown_pct": -5.8595,
+      "cagr_pct": 6.821,
+      "max_drawdown_pct": -6.2061,
       "profit_factor": 2.881,
       "avg_r": 0.7939,
       "avg_hold_bars": 27.75,
@@ -72,14 +72,14 @@
        "2023": 0.0,
        "2024": 0.9557,
        "2025": 3.2357,
-       "2026": 17.4693
+       "2026": 17.0369
       },
       "forward": {
        "trades": 3,
        "wins": 0,
        "net_pct": -3.0851
       },
-      "buy_hold_pct": 20.5001
+      "buy_hold_pct": 15.9669
      },
      "returns_pct": [
       -0.5044908410472974,
@@ -316,39 +316,34 @@
       }
      ],
      "signal": {
-      "last_bar": "2026-12-31 00:00",
-      "close": 68626000.0,
-      "atr": 1082447.28142334,
-      "phase": "broken",
-      "position": "flat",
-      "neckline": 68299000.0,
+      "last_bar": "2026-12-31 12:00",
+      "close": 66790000.0,
+      "atr": 1096208.11291033,
+      "phase": "long",
+      "position": "long",
+      "entry": 68299000.0,
+      "entry_date": "2026-12-31 04:00",
+      "units": 0.029868082996981165,
       "stop": 64200000.0,
-      "pattern_low_date": "2026-12-28 04:00",
-      "bottom_date": "2026-12-16 16:00",
-      "neckline_distance_pct": -0.4765,
-      "bars_left": 12,
-      "breakout": {
-       "idx": 6599,
-       "date": "2026-12-31 00:00",
-       "vol_ratio": 4.0,
-       "close": 68626000.0
-      },
-      "units_if_fill": 0.024396194193705784,
-      "notional_pct_if_fill": 16.6624,
-      "action": "돌파 확인 — 68,299,000 에 지정가 매수 대기, 손절 64,200,000 (남은 12봉)"
+      "stop0": 64200000.0,
+      "neckline": 68299000.0,
+      "stop_distance_pct": -3.8778,
+      "unrealized_pct": -2.2094,
+      "stop_raises": 0,
+      "action": "보유 — 저가가 64,200,000 아래로 내려오면 청산"
      }
     },
     "ETH": {
      "bars": 6600,
      "stats": {
-      "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+      "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
       "days": 1099,
       "trades": 29,
       "wins": 9,
       "win_rate_pct": 31.0345,
-      "net_pct": 4.9689,
+      "net_pct": 4.7575,
       "realized_net_pct": 4.9689,
-      "cagr_pct": 1.6236,
+      "cagr_pct": 1.5556,
       "max_drawdown_pct": -5.4763,
       "profit_factor": 1.3946,
       "avg_r": 0.1829,
@@ -369,14 +364,14 @@
        "2023": 0.0,
        "2024": 1.3999,
        "2025": 2.9426,
-       "2026": 0.5606
+       "2026": 0.358
       },
       "forward": {
        "trades": 3,
        "wins": 1,
        "net_pct": -1.6667
       },
-      "buy_hold_pct": -26.1132
+      "buy_hold_pct": -30.8824
      },
      "returns_pct": [
       -1.0839406363636364,
@@ -614,32 +609,27 @@
       }
      ],
      "signal": {
-      "last_bar": "2026-12-31 00:00",
-      "close": 2207000.0,
-      "atr": 38772.94477688,
-      "phase": "broken",
-      "position": "flat",
-      "neckline": 2190000.0,
+      "last_bar": "2026-12-31 12:00",
+      "close": 2162000.0,
+      "atr": 38258.57852808,
+      "phase": "long",
+      "position": "long",
+      "entry": 2190000.0,
+      "entry_date": "2026-12-31 08:00",
+      "units": 0.7551719336529246,
       "stop": 2051000.0,
-      "pattern_low_date": "2026-12-28 04:00",
-      "bottom_date": "2026-12-16 16:00",
-      "neckline_distance_pct": -0.7703,
-      "bars_left": 12,
-      "breakout": {
-       "idx": 6599,
-       "date": "2026-12-31 00:00",
-       "vol_ratio": 3.8472,
-       "close": 2207000.0
-      },
-      "units_if_fill": 0.7194244604316546,
-      "notional_pct_if_fill": 15.7554,
-      "action": "돌파 확인 — 2,190,000 에 지정가 매수 대기, 손절 2,051,000 (남은 12봉)"
+      "stop0": 2051000.0,
+      "neckline": 2190000.0,
+      "stop_distance_pct": -5.1341,
+      "unrealized_pct": -1.2785,
+      "stop_raises": 0,
+      "action": "보유 — 저가가 2,051,000 아래로 내려오면 청산"
      }
     },
     "XRP": {
      "bars": 6600,
      "stats": {
-      "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+      "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
       "days": 1099,
       "trades": 24,
       "wins": 8,
@@ -674,7 +664,7 @@
        "wins": 0,
        "net_pct": -2.7436
       },
-      "buy_hold_pct": 24.1877
+      "buy_hold_pct": 18.1925
      },
      "returns_pct": [
       4.2511323687050515,
@@ -907,9 +897,9 @@
       }
      ],
      "signal": {
-      "last_bar": "2026-12-31 00:00",
-      "close": 1032.0,
-      "atr": 16.3108251,
+      "last_bar": "2026-12-31 12:00",
+      "close": 1007.0,
+      "atr": 16.22874367,
       "phase": "scan",
       "position": "flat",
       "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
@@ -918,7 +908,7 @@
     "TRX": {
      "bars": 6600,
      "stats": {
-      "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+      "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
       "days": 1099,
       "trades": 10,
       "wins": 5,
@@ -953,7 +943,7 @@
        "wins": 0,
        "net_pct": -2.1867
       },
-      "buy_hold_pct": 178.9855
+      "buy_hold_pct": 175.0
      },
      "returns_pct": [
       9.157240000000037,
@@ -1147,9 +1137,9 @@
       }
      ],
      "signal": {
-      "last_bar": "2026-12-31 00:00",
+      "last_bar": "2026-12-31 12:00",
       "close": 385.0,
-      "atr": 2.56778897,
+      "atr": 2.57943306,
       "phase": "scan",
       "position": "flat",
       "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
@@ -1158,7 +1148,7 @@
     "LINK": {
      "bars": 6600,
      "stats": {
-      "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+      "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
       "days": 1099,
       "trades": 37,
       "wins": 11,
@@ -1175,7 +1165,7 @@
       "avg_mfe_pct": 7.6266,
       "avg_giveback_pct": 8.3529,
       "counts": {
-       "setups": 213,
+       "setups": 214,
        "fake_breaks": 36,
        "no_pullback": 18,
        "stopped_before_entry": 133,
@@ -1193,7 +1183,7 @@
        "wins": 0,
        "net_pct": -0.7073
       },
-      "buy_hold_pct": -47.2709
+      "buy_hold_pct": -53.6799
      },
      "returns_pct": [
       0.6554628851351355,
@@ -1414,18 +1404,24 @@
       }
      ],
      "signal": {
-      "last_bar": "2026-12-31 00:00",
-      "close": 10530.0,
-      "atr": 212.07262649,
-      "phase": "scan",
+      "last_bar": "2026-12-31 12:00",
+      "close": 10070.0,
+      "atr": 219.47576814,
+      "phase": "armed",
       "position": "flat",
-      "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
+      "neckline": 10970.0,
+      "stop": 9860.0,
+      "pattern_low_date": "2026-12-30 16:00",
+      "bottom_date": "2026-12-14 20:00",
+      "neckline_distance_pct": 8.9374,
+      "bars_left": 28,
+      "action": "구조 확인 — 종가 10,970 위 + 거래량 2배면 돌파 (남은 28봉)"
      }
     },
     "DOGE": {
      "bars": 6600,
      "stats": {
-      "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+      "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
       "days": 1099,
       "trades": 24,
       "wins": 8,
@@ -1460,7 +1456,7 @@
        "wins": 0,
        "net_pct": -1.0372
       },
-      "buy_hold_pct": -47.4797
+      "buy_hold_pct": -49.92
      },
      "returns_pct": [
       -0.616347325,
@@ -1643,9 +1639,9 @@
       }
      ],
      "signal": {
-      "last_bar": "2026-12-31 00:00",
-      "close": 64.6,
-      "atr": 1.25067803,
+      "last_bar": "2026-12-31 12:00",
+      "close": 62.6,
+      "atr": 1.24190008,
       "phase": "scan",
       "position": "flat",
       "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
@@ -1662,15 +1658,15 @@
      "XRP"
     ],
     "stats": {
-     "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+     "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
      "days": 1099,
      "trades": 150,
      "wins": 51,
      "win_rate_pct": 34.0,
-     "net_pct": 96.3403,
+     "net_pct": 95.222,
      "realized_net_pct": 96.3403,
-     "cagr_pct": 25.1164,
-     "max_drawdown_pct": -13.0898,
+     "cagr_pct": 24.8793,
+     "max_drawdown_pct": -13.2034,
      "profit_factor": 2.0721,
      "avg_r": 0.4848,
      "avg_hold_bars": 25.38,
@@ -1679,7 +1675,7 @@
      "avg_mfe_pct": 8.5763,
      "avg_giveback_pct": 6.735,
      "counts": {
-      "setups": 1047,
+      "setups": 1048,
       "fake_breaks": 179,
       "no_pullback": 75,
       "stopped_before_entry": 657,
@@ -1690,7 +1686,7 @@
       "2023": 0.0,
       "2024": 46.5564,
       "2025": 23.9073,
-      "2026": 8.1203
+      "2026": 7.5045
      },
      "forward": {
       "trades": 14,
@@ -1850,7 +1846,22 @@
      -1.0250830641244422,
      0.08906725373134326
     ],
-    "open_positions": {},
+    "open_positions": {
+     "BTC": {
+      "entry": 68299000.0,
+      "entry_date": "2026-12-31 04:00",
+      "stop": 64200000.0,
+      "units": 0.04789955673876102,
+      "capped": false
+     },
+     "ETH": {
+      "entry": 2190000.0,
+      "entry_date": "2026-12-31 08:00",
+      "stop": 2051000.0,
+      "units": 1.4125200221020247,
+      "capped": false
+     }
+    },
     "forward_trades": [
      {
       "market": "BTC",
@@ -2203,7 +2214,7 @@
       "forward": true
      }
     ],
-    "equity_now": 19634028.3072
+    "equity_now": 19522197.3155
    },
    "variants": {
     "no_vol": {
@@ -2211,15 +2222,15 @@
       "BTC": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 46,
         "wins": 19,
         "win_rate_pct": 41.3043,
-        "net_pct": 20.8617,
+        "net_pct": 20.4167,
         "realized_net_pct": 20.8617,
-        "cagr_pct": 6.4951,
-        "max_drawdown_pct": -7.374,
+        "cagr_pct": 6.3648,
+        "max_drawdown_pct": -7.715,
         "profit_factor": 2.0143,
         "avg_r": 0.4574,
         "avg_hold_bars": 26.3261,
@@ -2239,14 +2250,14 @@
          "2023": 0.0,
          "2024": 5.8422,
          "2025": 1.8431,
-         "2026": 12.1239
+         "2026": 11.7111
         },
         "forward": {
          "trades": 5,
          "wins": 0,
          "net_pct": -4.6442
         },
-        "buy_hold_pct": 20.5001
+        "buy_hold_pct": 15.9669
        },
        "returns_pct": [
         -0.5044908410472974,
@@ -2551,39 +2562,34 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 68626000.0,
-        "atr": 1082447.28142334,
-        "phase": "broken",
-        "position": "flat",
-        "neckline": 68299000.0,
+        "last_bar": "2026-12-31 12:00",
+        "close": 66790000.0,
+        "atr": 1096208.11291033,
+        "phase": "long",
+        "position": "long",
+        "entry": 68299000.0,
+        "entry_date": "2026-12-31 04:00",
+        "units": 0.02948565065357445,
         "stop": 64200000.0,
-        "pattern_low_date": "2026-12-28 04:00",
-        "bottom_date": "2026-12-16 16:00",
-        "neckline_distance_pct": -0.4765,
-        "bars_left": 12,
-        "breakout": {
-         "idx": 6599,
-         "date": "2026-12-31 00:00",
-         "vol_ratio": 4.0,
-         "close": 68626000.0
-        },
-        "units_if_fill": 0.024396194193705784,
-        "notional_pct_if_fill": 16.6624,
-        "action": "돌파 확인 — 68,299,000 에 지정가 매수 대기, 손절 64,200,000 (남은 12봉)"
+        "stop0": 64200000.0,
+        "neckline": 68299000.0,
+        "stop_distance_pct": -3.8778,
+        "unrealized_pct": -2.2094,
+        "stop_raises": 0,
+        "action": "보유 — 저가가 64,200,000 아래로 내려오면 청산"
        }
       },
       "ETH": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 48,
         "wins": 12,
         "win_rate_pct": 25.0,
-        "net_pct": -3.3743,
+        "net_pct": -3.5689,
         "realized_net_pct": -3.3743,
-        "cagr_pct": -1.1335,
+        "cagr_pct": -1.1997,
         "max_drawdown_pct": -12.3269,
         "profit_factor": 0.8459,
         "avg_r": -0.061,
@@ -2604,14 +2610,14 @@
          "2023": 0.0,
          "2024": -2.587,
          "2025": 3.4082,
-         "2026": -4.0774
+         "2026": -4.2707
         },
         "forward": {
          "trades": 6,
          "wins": 1,
          "net_pct": -4.5884
         },
-        "buy_hold_pct": -26.1132
+        "buy_hold_pct": -30.8824
        },
        "returns_pct": [
         -1.0839406363636364,
@@ -2943,32 +2949,27 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 2207000.0,
-        "atr": 38772.94477688,
-        "phase": "broken",
-        "position": "flat",
-        "neckline": 2190000.0,
+        "last_bar": "2026-12-31 12:00",
+        "close": 2162000.0,
+        "atr": 38258.57852808,
+        "phase": "long",
+        "position": "long",
+        "entry": 2190000.0,
+        "entry_date": "2026-12-31 08:00",
+        "units": 0.6951491519330972,
         "stop": 2051000.0,
-        "pattern_low_date": "2026-12-28 04:00",
-        "bottom_date": "2026-12-16 16:00",
-        "neckline_distance_pct": -0.7703,
-        "bars_left": 12,
-        "breakout": {
-         "idx": 6599,
-         "date": "2026-12-31 00:00",
-         "vol_ratio": 3.8472,
-         "close": 2207000.0
-        },
-        "units_if_fill": 0.7194244604316546,
-        "notional_pct_if_fill": 15.7554,
-        "action": "돌파 확인 — 2,190,000 에 지정가 매수 대기, 손절 2,051,000 (남은 12봉)"
+        "stop0": 2051000.0,
+        "neckline": 2190000.0,
+        "stop_distance_pct": -5.1341,
+        "unrealized_pct": -1.2785,
+        "stop_raises": 0,
+        "action": "보유 — 저가가 2,051,000 아래로 내려오면 청산"
        }
       },
       "XRP": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 42,
         "wins": 16,
@@ -3003,7 +3004,7 @@
          "wins": 0,
          "net_pct": -6.5782
         },
-        "buy_hold_pct": 24.1877
+        "buy_hold_pct": 18.1925
        },
        "returns_pct": [
         -0.4701681303191484,
@@ -3354,9 +3355,9 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 1032.0,
-        "atr": 16.3108251,
+        "last_bar": "2026-12-31 12:00",
+        "close": 1007.0,
+        "atr": 16.22874367,
         "phase": "scan",
         "position": "flat",
         "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
@@ -3365,7 +3366,7 @@
       "TRX": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 30,
         "wins": 12,
@@ -3400,7 +3401,7 @@
          "wins": 0,
          "net_pct": -3.2412
         },
-        "buy_hold_pct": 178.9855
+        "buy_hold_pct": 175.0
        },
        "returns_pct": [
         -0.6443926499999991,
@@ -3639,9 +3640,9 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
+        "last_bar": "2026-12-31 12:00",
         "close": 385.0,
-        "atr": 2.56778897,
+        "atr": 2.57943306,
         "phase": "scan",
         "position": "flat",
         "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
@@ -3650,7 +3651,7 @@
       "LINK": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 59,
         "wins": 19,
@@ -3667,7 +3668,7 @@
         "avg_mfe_pct": 7.3232,
         "avg_giveback_pct": 7.7131,
         "counts": {
-         "setups": 212,
+         "setups": 213,
          "fake_breaks": 0,
          "no_pullback": 13,
          "stopped_before_entry": 124,
@@ -3685,7 +3686,7 @@
          "wins": 0,
          "net_pct": -0.7073
         },
-        "buy_hold_pct": -47.2709
+        "buy_hold_pct": -53.6799
        },
        "returns_pct": [
         0.6554628851351355,
@@ -3928,18 +3929,24 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 10530.0,
-        "atr": 212.07262649,
-        "phase": "scan",
+        "last_bar": "2026-12-31 12:00",
+        "close": 10070.0,
+        "atr": 219.47576814,
+        "phase": "armed",
         "position": "flat",
-        "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
+        "neckline": 10970.0,
+        "stop": 9860.0,
+        "pattern_low_date": "2026-12-30 16:00",
+        "bottom_date": "2026-12-14 20:00",
+        "neckline_distance_pct": 8.9374,
+        "bars_left": 28,
+        "action": "구조 확인 — 종가 10,970 위 + 거래량 2배면 돌파 (남은 28봉)"
        }
       },
       "DOGE": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 35,
         "wins": 11,
@@ -3974,7 +3981,7 @@
          "wins": 0,
          "net_pct": -1.0372
         },
-        "buy_hold_pct": -47.4797
+        "buy_hold_pct": -49.92
        },
        "returns_pct": [
         -0.616347325,
@@ -4168,9 +4175,9 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 64.6,
-        "atr": 1.25067803,
+        "last_bar": "2026-12-31 12:00",
+        "close": 62.6,
+        "atr": 1.24190008,
         "phase": "scan",
         "position": "flat",
         "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
@@ -4187,15 +4194,15 @@
        "XRP"
       ],
       "stats": {
-       "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+       "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
        "days": 1099,
        "trades": 252,
        "wins": 87,
        "win_rate_pct": 34.5238,
-       "net_pct": 86.8532,
+       "net_pct": 85.789,
        "realized_net_pct": 86.8532,
-       "cagr_pct": 23.0753,
-       "max_drawdown_pct": -19.3737,
+       "cagr_pct": 22.842,
+       "max_drawdown_pct": -19.4791,
        "profit_factor": 1.5289,
        "avg_r": 0.2771,
        "avg_hold_bars": 24.369,
@@ -4204,7 +4211,7 @@
        "avg_mfe_pct": 7.5886,
        "avg_giveback_pct": 6.2142,
        "counts": {
-        "setups": 1057,
+        "setups": 1058,
         "fake_breaks": 0,
         "no_pullback": 55,
         "stopped_before_entry": 611,
@@ -4215,7 +4222,7 @@
         "2023": 0.0,
         "2024": 72.2519,
         "2025": 21.3427,
-        "2026": -10.603
+        "2026": -11.1122
        },
        "forward": {
         "trades": 23,
@@ -4477,7 +4484,22 @@
        -1.0357269870188364,
        0.08906725373134326
       ],
-      "open_positions": {},
+      "open_positions": {
+       "BTC": {
+        "entry": 68299000.0,
+        "entry_date": "2026-12-31 04:00",
+        "stop": 64200000.0,
+        "units": 0.04558507632258221,
+        "capped": false
+       },
+       "ETH": {
+        "entry": 2190000.0,
+        "entry_date": "2026-12-31 08:00",
+        "stop": 2051000.0,
+        "units": 1.3442678262321186,
+        "capped": false
+       }
+      },
       "forward_trades": [
        {
         "market": "XRP",
@@ -5055,7 +5077,7 @@
         "forward": true
        }
       ],
-      "equity_now": 18685322.7846
+      "equity_now": 18578895.4053
      },
      "label": "거래량 조건 없음 (돌파만)"
     },
@@ -5064,15 +5086,15 @@
       "BTC": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 43,
         "wins": 20,
         "win_rate_pct": 46.5116,
-        "net_pct": 28.4739,
+        "net_pct": 27.945,
         "realized_net_pct": 28.4838,
-        "cagr_pct": 8.6775,
-        "max_drawdown_pct": -5.0894,
+        "cagr_pct": 8.5287,
+        "max_drawdown_pct": -5.4802,
         "profit_factor": 3.192,
         "avg_r": 0.6094,
         "avg_hold_bars": 30.3023,
@@ -5092,14 +5114,14 @@
          "2023": 0.0,
          "2024": 13.4309,
          "2025": 3.677,
-         "2026": 9.2448
+         "2026": 8.7951
         },
         "forward": {
          "trades": 3,
          "wins": 0,
          "net_pct": -3.0517
         },
-        "buy_hold_pct": 20.5001
+        "buy_hold_pct": 15.9669
        },
        "returns_pct": [
         0.44763621003765625,
@@ -5351,9 +5373,9 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 68626000.0,
-        "atr": 1082447.28142334,
+        "last_bar": "2026-12-31 12:00",
+        "close": 66790000.0,
+        "atr": 1096208.11291033,
         "phase": "long",
         "position": "long",
         "entry": 68660313.0,
@@ -5362,8 +5384,8 @@
         "stop": 64200000.0,
         "stop0": 64200000.0,
         "neckline": 68299000.0,
-        "stop_distance_pct": -6.4495,
-        "unrealized_pct": -0.05,
+        "stop_distance_pct": -3.8778,
+        "unrealized_pct": -2.724,
         "stop_raises": 0,
         "action": "보유 — 저가가 64,200,000 아래로 내려오면 청산"
        }
@@ -5371,14 +5393,14 @@
       "ETH": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 40,
         "wins": 17,
         "win_rate_pct": 42.5,
-        "net_pct": 12.3868,
+        "net_pct": 12.0649,
         "realized_net_pct": 12.3947,
-        "cagr_pct": 3.9546,
+        "cagr_pct": 3.8556,
         "max_drawdown_pct": -5.9605,
         "profit_factor": 1.7523,
         "avg_r": 0.3038,
@@ -5399,14 +5421,14 @@
          "2023": 0.0,
          "2024": 9.4385,
          "2025": 4.5733,
-         "2026": -1.7971
+         "2026": -2.0784
         },
         "forward": {
          "trades": 4,
          "wins": 1,
          "net_pct": -2.8848
         },
-        "buy_hold_pct": -26.1132
+        "buy_hold_pct": -30.8824
        },
        "returns_pct": [
         -1.0423786957950065,
@@ -5680,9 +5702,9 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 2207000.0,
-        "atr": 38772.94477688,
+        "last_bar": "2026-12-31 12:00",
+        "close": 2162000.0,
+        "atr": 38258.57852808,
         "phase": "long",
         "position": "long",
         "entry": 2208103.5,
@@ -5691,8 +5713,8 @@
         "stop": 2051000.0,
         "stop0": 2051000.0,
         "neckline": 2190000.0,
-        "stop_distance_pct": -7.0684,
-        "unrealized_pct": -0.05,
+        "stop_distance_pct": -5.1341,
+        "unrealized_pct": -2.0879,
         "stop_raises": 0,
         "action": "보유 — 저가가 2,051,000 아래로 내려오면 청산"
        }
@@ -5700,7 +5722,7 @@
       "XRP": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 35,
         "wins": 13,
@@ -5735,7 +5757,7 @@
          "wins": 0,
          "net_pct": -2.8155
         },
-        "buy_hold_pct": 24.1877
+        "buy_hold_pct": 18.1925
        },
        "returns_pct": [
         1.1302128605725446,
@@ -5979,9 +6001,9 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 1032.0,
-        "atr": 16.3108251,
+        "last_bar": "2026-12-31 12:00",
+        "close": 1007.0,
+        "atr": 16.22874367,
         "phase": "scan",
         "position": "flat",
         "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
@@ -5990,7 +6012,7 @@
       "TRX": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 13,
         "wins": 6,
@@ -6025,7 +6047,7 @@
          "wins": 0,
          "net_pct": -2.0878
         },
-        "buy_hold_pct": 178.9855
+        "buy_hold_pct": 175.0
        },
        "returns_pct": [
         -0.8397727252211588,
@@ -6222,9 +6244,9 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
+        "last_bar": "2026-12-31 12:00",
         "close": 385.0,
-        "atr": 2.56778897,
+        "atr": 2.57943306,
         "phase": "scan",
         "position": "flat",
         "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
@@ -6233,7 +6255,7 @@
       "LINK": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 55,
         "wins": 19,
@@ -6250,7 +6272,7 @@
         "avg_mfe_pct": 7.462,
         "avg_giveback_pct": 8.512,
         "counts": {
-         "setups": 206,
+         "setups": 207,
          "fake_breaks": 36,
          "no_pullback": 0,
          "stopped_before_entry": 126,
@@ -6268,7 +6290,7 @@
          "wins": 1,
          "net_pct": 0.0624
         },
-        "buy_hold_pct": -47.2709
+        "buy_hold_pct": -53.6799
        },
        "returns_pct": [
         -0.10284736984755957,
@@ -6532,18 +6554,24 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 10530.0,
-        "atr": 212.07262649,
-        "phase": "scan",
+        "last_bar": "2026-12-31 12:00",
+        "close": 10070.0,
+        "atr": 219.47576814,
+        "phase": "armed",
         "position": "flat",
-        "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
+        "neckline": 10970.0,
+        "stop": 9860.0,
+        "pattern_low_date": "2026-12-30 16:00",
+        "bottom_date": "2026-12-14 20:00",
+        "neckline_distance_pct": 8.9374,
+        "bars_left": 28,
+        "action": "구조 확인 — 종가 10,970 위 + 거래량 2배면 돌파 (남은 28봉)"
        }
       },
       "DOGE": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 33,
         "wins": 14,
@@ -6578,7 +6606,7 @@
          "wins": 0,
          "net_pct": -1.0174
         },
-        "buy_hold_pct": -47.4797
+        "buy_hold_pct": -49.92
        },
        "returns_pct": [
         -0.6530706113774076,
@@ -6770,9 +6798,9 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 64.6,
-        "atr": 1.25067803,
+        "last_bar": "2026-12-31 12:00",
+        "close": 62.6,
+        "atr": 1.24190008,
         "phase": "scan",
         "position": "flat",
         "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
@@ -6789,14 +6817,14 @@
        "XRP"
       ],
       "stats": {
-       "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+       "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
        "days": 1099,
        "trades": 218,
        "wins": 88,
        "win_rate_pct": 40.367,
-       "net_pct": 85.933,
+       "net_pct": 84.6348,
        "realized_net_pct": 85.9603,
-       "cagr_pct": 22.8736,
+       "cagr_pct": 22.588,
        "max_drawdown_pct": -15.1375,
        "profit_factor": 1.7479,
        "avg_r": 0.3017,
@@ -6806,7 +6834,7 @@
        "avg_mfe_pct": 8.7296,
        "avg_giveback_pct": 7.2535,
        "counts": {
-        "setups": 1017,
+        "setups": 1018,
         "fake_breaks": 173,
         "no_pullback": 0,
         "stopped_before_entry": 637,
@@ -6817,7 +6845,7 @@
         "2023": 0.0,
         "2024": 59.6821,
         "2025": 19.7419,
-        "2026": -2.758
+        "2026": -3.4369
        },
        "forward": {
         "trades": 16,
@@ -7463,7 +7491,7 @@
         "forward": true
        }
       ],
-      "equity_now": 18593296.5697
+      "equity_now": 18463484.043
      },
      "label": "눌림 안 기다리고 돌파 봉 종가에 진입"
     }
@@ -7479,15 +7507,15 @@
     "BTC": {
      "bars": 6600,
      "stats": {
-      "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+      "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
       "days": 1099,
       "trades": 35,
       "wins": 15,
       "win_rate_pct": 42.8571,
-      "net_pct": 0.701,
+      "net_pct": 0.3486,
       "realized_net_pct": 0.701,
-      "cagr_pct": 0.2323,
-      "max_drawdown_pct": -6.0583,
+      "cagr_pct": 0.1156,
+      "max_drawdown_pct": -6.387,
       "profit_factor": 1.0596,
       "avg_r": 0.0237,
       "avg_hold_bars": 19.9143,
@@ -7507,14 +7535,14 @@
        "2023": 0.0,
        "2024": 2.0623,
        "2025": 3.2786,
-       "2026": -4.4659
+       "2026": -4.8002
       },
       "forward": {
        "trades": 4,
        "wins": 0,
        "net_pct": -4.0081
       },
-      "buy_hold_pct": 20.3228
+      "buy_hold_pct": 14.9661
      },
      "returns_pct": [
       -0.03732535481126847,
@@ -7783,40 +7811,35 @@
       }
      ],
      "signal": {
-      "last_bar": "2026-12-31 00:00",
-      "close": 51105.8,
-      "atr": 897.1870218,
-      "phase": "broken",
-      "position": "flat",
-      "neckline": 50686.0,
+      "last_bar": "2026-12-31 12:00",
+      "close": 49627.2,
+      "atr": 907.33919782,
+      "phase": "long",
+      "position": "long",
+      "entry": 50686.0,
+      "entry_date": "2026-12-31 08:00",
+      "units": 0.033281887923413626,
       "stop": 47660.3,
-      "pattern_low_date": "2026-12-30 04:00",
-      "bottom_date": "2026-12-16 16:00",
-      "neckline_distance_pct": -0.8214,
-      "bars_left": 12,
-      "breakout": {
-       "idx": 6599,
-       "date": "2026-12-31 00:00",
-       "vol_ratio": 2.6172,
-       "close": 51105.8
-      },
-      "units_if_fill": 0.03305020325875007,
-      "notional_pct_if_fill": 16.7518,
-      "action": "돌파 확인 — 50,686 에 지정가 매수 대기, 손절 47,660 (남은 12봉)"
+      "stop0": 47660.3,
+      "neckline": 50686.0,
+      "stop_distance_pct": -3.9634,
+      "unrealized_pct": -2.0889,
+      "stop_raises": 0,
+      "action": "보유 — 저가가 47,660 아래로 내려오면 청산"
      }
     },
     "ETH": {
      "bars": 6600,
      "stats": {
-      "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+      "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
       "days": 1099,
       "trades": 35,
       "wins": 12,
       "win_rate_pct": 34.2857,
-      "net_pct": -3.1026,
+      "net_pct": -3.2511,
       "realized_net_pct": -3.1026,
-      "cagr_pct": -1.0413,
-      "max_drawdown_pct": -7.6359,
+      "cagr_pct": -1.0917,
+      "max_drawdown_pct": -7.6552,
       "profit_factor": 0.8268,
       "avg_r": -0.0837,
       "avg_hold_bars": 19.2286,
@@ -7836,14 +7859,14 @@
        "2023": 0.0,
        "2024": 3.3727,
        "2025": -2.1846,
-       "2026": -4.1705
+       "2026": -4.3174
       },
       "forward": {
        "trades": 5,
        "wins": 0,
        "net_pct": -4.5055
       },
-      "buy_hold_pct": -26.2347
+      "buy_hold_pct": -31.4685
      },
      "returns_pct": [
       -1.0511887651991576,
@@ -8137,32 +8160,27 @@
       }
      ],
      "signal": {
-      "last_bar": "2026-12-31 00:00",
-      "close": 1644.39,
-      "atr": 31.64857056,
-      "phase": "broken",
-      "position": "flat",
-      "neckline": 1624.99,
+      "last_bar": "2026-12-31 12:00",
+      "close": 1609.01,
+      "atr": 31.03591569,
+      "phase": "long",
+      "position": "long",
+      "entry": 1624.99,
+      "entry_date": "2026-12-31 12:00",
+      "units": 0.9291148841321643,
       "stop": 1520.7,
-      "pattern_low_date": "2026-12-28 04:00",
-      "bottom_date": "2026-12-16 16:00",
-      "neckline_distance_pct": -1.1798,
-      "bars_left": 12,
-      "breakout": {
-       "idx": 6599,
-       "date": "2026-12-31 00:00",
-       "vol_ratio": 2.2863,
-       "close": 1644.39
-      },
-      "units_if_fill": 0.9588647041902391,
-      "notional_pct_if_fill": 15.5815,
-      "action": "돌파 확인 — 1,625 에 지정가 매수 대기, 손절 1,521 (남은 12봉)"
+      "stop0": 1520.7,
+      "neckline": 1624.99,
+      "stop_distance_pct": -5.4885,
+      "unrealized_pct": -0.9834,
+      "stop_raises": 0,
+      "action": "보유 — 저가가 1,521 아래로 내려오면 청산"
      }
     },
     "XRP": {
      "bars": 6600,
      "stats": {
-      "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+      "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
       "days": 1099,
       "trades": 25,
       "wins": 6,
@@ -8179,7 +8197,7 @@
       "avg_mfe_pct": 10.2207,
       "avg_giveback_pct": 7.5264,
       "counts": {
-       "setups": 211,
+       "setups": 212,
        "fake_breaks": 28,
        "no_pullback": 17,
        "stopped_before_entry": 133,
@@ -8197,7 +8215,7 @@
        "wins": 0,
        "net_pct": -2.7623
       },
-      "buy_hold_pct": 24.1246
+      "buy_hold_pct": 16.3147
      },
      "returns_pct": [
       -1.0489342339743573,
@@ -8456,18 +8474,24 @@
       }
      ],
      "signal": {
-      "last_bar": "2026-12-31 00:00",
-      "close": 0.7692,
-      "atr": 0.01329094,
-      "phase": "scan",
+      "last_bar": "2026-12-31 12:00",
+      "close": 0.7436,
+      "atr": 0.01347028,
+      "phase": "armed",
       "position": "flat",
-      "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
+      "neckline": 0.8326,
+      "stop": 0.7388,
+      "pattern_low_date": "2026-12-30 16:00",
+      "bottom_date": "2026-12-16 16:00",
+      "neckline_distance_pct": 11.9688,
+      "bars_left": 28,
+      "action": "구조 확인 — 종가 0.8326 위 + 거래량 2배면 돌파 (남은 28봉)"
      }
     },
     "TRX": {
      "bars": 6600,
      "stats": {
-      "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+      "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
       "days": 1099,
       "trades": 12,
       "wins": 2,
@@ -8502,7 +8526,7 @@
        "wins": 0,
        "net_pct": -2.1652
       },
-      "buy_hold_pct": 177.4671
+      "buy_hold_pct": 172.5524
      },
      "returns_pct": [
       -0.27190504339377924,
@@ -8698,9 +8722,9 @@
       }
      ],
      "signal": {
-      "last_bar": "2026-12-31 00:00",
-      "close": 0.28679,
-      "atr": 0.00128041,
+      "last_bar": "2026-12-31 12:00",
+      "close": 0.28618,
+      "atr": 0.00124871,
       "phase": "scan",
       "position": "flat",
       "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
@@ -8709,7 +8733,7 @@
     "LINK": {
      "bars": 6600,
      "stats": {
-      "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+      "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
       "days": 1099,
       "trades": 31,
       "wins": 8,
@@ -8726,7 +8750,7 @@
       "avg_mfe_pct": 8.2921,
       "avg_giveback_pct": 8.3177,
       "counts": {
-       "setups": 221,
+       "setups": 222,
        "fake_breaks": 48,
        "no_pullback": 18,
        "stopped_before_entry": 143,
@@ -8744,7 +8768,7 @@
        "wins": 0,
        "net_pct": -1.0415
       },
-      "buy_hold_pct": -47.3917
+      "buy_hold_pct": -54.2175
      },
      "returns_pct": [
       -0.10494402937576458,
@@ -8934,18 +8958,24 @@
       }
      ],
      "signal": {
-      "last_bar": "2026-12-31 00:00",
-      "close": 7.836,
-      "atr": 0.16891609,
-      "phase": "scan",
+      "last_bar": "2026-12-31 12:00",
+      "close": 7.474,
+      "atr": 0.17317606,
+      "phase": "armed",
       "position": "flat",
-      "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
+      "neckline": 8.117,
+      "stop": 7.294,
+      "pattern_low_date": "2026-12-30 16:00",
+      "bottom_date": "2026-12-16 16:00",
+      "neckline_distance_pct": 8.6032,
+      "bars_left": 28,
+      "action": "구조 확인 — 종가 8.117 위 + 거래량 2배면 돌파 (남은 28봉)"
      }
     },
     "DOGE": {
      "bars": 6600,
      "stats": {
-      "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+      "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
       "days": 1099,
       "trades": 20,
       "wins": 2,
@@ -8980,7 +9010,7 @@
        "wins": 0,
        "net_pct": -3.5646
       },
-      "buy_hold_pct": -47.6486
+      "buy_hold_pct": -50.2461
      },
      "returns_pct": [
       -0.974582213897513,
@@ -9234,9 +9264,9 @@
       }
      ],
      "signal": {
-      "last_bar": "2026-12-31 00:00",
-      "close": 0.04809,
-      "atr": 0.00098963,
+      "last_bar": "2026-12-31 12:00",
+      "close": 0.04649,
+      "atr": 0.00098201,
       "phase": "scan",
       "position": "flat",
       "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
@@ -9253,15 +9283,15 @@
      "XRP"
     ],
     "stats": {
-     "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+     "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
      "days": 1099,
      "trades": 157,
      "wins": 45,
      "win_rate_pct": 28.6624,
-     "net_pct": -7.2983,
+     "net_pct": -7.7648,
      "realized_net_pct": -7.2983,
-     "cagr_pct": -2.4855,
-     "max_drawdown_pct": -19.7691,
+     "cagr_pct": -2.6487,
+     "max_drawdown_pct": -20.1204,
      "profit_factor": 0.8964,
      "avg_r": -0.0383,
      "avg_hold_bars": 18.6943,
@@ -9270,7 +9300,7 @@
      "avg_mfe_pct": 6.3799,
      "avg_giveback_pct": 6.2272,
      "counts": {
-      "setups": 1292,
+      "setups": 1294,
       "fake_breaks": 260,
       "no_pullback": 107,
       "stopped_before_entry": 817,
@@ -9281,7 +9311,7 @@
       "2023": 0.0,
       "2024": 13.6222,
       "2025": -5.0634,
-      "2026": -14.0609
+      "2026": -14.4933
      },
      "forward": {
       "trades": 19,
@@ -9448,7 +9478,22 @@
      -0.06085810453644616,
      -0.48111233075221105
     ],
-    "open_positions": {},
+    "open_positions": {
+     "BTC": {
+      "entry": 50686.0,
+      "entry_date": "2026-12-31 08:00",
+      "stop": 47660.3,
+      "units": 0.0306380933288422,
+      "capped": false
+     },
+     "ETH": {
+      "entry": 1624.99,
+      "entry_date": "2026-12-31 12:00",
+      "stop": 1520.7,
+      "units": 0.8888836799796509,
+      "capped": false
+     }
+    },
     "forward_trades": [
      {
       "market": "ETH",
@@ -9926,7 +9971,7 @@
       "forward": true
      }
     ],
-    "equity_now": 9270.1679
+    "equity_now": 9223.5239
    },
    "variants": {
     "no_vol": {
@@ -9934,15 +9979,15 @@
       "BTC": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 66,
         "wins": 24,
         "win_rate_pct": 36.3636,
-        "net_pct": -0.5934,
+        "net_pct": -0.9413,
         "realized_net_pct": -0.5934,
-        "cagr_pct": -0.1975,
-        "max_drawdown_pct": -8.237,
+        "cagr_pct": -0.3136,
+        "max_drawdown_pct": -8.5581,
         "profit_factor": 0.9783,
         "avg_r": -0.0029,
         "avg_hold_bars": 17.9394,
@@ -9962,14 +10007,14 @@
          "2023": 0.0,
          "2024": 2.3262,
          "2025": 4.768,
-         "2026": -7.2745
+         "2026": -7.5989
         },
         "forward": {
          "trades": 5,
          "wins": 0,
          "net_pct": -4.1243
         },
-        "buy_hold_pct": 20.3228
+        "buy_hold_pct": 14.9661
        },
        "returns_pct": [
         -0.03732535481126847,
@@ -10294,39 +10339,34 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 51105.8,
-        "atr": 897.1870218,
-        "phase": "broken",
-        "position": "flat",
-        "neckline": 50686.0,
+        "last_bar": "2026-12-31 12:00",
+        "close": 49627.2,
+        "atr": 907.33919782,
+        "phase": "long",
+        "position": "long",
+        "entry": 50686.0,
+        "entry_date": "2026-12-31 08:00",
+        "units": 0.03285407394881911,
         "stop": 47660.3,
-        "pattern_low_date": "2026-12-30 04:00",
-        "bottom_date": "2026-12-16 16:00",
-        "neckline_distance_pct": -0.8214,
-        "bars_left": 12,
-        "breakout": {
-         "idx": 6599,
-         "date": "2026-12-31 00:00",
-         "vol_ratio": 2.6172,
-         "close": 51105.8
-        },
-        "units_if_fill": 0.03305020325875007,
-        "notional_pct_if_fill": 16.7518,
-        "action": "돌파 확인 — 50,686 에 지정가 매수 대기, 손절 47,660 (남은 12봉)"
+        "stop0": 47660.3,
+        "neckline": 50686.0,
+        "stop_distance_pct": -3.9634,
+        "unrealized_pct": -2.0889,
+        "stop_raises": 0,
+        "action": "보유 — 저가가 47,660 아래로 내려오면 청산"
        }
       },
       "ETH": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 56,
         "wins": 14,
         "win_rate_pct": 25.0,
-        "net_pct": -11.8308,
+        "net_pct": -11.9659,
         "realized_net_pct": -11.8308,
-        "cagr_pct": -4.0956,
+        "cagr_pct": -4.1444,
         "max_drawdown_pct": -15.0403,
         "profit_factor": 0.5264,
         "avg_r": -0.2209,
@@ -10347,14 +10387,14 @@
          "2023": 0.0,
          "2024": -4.3873,
          "2025": -2.4002,
-         "2026": -5.5173
+         "2026": -5.662
         },
         "forward": {
          "trades": 7,
          "wins": 1,
          "net_pct": -5.5387
         },
-        "buy_hold_pct": -26.2347
+        "buy_hold_pct": -31.4685
        },
        "returns_pct": [
         -1.0511887651991576,
@@ -10719,32 +10759,27 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 1644.39,
-        "atr": 31.64857056,
-        "phase": "broken",
-        "position": "flat",
-        "neckline": 1624.99,
+        "last_bar": "2026-12-31 12:00",
+        "close": 1609.01,
+        "atr": 31.03591569,
+        "phase": "long",
+        "position": "long",
+        "entry": 1624.99,
+        "entry_date": "2026-12-31 12:00",
+        "units": 0.8454232995704798,
         "stop": 1520.7,
-        "pattern_low_date": "2026-12-28 04:00",
-        "bottom_date": "2026-12-16 16:00",
-        "neckline_distance_pct": -1.1798,
-        "bars_left": 12,
-        "breakout": {
-         "idx": 6599,
-         "date": "2026-12-31 00:00",
-         "vol_ratio": 2.2863,
-         "close": 1644.39
-        },
-        "units_if_fill": 0.9588647041902391,
-        "notional_pct_if_fill": 15.5815,
-        "action": "돌파 확인 — 1,625 에 지정가 매수 대기, 손절 1,521 (남은 12봉)"
+        "stop0": 1520.7,
+        "neckline": 1624.99,
+        "stop_distance_pct": -5.4885,
+        "unrealized_pct": -0.9834,
+        "stop_raises": 0,
+        "action": "보유 — 저가가 1,521 아래로 내려오면 청산"
        }
       },
       "XRP": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 41,
         "wins": 15,
@@ -10761,7 +10796,7 @@
         "avg_mfe_pct": 12.0013,
         "avg_giveback_pct": 7.8657,
         "counts": {
-         "setups": 211,
+         "setups": 212,
          "fake_breaks": 0,
          "no_pullback": 10,
          "stopped_before_entry": 132,
@@ -10779,7 +10814,7 @@
          "wins": 0,
          "net_pct": -5.0765
         },
-        "buy_hold_pct": 24.1246
+        "buy_hold_pct": 16.3147
        },
        "returns_pct": [
         0.3919315112179518,
@@ -11129,18 +11164,24 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 0.7692,
-        "atr": 0.01329094,
-        "phase": "scan",
+        "last_bar": "2026-12-31 12:00",
+        "close": 0.7436,
+        "atr": 0.01347028,
+        "phase": "armed",
         "position": "flat",
-        "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
+        "neckline": 0.8326,
+        "stop": 0.7388,
+        "pattern_low_date": "2026-12-30 16:00",
+        "bottom_date": "2026-12-16 16:00",
+        "neckline_distance_pct": 11.9688,
+        "bars_left": 28,
+        "action": "구조 확인 — 종가 0.8326 위 + 거래량 2배면 돌파 (남은 28봉)"
        }
       },
       "TRX": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 53,
         "wins": 21,
@@ -11175,7 +11216,7 @@
          "wins": 1,
          "net_pct": -4.8757
         },
-        "buy_hold_pct": 177.4671
+        "buy_hold_pct": 172.5524
        },
        "returns_pct": [
         1.995985550458719,
@@ -11537,9 +11578,9 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 0.28679,
-        "atr": 0.00128041,
+        "last_bar": "2026-12-31 12:00",
+        "close": 0.28618,
+        "atr": 0.00124871,
         "phase": "scan",
         "position": "flat",
         "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
@@ -11548,7 +11589,7 @@
       "LINK": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 55,
         "wins": 18,
@@ -11565,7 +11606,7 @@
         "avg_mfe_pct": 7.8401,
         "avg_giveback_pct": 7.6454,
         "counts": {
-         "setups": 218,
+         "setups": 219,
          "fake_breaks": 0,
          "no_pullback": 14,
          "stopped_before_entry": 134,
@@ -11583,7 +11624,7 @@
          "wins": 0,
          "net_pct": -2.5021
         },
-        "buy_hold_pct": -47.3917
+        "buy_hold_pct": -54.2175
        },
        "returns_pct": [
         -0.10494402937576458,
@@ -11847,18 +11888,24 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 7.836,
-        "atr": 0.16891609,
-        "phase": "scan",
+        "last_bar": "2026-12-31 12:00",
+        "close": 7.474,
+        "atr": 0.17317606,
+        "phase": "armed",
         "position": "flat",
-        "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
+        "neckline": 8.117,
+        "stop": 7.294,
+        "pattern_low_date": "2026-12-30 16:00",
+        "bottom_date": "2026-12-16 16:00",
+        "neckline_distance_pct": 8.6032,
+        "bars_left": 28,
+        "action": "구조 확인 — 종가 8.117 위 + 거래량 2배면 돌파 (남은 28봉)"
        }
       },
       "DOGE": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 49,
         "wins": 12,
@@ -11893,7 +11940,7 @@
          "wins": 0,
          "net_pct": -5.209
         },
-        "buy_hold_pct": -47.6486
+        "buy_hold_pct": -50.2461
        },
        "returns_pct": [
         -0.974582213897513,
@@ -12251,9 +12298,9 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 0.04809,
-        "atr": 0.00098963,
+        "last_bar": "2026-12-31 12:00",
+        "close": 0.04649,
+        "atr": 0.00098201,
         "phase": "scan",
         "position": "flat",
         "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
@@ -12270,15 +12317,15 @@
        "XRP"
       ],
       "stats": {
-       "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+       "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
        "days": 1099,
        "trades": 311,
        "wins": 100,
        "win_rate_pct": 32.1543,
-       "net_pct": 12.161,
+       "net_pct": 11.5966,
        "realized_net_pct": 12.161,
-       "cagr_pct": 3.8851,
-       "max_drawdown_pct": -26.2304,
+       "cagr_pct": 3.7113,
+       "max_drawdown_pct": -26.4048,
        "profit_factor": 1.0785,
        "avg_r": 0.0492,
        "avg_hold_bars": 19.2315,
@@ -12287,7 +12334,7 @@
        "avg_mfe_pct": 6.1471,
        "avg_giveback_pct": 5.7643,
        "counts": {
-        "setups": 1296,
+        "setups": 1298,
         "fake_breaks": 0,
         "no_pullback": 71,
         "stopped_before_entry": 753,
@@ -12298,7 +12345,7 @@
         "2023": 0.0,
         "2024": 26.9179,
         "2025": 11.5197,
-        "2026": -20.7558
+        "2026": -21.1545
        },
        "forward": {
         "trades": 33,
@@ -12619,7 +12666,22 @@
        -0.48111233075221116,
        0.026893571888840735
       ],
-      "open_positions": {},
+      "open_positions": {
+       "BTC": {
+        "entry": 50686.0,
+        "entry_date": "2026-12-31 08:00",
+        "stop": 47660.3,
+        "units": 0.03706943314662925,
+        "capped": false
+       },
+       "ETH": {
+        "entry": 1624.99,
+        "entry_date": "2026-12-31 12:00",
+        "stop": 1520.7,
+        "units": 1.0754720862187752,
+        "capped": false
+       }
+      },
       "forward_trades": [
        {
         "market": "XRP",
@@ -13447,7 +13509,7 @@
         "forward": true
        }
       ],
-      "equity_now": 11216.0984
+      "equity_now": 11159.6632
      },
      "label": "거래량 조건 없음 (돌파만)"
     },
@@ -13456,15 +13518,15 @@
       "BTC": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 49,
         "wins": 22,
         "win_rate_pct": 44.898,
-        "net_pct": 3.805,
+        "net_pct": 3.3628,
         "realized_net_pct": 3.8127,
-        "cagr_pct": 1.248,
-        "max_drawdown_pct": -5.0254,
+        "cagr_pct": 1.1045,
+        "max_drawdown_pct": -5.43,
         "profit_factor": 1.2623,
         "avg_r": 0.0796,
         "avg_hold_bars": 23.5918,
@@ -13484,14 +13546,14 @@
          "2023": 0.0,
          "2024": 6.9565,
          "2025": 1.2343,
-         "2026": -4.1299
+         "2026": -4.5383
         },
         "forward": {
          "trades": 4,
          "wins": 0,
          "net_pct": -3.9861
         },
-        "buy_hold_pct": 20.3228
+        "buy_hold_pct": 14.9661
        },
        "returns_pct": [
         -1.0193944955429013,
@@ -13774,9 +13836,9 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 51105.8,
-        "atr": 897.1870218,
+        "last_bar": "2026-12-31 12:00",
+        "close": 49627.2,
+        "atr": 907.33919782,
         "phase": "long",
         "position": "long",
         "entry": 51131.3529,
@@ -13785,8 +13847,8 @@
         "stop": 47660.3,
         "stop0": 47660.3,
         "neckline": 50686.0,
-        "stop_distance_pct": -6.7419,
-        "unrealized_pct": -0.05,
+        "stop_distance_pct": -3.9634,
+        "unrealized_pct": -2.9417,
         "stop_raises": 0,
         "action": "보유 — 저가가 47,660 아래로 내려오면 청산"
        }
@@ -13794,15 +13856,15 @@
       "ETH": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 47,
         "wins": 22,
         "win_rate_pct": 46.8085,
-        "net_pct": 2.9188,
+        "net_pct": 2.6263,
         "realized_net_pct": 2.9256,
-        "cagr_pct": 0.9601,
-        "max_drawdown_pct": -6.3612,
+        "cagr_pct": 0.8647,
+        "max_drawdown_pct": -6.5187,
         "profit_factor": 1.1551,
         "avg_r": 0.0664,
         "avg_hold_bars": 24.5745,
@@ -13822,14 +13884,14 @@
          "2023": 0.0,
          "2024": 5.5378,
          "2025": 2.3856,
-         "2026": -4.7537
+         "2026": -5.0244
         },
         "forward": {
          "trades": 5,
          "wins": 0,
          "net_pct": -4.4797
         },
-        "buy_hold_pct": -26.2347
+        "buy_hold_pct": -31.4685
        },
        "returns_pct": [
         -1.0263094198019858,
@@ -14135,9 +14197,9 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 1644.39,
-        "atr": 31.64857056,
+        "last_bar": "2026-12-31 12:00",
+        "close": 1609.01,
+        "atr": 31.03591569,
         "phase": "long",
         "position": "long",
         "entry": 1645.212195,
@@ -14146,8 +14208,8 @@
         "stop": 1520.7,
         "stop0": 1520.7,
         "neckline": 1624.99,
-        "stop_distance_pct": -7.5219,
-        "unrealized_pct": -0.05,
+        "stop_distance_pct": -5.4885,
+        "unrealized_pct": -2.2005,
         "stop_raises": 0,
         "action": "보유 — 저가가 1,521 아래로 내려오면 청산"
        }
@@ -14155,7 +14217,7 @@
       "XRP": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 43,
         "wins": 13,
@@ -14172,7 +14234,7 @@
         "avg_mfe_pct": 11.6814,
         "avg_giveback_pct": 9.0482,
         "counts": {
-         "setups": 206,
+         "setups": 207,
          "fake_breaks": 28,
          "no_pullback": 0,
          "stopped_before_entry": 130,
@@ -14190,7 +14252,7 @@
          "wins": 0,
          "net_pct": -3.0668
         },
-        "buy_hold_pct": 24.1246
+        "buy_hold_pct": 16.3147
        },
        "returns_pct": [
         -1.0241355092241393,
@@ -14467,18 +14529,24 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 0.7692,
-        "atr": 0.01329094,
-        "phase": "scan",
+        "last_bar": "2026-12-31 12:00",
+        "close": 0.7436,
+        "atr": 0.01347028,
+        "phase": "armed",
         "position": "flat",
-        "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
+        "neckline": 0.8326,
+        "stop": 0.7388,
+        "pattern_low_date": "2026-12-30 16:00",
+        "bottom_date": "2026-12-16 16:00",
+        "neckline_distance_pct": 11.9688,
+        "bars_left": 28,
+        "action": "구조 확인 — 종가 0.8326 위 + 거래량 2배면 돌파 (남은 28봉)"
        }
       },
       "TRX": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 35,
         "wins": 14,
@@ -14513,7 +14581,7 @@
          "wins": 0,
          "net_pct": -1.6612
         },
-        "buy_hold_pct": 177.4671
+        "buy_hold_pct": 172.5524
        },
        "returns_pct": [
         1.3145036856691341,
@@ -14757,9 +14825,9 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 0.28679,
-        "atr": 0.00128041,
+        "last_bar": "2026-12-31 12:00",
+        "close": 0.28618,
+        "atr": 0.00124871,
         "phase": "scan",
         "position": "flat",
         "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
@@ -14768,7 +14836,7 @@
       "LINK": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 45,
         "wins": 15,
@@ -14785,7 +14853,7 @@
         "avg_mfe_pct": 8.9985,
         "avg_giveback_pct": 8.8697,
         "counts": {
-         "setups": 211,
+         "setups": 212,
          "fake_breaks": 42,
          "no_pullback": 0,
          "stopped_before_entry": 138,
@@ -14803,7 +14871,7 @@
          "wins": 0,
          "net_pct": -1.021
         },
-        "buy_hold_pct": -47.3917
+        "buy_hold_pct": -54.2175
        },
        "returns_pct": [
         -0.14425847598124078,
@@ -15007,18 +15075,24 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 7.836,
-        "atr": 0.16891609,
-        "phase": "scan",
+        "last_bar": "2026-12-31 12:00",
+        "close": 7.474,
+        "atr": 0.17317606,
+        "phase": "armed",
         "position": "flat",
-        "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
+        "neckline": 8.117,
+        "stop": 7.294,
+        "pattern_low_date": "2026-12-30 16:00",
+        "bottom_date": "2026-12-16 16:00",
+        "neckline_distance_pct": 8.6032,
+        "bars_left": 28,
+        "action": "구조 확인 — 종가 8.117 위 + 거래량 2배면 돌파 (남은 28봉)"
        }
       },
       "DOGE": {
        "bars": 6600,
        "stats": {
-        "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+        "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
         "days": 1099,
         "trades": 35,
         "wins": 15,
@@ -15053,7 +15127,7 @@
          "wins": 0,
          "net_pct": -4.524
         },
-        "buy_hold_pct": -47.6486
+        "buy_hold_pct": -50.2461
        },
        "returns_pct": [
         -0.9776811017728281,
@@ -15347,9 +15421,9 @@
         }
        ],
        "signal": {
-        "last_bar": "2026-12-31 00:00",
-        "close": 0.04809,
-        "atr": 0.00098963,
+        "last_bar": "2026-12-31 12:00",
+        "close": 0.04649,
+        "atr": 0.00098201,
         "phase": "scan",
         "position": "flat",
         "action": "대기 — 하락추세 뒤 저점 유지 구조 없음"
@@ -15366,15 +15440,15 @@
        "XRP"
       ],
       "stats": {
-       "period": "2023-12-27 04:00 ~ 2026-12-31 00:00",
+       "period": "2023-12-27 16:00 ~ 2026-12-31 12:00",
        "days": 1099,
        "trades": 253,
        "wins": 100,
        "win_rate_pct": 39.5257,
-       "net_pct": 29.5974,
+       "net_pct": 28.677,
        "realized_net_pct": 29.6155,
-       "cagr_pct": 8.9922,
-       "max_drawdown_pct": -20.7506,
+       "cagr_pct": 8.7345,
+       "max_drawdown_pct": -21.2736,
        "profit_factor": 1.2582,
        "avg_r": 0.1112,
        "avg_hold_bars": 24.087,
@@ -15383,7 +15457,7 @@
        "avg_mfe_pct": 8.1613,
        "avg_giveback_pct": 7.2518,
        "counts": {
-        "setups": 1248,
+        "setups": 1250,
         "fake_breaks": 242,
         "no_pullback": 0,
         "stopped_before_entry": 792,
@@ -15394,7 +15468,7 @@
         "2023": 0.0,
         "2024": 42.4311,
         "2025": 3.07,
-        "2026": -11.7206
+        "2026": -12.3476
        },
        "forward": {
         "trades": 22,
@@ -16225,7 +16299,7 @@
         "forward": true
        }
       ],
-      "equity_now": 12959.7441
+      "equity_now": 12867.7003
      },
      "label": "눌림 안 기다리고 돌파 봉 종가에 진입"
     }
@@ -16237,36 +16311,39 @@
   "ok": true,
   "markets": 12,
   "upbit": {
-   "portfolio_net_pct": 96.3403,
-   "cagr_pct": 25.1164,
-   "max_drawdown_pct": -13.0898,
+   "portfolio_net_pct": 95.222,
+   "cagr_pct": 24.8793,
+   "max_drawdown_pct": -13.2034,
    "trades": 150,
    "win_rate_pct": 34.0,
    "profit_factor": 2.0721,
    "phases": {
-    "BTC": "broken",
-    "ETH": "broken",
+    "BTC": "long",
+    "ETH": "long",
     "XRP": "scan",
     "TRX": "scan",
-    "LINK": "scan",
+    "LINK": "armed",
     "DOGE": "scan"
    },
-   "open": [],
+   "open": [
+    "BTC",
+    "ETH"
+   ],
    "forward_trades": 14,
    "forward_net_pct": -9.7773,
    "variants": {
     "no_vol": {
-     "portfolio_net_pct": 86.8532,
-     "cagr_pct": 23.0753,
-     "max_drawdown_pct": -19.3737,
+     "portfolio_net_pct": 85.789,
+     "cagr_pct": 22.842,
+     "max_drawdown_pct": -19.4791,
      "trades": 252,
      "win_rate_pct": 34.5238,
      "forward_trades": 23,
      "forward_net_pct": -15.3451
     },
     "break_entry": {
-     "portfolio_net_pct": 85.933,
-     "cagr_pct": 22.8736,
+     "portfolio_net_pct": 84.6348,
+     "cagr_pct": 22.588,
      "max_drawdown_pct": -15.1375,
      "trades": 218,
      "win_rate_pct": 40.367,
@@ -16276,37 +16353,40 @@
    }
   },
   "okx": {
-   "portfolio_net_pct": -7.2983,
-   "cagr_pct": -2.4855,
-   "max_drawdown_pct": -19.7691,
+   "portfolio_net_pct": -7.7648,
+   "cagr_pct": -2.6487,
+   "max_drawdown_pct": -20.1204,
    "trades": 157,
    "win_rate_pct": 28.6624,
    "profit_factor": 0.8964,
    "phases": {
-    "BTC": "broken",
-    "ETH": "broken",
-    "XRP": "scan",
+    "BTC": "long",
+    "ETH": "long",
+    "XRP": "armed",
     "TRX": "scan",
-    "LINK": "scan",
+    "LINK": "armed",
     "DOGE": "scan"
    },
-   "open": [],
+   "open": [
+    "BTC",
+    "ETH"
+   ],
    "forward_trades": 19,
    "forward_net_pct": -13.7259,
    "variants": {
     "no_vol": {
-     "portfolio_net_pct": 12.161,
-     "cagr_pct": 3.8851,
-     "max_drawdown_pct": -26.2304,
+     "portfolio_net_pct": 11.5966,
+     "cagr_pct": 3.7113,
+     "max_drawdown_pct": -26.4048,
      "trades": 311,
      "win_rate_pct": 32.1543,
      "forward_trades": 33,
      "forward_net_pct": -18.8302
     },
     "break_entry": {
-     "portfolio_net_pct": 29.5974,
-     "cagr_pct": 8.9922,
-     "max_drawdown_pct": -20.7506,
+     "portfolio_net_pct": 28.677,
+     "cagr_pct": 8.7345,
+     "max_drawdown_pct": -21.2736,
      "trades": 253,
      "win_rate_pct": 39.5257,
      "forward_trades": 22,
