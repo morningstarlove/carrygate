@@ -1,7 +1,7 @@
 {
  "schema": "carrygate-trendline/1",
- "date": "2026-12-31",
- "generated_at_kst": "2026-12-31 15:48",
+ "date": "2027-01-01",
+ "generated_at_kst": "2027-01-01 16:16",
  "rules": {
   "forward_from": "2026-11-19",
   "primary": [
@@ -120,10 +120,10 @@
     "forward_trades": [],
     "stats": {
      "trades": 32,
-     "win_rate_pct": 25.0,
-     "profit_factor": 0.34,
-     "net_pct": -99.97,
-     "avg_pct": -3.12,
+     "win_rate_pct": 21.88,
+     "profit_factor": 0.33,
+     "net_pct": -104.55,
+     "avg_pct": -3.27,
      "forward": {
       "trades": 0,
       "wins": 0,
@@ -137,7 +137,19 @@
    "variants": {
     "소_base": {
      "portfolio": {
-      "forward_trades": [],
+      "forward_trades": [
+       {
+        "market": "XRP",
+        "entry_date": "2026-12-29",
+        "exit_date": "2026-12-31",
+        "entry": 1042.0,
+        "exit": 1001.0,
+        "why": "stop",
+        "days": 3,
+        "pnl": -4.1347,
+        "r_multiple": -0.98
+       }
+      ],
       "stats": {
        "trades": 44,
        "win_rate_pct": 45.45,
@@ -145,45 +157,29 @@
        "net_pct": 48.57,
        "avg_pct": 1.1,
        "forward": {
-        "trades": 0,
+        "trades": 1,
         "wins": 0,
-        "net_pct": 0,
-        "avg_pct": null,
-        "profit_factor": null
+        "net_pct": -4.13,
+        "avg_pct": -4.13,
+        "profit_factor": 0.0
        }
       },
       "open": [
        {
         "market": "TRX",
         "entry_date": "2026-12-29",
-        "exit_date": "2026-12-30",
+        "exit_date": "2026-12-31",
         "entry": 384.0,
         "why": "open",
-        "days": 2,
-        "r_multiple": 0.54,
-        "mark": 386.0,
-        "pnl_now": 0.3208,
+        "days": 3,
+        "r_multiple": 0.99,
+        "mark": 387.0,
+        "pnl_now": 0.5813,
         "forward": true,
-        "lower": 385.2941,
-        "mid": 396.0294,
-        "upper": 406.7647,
-        "bars_left": 9
-       },
-       {
-        "market": "XRP",
-        "entry_date": "2026-12-29",
-        "exit_date": "2026-12-30",
-        "entry": 1042.0,
-        "why": "open",
-        "days": 2,
-        "r_multiple": -0.6,
-        "mark": 1018.0,
-        "pnl_now": -2.5033,
-        "forward": true,
-        "lower": 1027.3333,
-        "mid": 1154.8333,
-        "upper": 1282.3333,
-        "bars_left": 10
+        "lower": 386.7059,
+        "mid": 397.4412,
+        "upper": 408.1765,
+        "bars_left": 8
        }
       ]
      }
@@ -207,7 +203,7 @@
        "trades": 18,
        "win_rate_pct": 22.22,
        "profit_factor": 1.12,
-       "net_pct": 10.92,
+       "net_pct": 11.03,
        "avg_pct": 0.61,
        "forward": {
         "trades": 1,
@@ -224,11 +220,11 @@
      "portfolio": {
       "forward_trades": [],
       "stats": {
-       "trades": 34,
-       "win_rate_pct": 32.35,
-       "profit_factor": 0.49,
-       "net_pct": -77.4,
-       "avg_pct": -2.28,
+       "trades": 33,
+       "win_rate_pct": 27.27,
+       "profit_factor": 0.36,
+       "net_pct": -98.69,
+       "avg_pct": -2.99,
        "forward": {
         "trades": 0,
         "wins": 0,
@@ -246,9 +242,9 @@
       "stats": {
        "trades": 17,
        "win_rate_pct": 17.65,
-       "profit_factor": 0.27,
-       "net_pct": -39.93,
-       "avg_pct": -2.35,
+       "profit_factor": 0.22,
+       "net_pct": -42.49,
+       "avg_pct": -2.5,
        "forward": {
         "trades": 0,
         "wins": 0,
@@ -263,70 +259,70 @@
    },
    "markets": {
     "BTC": {
-     "bar_date": "2026-12-30",
-     "close": 67248000.0,
+     "bar_date": "2026-12-31",
+     "close": 66748000.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-10-02",
       "p2": "2026-11-04",
-      "roof": 94328000.0,
-      "floor": 87068000.0
+      "roof": 94066000.0,
+      "floor": 86806000.0
      }
     },
     "DOGE": {
-     "bar_date": "2026-12-30",
-     "close": 63.3,
+     "bar_date": "2026-12-31",
+     "close": 62.4,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-09-22",
       "p2": "2026-12-22",
-      "roof": 64.5615,
-      "floor": 37.9923
+      "roof": 63.7692,
+      "floor": 37.2
      }
     },
     "ETH": {
-     "bar_date": "2026-12-30",
-     "close": 2145000.0,
+     "bar_date": "2026-12-31",
+     "close": 2163000.0,
      "signal": false,
      "up": null,
      "down": null
     },
     "LINK": {
-     "bar_date": "2026-12-30",
-     "close": 10270.0,
+     "bar_date": "2026-12-31",
+     "close": 10010.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-09-29",
       "p2": "2026-12-19",
-      "roof": 9550.8642,
-      "floor": 5988.5185
+      "roof": 9421.8519,
+      "floor": 5859.5062
      }
     },
     "TRX": {
-     "bar_date": "2026-12-30",
-     "close": 386.0,
+     "bar_date": "2026-12-31",
+     "close": 387.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-10-29",
       "p2": "2026-12-16",
-      "roof": 352.5833,
-      "floor": 258.5
+      "roof": 350.125,
+      "floor": 256.0417
      }
     },
     "XRP": {
-     "bar_date": "2026-12-30",
-     "close": 1018.0,
+     "bar_date": "2026-12-31",
+     "close": 1001.0,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-09-23",
       "p2": "2026-11-04",
-      "roof": 1236.6667,
-      "floor": 976.1905
+      "roof": 1226.6429,
+      "floor": 966.1667
      }
     }
    },
@@ -352,9 +348,9 @@
     "stats": {
      "trades": 34,
      "win_rate_pct": 20.59,
-     "profit_factor": 0.26,
-     "net_pct": -151.48,
-     "avg_pct": -4.46,
+     "profit_factor": 0.25,
+     "net_pct": -159.64,
+     "avg_pct": -4.7,
      "forward": {
       "trades": 1,
       "wins": 0,
@@ -368,7 +364,19 @@
    "variants": {
     "소_base": {
      "portfolio": {
-      "forward_trades": [],
+      "forward_trades": [
+       {
+        "market": "TRX",
+        "entry_date": "2026-12-30",
+        "exit_date": "2026-12-31",
+        "entry": 0.2863,
+        "exit": 0.2862,
+        "why": "stop",
+        "days": 2,
+        "pnl": -0.2175,
+        "r_multiple": -2.52
+       }
+      ],
       "stats": {
        "trades": 55,
        "win_rate_pct": 32.73,
@@ -376,31 +384,14 @@
        "net_pct": -3.4,
        "avg_pct": -0.06,
        "forward": {
-        "trades": 0,
+        "trades": 1,
         "wins": 0,
-        "net_pct": 0,
-        "avg_pct": null,
-        "profit_factor": null
+        "net_pct": -0.22,
+        "avg_pct": -0.22,
+        "profit_factor": 0.0
        }
       },
-      "open": [
-       {
-        "market": "TRX",
-        "entry_date": "2026-12-30",
-        "exit_date": "2026-12-30",
-        "entry": 0.2863,
-        "why": "open",
-        "days": 1,
-        "r_multiple": -0.66,
-        "mark": 0.2867,
-        "pnl_now": -0.0568,
-        "forward": true,
-        "lower": 0.2875,
-        "mid": 0.2947,
-        "upper": 0.302,
-        "bars_left": 9
-       }
-      ]
+      "open": []
      }
     },
     "대_base": {
@@ -433,8 +424,8 @@
        "trades": 14,
        "win_rate_pct": 14.29,
        "profit_factor": 0.11,
-       "net_pct": -119.96,
-       "avg_pct": -8.57,
+       "net_pct": -118.08,
+       "avg_pct": -8.43,
        "forward": {
         "trades": 2,
         "wins": 0,
@@ -464,9 +455,9 @@
       "stats": {
        "trades": 39,
        "win_rate_pct": 28.21,
-       "profit_factor": 0.46,
-       "net_pct": -118.02,
-       "avg_pct": -3.03,
+       "profit_factor": 0.41,
+       "net_pct": -128.38,
+       "avg_pct": -3.29,
        "forward": {
         "trades": 1,
         "wins": 0,
@@ -501,60 +492,60 @@
    },
    "markets": {
     "BTC": {
-     "bar_date": "2026-12-30",
-     "close": 49975.4,
+     "bar_date": "2026-12-31",
+     "close": 49353.5,
      "signal": false,
      "up": null,
      "down": null
     },
     "DOGE": {
-     "bar_date": "2026-12-30",
-     "close": 0.047,
+     "bar_date": "2026-12-31",
+     "close": 0.0461,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-09-22",
       "p2": "2026-12-22",
-      "roof": 0.0479,
-      "floor": 0.0268
+      "roof": 0.0473,
+      "floor": 0.0263
      }
     },
     "ETH": {
-     "bar_date": "2026-12-30",
-     "close": 1595.47,
+     "bar_date": "2026-12-31",
+     "close": 1598.8,
      "signal": false,
      "up": null,
      "down": null
     },
     "LINK": {
-     "bar_date": "2026-12-30",
-     "close": 7.631,
+     "bar_date": "2026-12-31",
+     "close": 7.403,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-09-29",
       "p2": "2026-12-22",
-      "roof": 7.3884,
-      "floor": 4.3777
+      "roof": 7.2974,
+      "floor": 4.2866
      }
     },
     "TRX": {
-     "bar_date": "2026-12-30",
-     "close": 0.28667,
+     "bar_date": "2026-12-31",
+     "close": 0.28621,
      "signal": false,
      "up": null,
      "down": null
     },
     "XRP": {
-     "bar_date": "2026-12-30",
-     "close": 0.7568,
+     "bar_date": "2026-12-31",
+     "close": 0.7393,
      "signal": false,
      "up": null,
      "down": {
       "p1": "2026-09-23",
       "p2": "2026-11-04",
-      "roof": 0.9204,
-      "floor": 0.6925
+      "roof": 0.9128,
+      "floor": 0.685
      }
     }
    },
@@ -1825,8 +1816,8 @@
    "open": 0,
    "signals_today": [],
    "backtest_trades": 32,
-   "backtest_avg_pct": -3.12,
-   "backtest_profit_factor": 0.34
+   "backtest_avg_pct": -3.27,
+   "backtest_profit_factor": 0.33
   },
   "okx": {
    "markets": 6,
@@ -1836,8 +1827,8 @@
    "open": 0,
    "signals_today": [],
    "backtest_trades": 34,
-   "backtest_avg_pct": -4.46,
-   "backtest_profit_factor": 0.26
+   "backtest_avg_pct": -4.7,
+   "backtest_profit_factor": 0.25
   },
   "kr": {
    "markets": 40,
