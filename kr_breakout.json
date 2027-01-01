@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at_utc": "2026-12-31T15:07:24Z",
+ "generated_at_utc": "2027-01-01T07:20:25Z",
  "mode": "forward",
  "rule_fixed": "2026-10-05",
  "rules": {
@@ -76,7 +76,7 @@
  "forward": {
   "days": 60,
   "from": "2026-10-05",
-  "to": "2026-12-31",
+  "to": "2027-01-01",
   "codes": 464,
   "bar_errors": 0,
   "stale_codes": 464,
@@ -86,12 +86,13 @@
   "skipped_days": [
    "2026-10-05",
    "2026-12-25",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-01"
   ],
   "gap_filled": 0,
   "gap_filled_codes": {},
   "gap_unfilled": 0,
-  "note": "마지막 기록일(2026-12-31)의 봉이 없다 — 휴장일이거나 자료가 아직 안 왔다. 매매일로 세지 않았다"
+  "note": "마지막 기록일(2027-01-01)의 봉이 없다 — 휴장일이거나 자료가 아직 안 왔다. 매매일로 세지 않았다"
  },
  "signals_today": {
   "base": [
@@ -3614,28 +3615,6 @@
     "gap": false
    },
    {
-    "code": "192820",
-    "name": null,
-    "group": "Household/Personal Care",
-    "pattern": "flag",
-    "patterns": [
-     "flag"
-    ],
-    "sync_by": "day",
-    "signal_date": "2026-11-25",
-    "entry_date": "2026-11-26",
-    "entry": 327981.0,
-    "stop": 305022.33,
-    "exit_date": "2026-12-10",
-    "exit": 328511.5,
-    "why": "hold10",
-    "shares": 3,
-    "pnl_krw": -182,
-    "pnl_pct": -0.02,
-    "hold_days": 10,
-    "gap": false
-   },
-   {
     "code": "263860",
     "name": "GENIANS, INC.",
     "group": "Packaged Software",
@@ -3654,6 +3633,28 @@
     "shares": 31,
     "pnl_krw": 736976,
     "pnl_pct": 58.81,
+    "hold_days": 10,
+    "gap": false
+   },
+   {
+    "code": "192820",
+    "name": null,
+    "group": "Household/Personal Care",
+    "pattern": "flag",
+    "patterns": [
+     "flag"
+    ],
+    "sync_by": "day",
+    "signal_date": "2026-11-25",
+    "entry_date": "2026-11-26",
+    "entry": 327981.0,
+    "stop": 305022.33,
+    "exit_date": "2026-12-10",
+    "exit": 328511.5,
+    "why": "hold10",
+    "shares": 3,
+    "pnl_krw": -182,
+    "pnl_pct": -0.02,
     "hold_days": 10,
     "gap": false
    },

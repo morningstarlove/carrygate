@@ -1,7 +1,7 @@
 {
   "schema": "carrygate-verdict/1",
   "date": "2027-01-01",
-  "generated_at_utc": "2026-12-31T15:07:31Z",
+  "generated_at_utc": "2027-01-01T07:20:34Z",
   "criteria_sealed": "2026-11-18",
   "tracks": {
     "kr_breakout": {
@@ -165,13 +165,13 @@
           "net_pct": -9.7773,
           "profit_factor": 0.008,
           "avg_r": -0.73,
-          "backtest_win_rate_pct": 34.0,
-          "backtest_profit_factor": 2.0721,
-          "backtest_trades": 150,
+          "backtest_win_rate_pct": 34.2282,
+          "backtest_profit_factor": 2.0974,
+          "backtest_trades": 149,
           "luck": {
-            "expected_wins": 4.76,
+            "expected_wins": 4.79,
             "actual_wins": 1,
-            "z": -2.12
+            "z": -2.14
           },
           "variants": {
             "no_vol": {
@@ -188,15 +188,15 @@
             }
           },
           "warnings": [
-            "운 보정 z -2.12 — 백테스트 승률대로면 4.8승 기대, 실제 1승"
+            "운 보정 z -2.14 — 백테스트 승률대로면 4.8승 기대, 실제 1승"
           ],
           "interpretation": {
-            "false_pass_pct": 19.29,
-            "miss_pct": 27.58,
+            "false_pass_pct": 19.19,
+            "miss_pct": 26.87,
             "wins_needed": 6,
             "per_trade_sharpe": 0.3,
-            "min_trades_95": 31,
-            "min_trades_t3": 102,
+            "min_trades_95": 30,
+            "min_trades_t3": 99,
             "note": "false_pass = 실력 0 규칙이 이 합격선을 넘을 확률, miss = 백테스트만큼 실력이어도 못 넘을 확률, min_trades_95 = 샤프>0 을 95% 확신하는 데 필요한 건수(MinTRL), min_trades_t3 = t>3 기준 건수. PASS = 소액 시험 후보"
           },
           "status": "NOT_YET",
