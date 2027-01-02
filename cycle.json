@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "generated_at_kst": "2027-01-01 16:16",
+ "date": "2027-01-02",
+ "generated_at_kst": "2027-01-02 15:47",
  "source": "bitstamp",
  "rules": {
   "source": "bitstamp btcusd 1d close (fallback okx BTC-USDT 1Dutc)",
@@ -33,18 +33,18 @@
   "exit": "none; cycle ends on close > ath_close",
   "rule_fixed": "2026-11-13"
  },
- "bar_date": "2026-12-31",
- "close": 49319.82,
- "dd_pct": -60.46,
- "days_since_ath": 451,
- "sma200": 68016.95,
+ "bar_date": "2027-01-01",
+ "close": 47316.95,
+ "dd_pct": -62.06,
+ "days_since_ath": 452,
+ "sma200": 67922.12,
  "above_sma200": false,
- "forward_days": 49,
+ "forward_days": 50,
  "ladder": {
   "n": 2,
   "invested": 0.5,
   "avg_cost": 52474.14,
-  "mtm_pct": -6.15,
+  "mtm_pct": -9.96,
   "fills": [
    {
     "name": "L50",
@@ -62,13 +62,13 @@
   "budget_used_pct": 50.0
  },
  "dca": {
-  "n": 7,
-  "invested": 7.0,
-  "avg_cost": 52465.8,
-  "mtm_pct": -6.14,
+  "n": 8,
+  "invested": 8.0,
+  "avg_cost": 51772.34,
+  "mtm_pct": -8.74,
   "last_buy": {
-   "date": "2026-12-25",
-   "price": 49875.53
+   "date": "2027-01-01",
+   "price": 47316.95
   }
  },
  "pending": [
@@ -80,14 +80,14 @@
   {
    "name": "T200",
    "rule": "종가가 200일 평균을 위로 건너는 날(낙폭 ≤ −30%)",
-   "sma200": 68016.95
+   "sma200": 67922.12
   }
  ],
  "cycle_end": null,
  "analog": {
   "2013": {
    "ath_date": "2013-11-29",
-   "dd_same_day_pct": -78.83,
+   "dd_same_day_pct": -78.84,
    "min_so_far_pct": -84.86,
    "min_day": 411,
    "cycle_min_pct": -84.86,
@@ -95,7 +95,7 @@
   },
   "2017": {
    "ath_date": "2017-12-16",
-   "dd_same_day_pct": -79.88,
+   "dd_same_day_pct": -79.94,
    "min_so_far_pct": -83.43,
    "min_day": 364,
    "cycle_min_pct": -83.43,
@@ -103,12 +103,12 @@
   },
   "2021": {
    "ath_date": "2021-11-08",
-   "dd_same_day_pct": -65.22,
+   "dd_same_day_pct": -65.31,
    "min_so_far_pct": -76.66,
    "min_day": 378,
    "cycle_min_pct": -76.66,
    "cycle_min_day": 378
   }
  },
- "summary": "2026-12-31 종가 49,320, 고점 대비 -60.46% (451일째). 분할매수 2/4 묶음 평균 52,474 평가 -6.15% | DCA 7회 평균 52,466 평가 -6.14%"
+ "summary": "2027-01-01 종가 47,317, 고점 대비 -62.06% (452일째). 분할매수 2/4 묶음 평균 52,474 평가 -9.96% | DCA 8회 평균 51,772 평가 -8.74%"
 }

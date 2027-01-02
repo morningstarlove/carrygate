@@ -9,23 +9,15 @@
    "all": {
     "label": "P35(18시장)",
     "forward": {
-     "days": 38,
+     "days": 39,
      "active_days": 18,
      "net_pct": -108.745,
      "plus_days": 10,
-     "rev_only_pct": -189.785,
-     "skipped_rev_pct": -81.04,
+     "rev_only_pct": -268.05,
+     "skipped_rev_pct": -159.305,
      "full_day_net_pct": -416.564
     },
     "forward_days": [
-     {
-      "eval_day": "2026-12-02",
-      "active": true,
-      "net_pct": -15.0487,
-      "rev_pct": -15.0487,
-      "rev_full_pct": -2.3507,
-      "prev_rev_pct": -24.2513
-     },
      {
       "eval_day": "2026-12-03",
       "active": true,
@@ -257,29 +249,29 @@
       "rev_pct": -7.3603,
       "rev_full_pct": 13.677,
       "prev_rev_pct": 79.1417
+     },
+     {
+      "eval_day": "2027-01-01",
+      "active": false,
+      "net_pct": 0.0,
+      "rev_pct": -78.265,
+      "rev_full_pct": -75.9653,
+      "prev_rev_pct": 13.677
      }
     ]
    },
    "offshore": {
     "label": "P39(OKX·하이퍼리퀴드 12시장)",
     "forward": {
-     "days": 38,
+     "days": 39,
      "active_days": 19,
      "net_pct": -101.484,
      "plus_days": 12,
-     "rev_only_pct": -110.351,
-     "skipped_rev_pct": -8.867,
+     "rev_only_pct": -161.494,
+     "skipped_rev_pct": -60.01,
      "full_day_net_pct": -268.756
     },
     "forward_days": [
-     {
-      "eval_day": "2026-12-02",
-      "active": true,
-      "net_pct": -9.1235,
-      "rev_pct": -9.1235,
-      "rev_full_pct": -2.5454,
-      "prev_rev_pct": -9.115
-     },
      {
       "eval_day": "2026-12-03",
       "active": true,
@@ -511,6 +503,14 @@
       "rev_pct": -4.2798,
       "rev_full_pct": 16.7575,
       "prev_rev_pct": 56.9038
+     },
+     {
+      "eval_day": "2027-01-01",
+      "active": false,
+      "net_pct": 0.0,
+      "rev_pct": -51.1432,
+      "rev_full_pct": -51.1432,
+      "prev_rev_pct": 16.7575
      }
     ]
    }
@@ -522,7 +522,7 @@
   "fixed": "2026-11-08",
   "forward_from": "2026-11-08",
   "method": "P34 보조: 60분봉만(되돌림=60분 VWAP 지정가+평균회귀 지정가, 돌파=60분 20봉 돌파) 같은 교대. rev_only_pct 가 '60분 되돌림 고정'",
-  "next_pick": "rev",
+  "next_pick": "brk",
   "backtest": {
    "days": 25,
    "net_pct": -45.014,
@@ -532,21 +532,14 @@
    "picked_rev": 17
   },
   "forward": {
-   "days": 54,
-   "net_pct": -347.621,
+   "days": 55,
+   "net_pct": -362.886,
    "plus_days": 21,
-   "rev_only_pct": -295.444,
-   "brk_only_pct": -233.948,
-   "picked_rev": 36
+   "rev_only_pct": -310.709,
+   "brk_only_pct": -219.083,
+   "picked_rev": 37
   },
   "forward_days": [
-   {
-    "eval_day": "2026-12-02",
-    "pick": "rev",
-    "net_pct": -3.1384,
-    "rev_pct": -3.1384,
-    "brk_pct": 0.7289
-   },
    {
     "eval_day": "2026-12-03",
     "pick": "brk",
@@ -749,6 +742,13 @@
     "net_pct": 44.9008,
     "rev_pct": 44.9008,
     "brk_pct": -28.421
+   },
+   {
+    "eval_day": "2027-01-01",
+    "pick": "rev",
+    "net_pct": -15.2651,
+    "rev_pct": -15.2651,
+    "brk_pct": 14.8648
    }
   ]
  },
@@ -756,7 +756,7 @@
   "fixed": "2026-11-13",
   "forward_from": "2026-11-12",
   "method": "P35 보조: 전날 30·60분 되돌림 묶음 합 < 0 인 날만 오늘 되돌림 묶음을 쓴다(아니면 쉼). skipped_rev_pct = 쉰 날 되돌림이 냈을 합",
-  "next_active": false,
+  "next_active": true,
   "backtest": {
    "days": 29,
    "active_days": 10,
@@ -766,21 +766,14 @@
    "skipped_rev_pct": -310.708
   },
   "forward": {
-   "days": 50,
+   "days": 51,
    "active_days": 22,
    "net_pct": -92.098,
    "plus_days": 14,
-   "rev_only_pct": -669.087,
-   "skipped_rev_pct": -576.989
+   "rev_only_pct": -745.053,
+   "skipped_rev_pct": -652.954
   },
   "forward_days": [
-   {
-    "eval_day": "2026-12-02",
-    "active": true,
-    "net_pct": -2.3507,
-    "rev_pct": -2.3507,
-    "prev_rev_pct": -24.2513
-   },
    {
     "eval_day": "2026-12-03",
     "active": true,
@@ -983,6 +976,13 @@
     "net_pct": 0.0,
     "rev_pct": 13.677,
     "prev_rev_pct": 79.1417
+   },
+   {
+    "eval_day": "2027-01-01",
+    "active": false,
+    "net_pct": 0.0,
+    "rev_pct": -75.9653,
+    "prev_rev_pct": 13.677
    }
   ]
  },
@@ -994,7 +994,7 @@
    "hyperliquid"
   ],
   "method": "P39 보조: P35 를 OKX·하이퍼리퀴드 12시장 합만으로(전날 12시장 되돌림 합 < 0 이면 오늘 12시장 되돌림을 씀)",
-  "next_active": false,
+  "next_active": true,
   "backtest": {
    "days": 35,
    "active_days": 14,
@@ -1004,21 +1004,14 @@
    "skipped_rev_pct": -156.818
   },
   "forward": {
-   "days": 44,
+   "days": 45,
    "active_days": 21,
    "net_pct": -96.28,
    "plus_days": 12,
-   "rev_only_pct": -258.901,
-   "skipped_rev_pct": -162.621
+   "rev_only_pct": -310.044,
+   "skipped_rev_pct": -213.764
   },
   "forward_days": [
-   {
-    "eval_day": "2026-12-02",
-    "active": true,
-    "net_pct": -2.5454,
-    "rev_pct": -2.5454,
-    "prev_rev_pct": -9.115
-   },
    {
     "eval_day": "2026-12-03",
     "active": true,
@@ -1221,6 +1214,13 @@
     "net_pct": 0.0,
     "rev_pct": 16.7575,
     "prev_rev_pct": 56.9038
+   },
+   {
+    "eval_day": "2027-01-01",
+    "active": false,
+    "net_pct": 0.0,
+    "rev_pct": -51.1432,
+    "prev_rev_pct": 16.7575
    }
   ]
  },
@@ -1245,7 +1245,7 @@
      "rev_only_pct": -680.108,
      "skipped_rev_pct": -234.686
     },
-    "last_eval_day": "2026-12-31"
+    "last_eval_day": "2027-01-01"
    },
    "P39": {
     "label": "P39(OKX·하이퍼리퀴드 12시장)",
@@ -1265,14 +1265,14 @@
      "rev_only_pct": -305.687,
      "skipped_rev_pct": -107.607
     },
-    "last_eval_day": "2026-12-31"
+    "last_eval_day": "2027-01-01"
    }
   },
   "method": "P45: P35·P39 의 세 조건을 28일 창으로 다시 본다. PASS 유지, FAIL 탈락(P43 접음), 창 끝 기록 전 WAIT"
  },
  "method": "전날 18시장 합계가 큰 묶음(되돌림=30·60분 VWAP 지정가+평균회귀 지정가, 돌파=30·60분 20봉 돌파; 같으면 되돌림)의 오늘 합계",
- "date": "2027-01-01",
- "next_pick": "rev",
+ "date": "2027-01-02",
+ "next_pick": "brk",
  "backtest": {
   "days": 23,
   "net_pct": 101.126,
@@ -1282,21 +1282,14 @@
   "picked_rev": 16
  },
  "forward": {
-  "days": 56,
-  "net_pct": -1039.612,
+  "days": 57,
+  "net_pct": -1115.577,
   "plus_days": 21,
-  "rev_only_pct": -730.903,
-  "brk_only_pct": -412.549,
-  "picked_rev": 34
+  "rev_only_pct": -806.869,
+  "brk_only_pct": -388.988,
+  "picked_rev": 35
  },
  "forward_days": [
-  {
-   "eval_day": "2026-12-02",
-   "pick": "brk",
-   "net_pct": -1.83,
-   "rev_pct": -2.3507,
-   "brk_pct": -1.83
-  },
   {
    "eval_day": "2026-12-03",
    "pick": "brk",
@@ -1499,6 +1492,13 @@
    "net_pct": 13.677,
    "rev_pct": 13.677,
    "brk_pct": -8.7768
+  },
+  {
+   "eval_day": "2027-01-01",
+   "pick": "rev",
+   "net_pct": -75.9653,
+   "rev_pct": -75.9653,
+   "brk_pct": 23.5609
   }
  ],
  "min_forward_days": 14
